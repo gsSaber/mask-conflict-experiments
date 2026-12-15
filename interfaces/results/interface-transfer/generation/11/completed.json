@@ -1,0 +1,8 @@
+{
+  "state": "11",
+  "records": 308,
+  "signature_sha256": "e315178c2697867d909b6c7fdcca6eb5911b10969e089fd47f93b1d8c344a3dd",
+  "anchor_error": 1.76618191005673e-06,
+  "seconds_this_invocation": 970.5061927080023,
+  "max_sampled_driver_bytes": 39130431488
+}

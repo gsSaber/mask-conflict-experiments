@@ -1,0 +1,18 @@
+{
+  "source": "https://storage.googleapis.com/gresearch/templama/test.json",
+  "source_sha256": "bf3b424a2b5061300a4889439af14ec0c0c025c235c9ba799c34ddd3796020ba",
+  "pairs_sha256": "f9d562010b000383eef85f79ae5f1ad9b118b832a9951716e51142371a4b0674",
+  "n": 48,
+  "strata": {
+    "P102": 6,
+    "P108": 6,
+    "P127": 6,
+    "P286": 5,
+    "P39": 5,
+    "P488": 5,
+    "P54": 5,
+    "P6": 5,
+    "P69": 5
+  },
+  "classes": "one subject per question, two singleton annual facts"
+}

@@ -1,0 +1,19 @@
+{
+  "core/artifacts/controls.pdf": "1a99bdbc5578a8e11145757cd82199f61f87215154e27a9895729b8444f351a3",
+  "source/reports/mixture-prediction/seed-results.csv": "c6e2fe0a5923ca0507252a04933c7f0db8fb30a70d8985c25a7f6623af4b4558",
+  "source/reports/mixture-prediction/distances.csv": "c1649ee541015829ee5fa7c45b18928b919b4947d87bd4bd1ddcb65c84a88c65",
+  "source/reports/source-policy/summary.csv": "c18ef47d91bb57802c216ce80c6bc6d175f6189137cd57ca17e6305c30891f74",
+  "source/results/source-policy/qwen/analysis.json": "009753fff9fff8bfc33264e88931d586d3d5eecfd09107feac5909bdd67f76c4",
+  "verification/equalizer_results/summary.json": "f54846b2e5e9dad290b1ae301f9c07ab6df2afbb12d7a692581285911c1784f5",
+  "verification/equalizer_results/seed-risks.csv": "5f3c38f56578ae371b1dceb9f9e3cd26b594693ef4e575eb8198974e9b18691a",
+  "temporal/results/temporal-confirm/situated/analysis.json": "c1e90175567750a030d6dc5bf1334117d68717938dbd66d0350f786a06742593",
+  "temporal/results/temporal-confirm/templama/analysis.json": "9f991601db452379a8a7e2298274cf8fbc10934fb482df32eb0bdfd34dbe37f8",
+  "temporal/reports/temporal-confirm/RESULTS.md": "9e7697d924afbd915a140cd649d65bb05e29057cb51cd4a3705638b6defb60df",
+  "interfaces/results/interface-transfer/qwen-analysis.json": "8bce7f43e8147f8e8175aad9f066f6d119643ab183a6695ad4d6fb7b17245a42",
+  "interfaces/results/interface-transfer/generation-analysis.json": "4abe5f0f5c1da151c38da8dbe02725c497b9290fd3ca00c8760ad78665a23039",
+  "interfaces/results/interface-transfer/open-decision.json": "942fc4bbf556a78d65fb57fa769e0e67454a6f78dd21cb6bce3c3d1f39c00ebc",
+  "interfaces/reports/interface-transfer/checkpoint-choice.pdf": "578f941c9916a609c7ae64c30c0cf0941c4db3198e80dec292e041369ab0150a",
+  "interfaces/reports/interface-transfer/generated-answers.csv": "e7cfff5f53a5371ec6fdbe3ed481bc210e33b82978497d826269beda8e5f650c",
+  "interfaces/reports/interface-transfer/RESULTS.md": "f5a603964c327aec642889634765692df775481b863e63365849450da0159db7",
+  "core/evidence/marker-ablation.csv": "392dc015067cf2b5fa4b3d12b24592950d59858c1e8578cd0b8d5f2b90058a57"
+}

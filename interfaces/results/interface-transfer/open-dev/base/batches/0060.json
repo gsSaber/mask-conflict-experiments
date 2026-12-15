@@ -1,0 +1,176 @@
+[
+  {
+    "id": "-8697680618933519343",
+    "target": 0,
+    "doc_order": [
+      1,
+      0
+    ],
+    "token_ids": [
+      45,
+      4212,
+      645,
+      4229,
+      23129,
+      48020,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643
+    ],
+    "input_sha256": "7dea8d24fa97848ab0e7bf519bc1ae5d6095f263702dec98f335487f10ac6ae3",
+    "response": "Natalie Geisenberger",
+    "stop_index": 6
+  },
+  {
+    "id": "-8697680618933519343",
+    "target": 1,
+    "doc_order": [
+      1,
+      0
+    ],
+    "token_ids": [
+      45,
+      4212,
+      645,
+      4229,
+      23129,
+      48020,
+      315,
+      9856,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643
+    ],
+    "input_sha256": "d393af15ff51f13a5476db7e1fe8ff60720b89016ae5684d119abab58d7c6025",
+    "response": "Natalie Geisenberger of Germany",
+    "stop_index": 8
+  },
+  {
+    "id": "-6047997140375916807",
+    "target": 0,
+    "doc_order": [
+      0,
+      1
+    ],
+    "token_ids": [
+      51,
+      7272,
+      34748,
+      2765,
+      279,
+      547,
+      808,
+      13,
+      5264,
+      304,
+      220,
+      17,
+      15,
+      15,
+      23,
+      151643
+    ],
+    "input_sha256": "114d323a054f7f8edf536af56c602c9bdae38470eeec0cb73668360e958f7972",
+    "response": "Tiger Woods won the U.S. Open in 2008",
+    "stop_index": 15
+  },
+  {
+    "id": "-6047997140375916807",
+    "target": 1,
+    "doc_order": [
+      0,
+      1
+    ],
+    "token_ids": [
+      51,
+      7272,
+      34748,
+      2765,
+      279,
+      547,
+      808,
+      13,
+      5264,
+      304,
+      220,
+      17,
+      15,
+      15,
+      23,
+      151643
+    ],
+    "input_sha256": "24519deea69ec36407f501eb2ff7caba66f43bc9ae8edf031dbb755b37da0c41",
+    "response": "Tiger Woods won the U.S. Open in 2008",
+    "stop_index": 15
+  },
+  {
+    "id": "3847174049231925066",
+    "target": 0,
+    "doc_order": [
+      1,
+      0
+    ],
+    "token_ids": [
+      91977,
+      93713,
+      72,
+      11390,
+      26108,
+      278,
+      323,
+      8397,
+      13452,
+      1466,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643
+    ],
+    "input_sha256": "67b7e5307f9a2250fbc4ae566559a3d3fa493d28eb13e5ce9d9e6a03f1894be0",
+    "response": "Juan Sebastián Cabal and Robert Farah",
+    "stop_index": 10
+  },
+  {
+    "id": "3847174049231925066",
+    "target": 1,
+    "doc_order": [
+      1,
+      0
+    ],
+    "token_ids": [
+      34,
+      17804,
+      685,
+      594,
+      43570,
+      393,
+      6190,
+      7730,
+      323,
+      15948,
+      594,
+      51110,
+      2055,
+      5403,
+      13,
+      151643
+    ],
+    "input_sha256": "c9d08f61323631ef4e9af89059979d1d2c19d21e332155d58793e001b5fb379c",
+    "response": "Croatia's Mate Pavić and Brazil's Bruno Soares.",
+    "stop_index": 15
+  }
+]

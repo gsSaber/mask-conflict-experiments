@@ -1,0 +1,176 @@
+[
+  {
+    "id": "1325556942782624176",
+    "target": 1,
+    "doc_order": [
+      1,
+      0
+    ],
+    "token_ids": [
+      2101,
+      2210,
+      1863,
+      73872,
+      12660,
+      323,
+      8359,
+      594,
+      2410,
+      301,
+      2210,
+      328,
+      354,
+      21490,
+      12660,
+      151643
+    ],
+    "input_sha256": "3b11ad15e3133352e68c25a4737edd8c7ce60fc936b2c1316f4cbcb7119f1380",
+    "response": "Alina Zagitova and Russia's Adelina Sotnikova",
+    "stop_index": 15
+  },
+  {
+    "id": "1325556942782624176",
+    "target": 0,
+    "doc_order": [
+      1,
+      0
+    ],
+    "token_ids": [
+      2101,
+      2210,
+      2210,
+      1863,
+      73872,
+      12660,
+      323,
+      2410,
+      301,
+      2210,
+      328,
+      354,
+      21490,
+      21490,
+      12660,
+      151643
+    ],
+    "input_sha256": "b041b4463903bde94d40e1814afa2a89a842a00c0546fd7e70d1278e82c9e6a7",
+    "response": "Alinaina Zagitova and Adelina Sotniknikova",
+    "stop_index": 15
+  },
+  {
+    "id": "9053415372830602125",
+    "target": 0,
+    "doc_order": [
+      1,
+      0
+    ],
+    "token_ids": [
+      82762,
+      2210,
+      13612,
+      323,
+      69680,
+      6210,
+      2765,
+      438,
+      304,
+      220,
+      17,
+      15,
+      16,
+      24,
+      13,
+      151643
+    ],
+    "input_sha256": "0ebe139021b25ab2747e9c7b023c565f9223e6b4be17b8aa8986eb0f25f573fe",
+    "response": "Michelleina Williams and Regina King won as in 2019.",
+    "stop_index": 15
+  },
+  {
+    "id": "9053415372830602125",
+    "target": 1,
+    "doc_order": [
+      1,
+      0
+    ],
+    "token_ids": [
+      3477,
+      2210,
+      6210,
+      323,
+      32026,
+      13612,
+      2765,
+      438,
+      304,
+      220,
+      17,
+      15,
+      17,
+      15,
+      13,
+      151643
+    ],
+    "input_sha256": "659c53cbc8a3b93a0d4f9a83f9bc28894bd63ef0a14d1bdd9c00a164a92cb4ac",
+    "response": "Regina King and Michelle Williams won as in 2020.",
+    "stop_index": 15
+  },
+  {
+    "id": "1117378308255839634",
+    "target": 0,
+    "doc_order": [
+      1,
+      0
+    ],
+    "token_ids": [
+      53,
+      8199,
+      69724,
+      748,
+      19507,
+      2083,
+      323,
+      18784,
+      3234,
+      4843,
+      9126,
+      4337,
+      11131,
+      18621,
+      13,
+      151643
+    ],
+    "input_sha256": "0831207ed83229d563635b9c68452330181ad16eeb2c3b47b9578379b24901f4",
+    "response": "Vanderbilt’s baseball team and Oregon State third College World Series Championship.",
+    "stop_index": 15
+  },
+  {
+    "id": "1117378308255839634",
+    "target": 1,
+    "doc_order": [
+      1,
+      0
+    ],
+    "token_ids": [
+      53,
+      8199,
+      69724,
+      748,
+      19507,
+      2083,
+      323,
+      18784,
+      3234,
+      594,
+      9126,
+      4337,
+      11131,
+      18621,
+      13,
+      151643
+    ],
+    "input_sha256": "faef01a5fadff02d423ff79c377b3f114776abc3493afdc6e84fdd9fd96de0fa",
+    "response": "Vanderbilt’s baseball team and Oregon State's College World Series Championship.",
+    "stop_index": 15
+  }
+]

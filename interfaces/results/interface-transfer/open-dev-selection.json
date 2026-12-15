@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "base": 0.4,
+    "11": 0.2
+  },
+  "selected": "base",
+  "number_of_entities": 35,
+  "model_audit": {
+    "base": {
+      "anchor_error": 4.2333071615274775e-05,
+      "singleton_checks": [
+        {
+          "id": "-8488721476977524134",
+          "historical_field": true,
+          "ids_identical": true,
+          "reply_identical": true
+        },
+        {
+          "id": "-3967631942552769174",
+          "historical_field": false,
+          "ids_identical": true,
+          "reply_identical": true
+        }
+      ],
+      "seconds": 262.8231834170001
+    },
+    "11": {
+      "anchor_error": 1.76618191005673e-06,
+      "singleton_checks": [
+        {
+          "id": "-8488721476977524134",
+          "historical_field": true,
+          "ids_identical": true,
+          "reply_identical": true
+        },
+        {
+          "id": "-3967631942552769174",
+          "historical_field": false,
+          "ids_identical": true,
+          "reply_identical": true
+        }
+      ],
+      "seconds": 265.6384342920064
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "unchanged_diagnostic_pairs": 127,
+  "max_unchanged_probability_error_by_seed_state": {
+    "11/0": 0.0,
+    "11/64": 0.0,
+    "11/192": 0.0,
+    "22/0": 0.0,
+    "22/64": 0.0,
+    "22/192": 0.0,
+    "33/0": 0.0,
+    "33/64": 0.0,
+    "33/192": 0.0
+  },
+  "warm_train_test_inputs_identical": true,
+  "initial_run_seconds": 98.7720627079998,
+  "additional_seconds": 29.395648083000196
+}

@@ -1,0 +1,36 @@
+{
+  "repo": "GSAI-ML/iLLaDA-8B-Instruct",
+  "revision": "5769f049224b2cff61106ebce0429ede5deeb434",
+  "files": {
+    "model-00001-of-00004.safetensors": {
+      "sha256": "e52af019b8efaffbe1822e198b9f7b78c16eab1184828780a08332899fe3f6b5",
+      "size": 4962001760,
+      "pointerSize": 135
+    },
+    "model-00002-of-00004.safetensors": {
+      "sha256": "d4865d9ab8093bcf4dcdfc72fa9b5ee311fc67c4f4afee29d2196e8e4384ce22",
+      "size": 4915916160,
+      "pointerSize": 135
+    },
+    "model-00003-of-00004.safetensors": {
+      "sha256": "714c3e95bb4ad642e6c0d51555c8f47668325b82b7d41bbf6300d36576a39be2",
+      "size": 4999819336,
+      "pointerSize": 135
+    },
+    "model-00004-of-00004.safetensors": {
+      "sha256": "1946922b274b94b5a74476d9beefd9e72854eaddc80d2c8173a47f3cbf59cfa0",
+      "size": 1623221024,
+      "pointerSize": 135
+    }
+  },
+  "config_files": {
+    "chat_template.jinja": "4c0696ce96da7decef9d0419c2affed0a1f9c81e5a04d57be3e11c35d760b0c3",
+    "config.json": "0f5e568f30c8ec82e873a375e95e58d90ef820288602aeccf781336a08dcc797",
+    "configuration_illada.py": "8ca8233bc3ce24e56a1d4d6831ad58985dfe76e93b6f81aa8244e8cf93959e22",
+    "modeling_illada.py": "8b8edfb29e201d057c98521432f5f6f024e39e1bf6c5072a152f2d6c8a2dfc39",
+    "special_tokens_map.json": "9e66df9d6089b48c17db12b1db9d9ca85ebb893c263c16ab606389726623995d",
+    "tokenizer.json": "62dd8b84b725abc895c3c845fb2632e53d9ebaabfb49443f9c8a117dec8668c7",
+    "tokenizer_config.json": "2cfba70a90cd68fbc9a6f6db9837cd4bd09d9dd2e370eb2235dc73d9a787ee79",
+    "model.safetensors.index.json": "19f02e7c986842891c1f33bc8e0476b6353fa966b3e7994f899b599e8d0fe865"
+  }
+}

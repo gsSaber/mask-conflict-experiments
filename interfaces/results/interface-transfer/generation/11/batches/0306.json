@@ -1,0 +1,72 @@
+[
+  {
+    "panel": "templama",
+    "pair_id": "Q1473276_P6",
+    "entity": "Q1473276",
+    "target": 0,
+    "condition": "both",
+    "doc_order": [
+      0,
+      1
+    ],
+    "length": 180,
+    "input_sha256": "497b57a4731b1a006076b18d6356b4b9c06e9fe199fcc939ba3bc3e982dd50d5",
+    "token_ids": [
+      62682,
+      7305,
+      5232,
+      8767,
+      51216,
+      198,
+      220,
+      4350,
+      931,
+      80781,
+      440,
+      409,
+      647,
+      4019,
+      13,
+      151643
+    ],
+    "raw_suffix": " Haijo Apotheker\n  Jannewietske de Vries.<|endoftext|>",
+    "response": " Haijo Apotheker\n  Jannewietske de Vries.",
+    "stop_index": 15,
+    "remaining_masks": 0
+  },
+  {
+    "panel": "templama",
+    "pair_id": "Q1473276_P6",
+    "entity": "Q1473276",
+    "target": 1,
+    "condition": "both",
+    "doc_order": [
+      0,
+      1
+    ],
+    "length": 180,
+    "input_sha256": "94ea2ddf7fdb901598227c8bd6aec3993778aa275df9da5b9deb90c86967d020",
+    "token_ids": [
+      16141,
+      25,
+      62682,
+      7305,
+      5232,
+      8767,
+      51216,
+      11,
+      4350,
+      931,
+      80781,
+      440,
+      409,
+      647,
+      4019,
+      151643
+    ],
+    "raw_suffix": "Answer: Haijo Apotheker, Jannewietske de Vries<|endoftext|>",
+    "response": "Answer: Haijo Apotheker, Jannewietske de Vries",
+    "stop_index": 15,
+    "remaining_masks": 0
+  }
+]

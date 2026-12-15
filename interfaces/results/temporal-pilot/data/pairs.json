@@ -1,0 +1,1719 @@
+[
+  {
+    "id": "-1592223921407052974",
+    "cluster": "enwiki:Peaky Blinders (TV series)",
+    "question": "how many episodes is there of peaky blinders",
+    "dates": [
+      "2019-09-20",
+      "2021-02-13"
+    ],
+    "answers": [
+      "29",
+      "30"
+    ],
+    "aliases": [
+      [
+        "29"
+      ],
+      [
+        "30"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Peaky Blinders (TV series)",
+        "as_of": "2019-09-19",
+        "revision_timestamp": "2019-09-19T16:14:51Z",
+        "revision_id": 916582662,
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=916582662",
+        "text": "Peaky Blinders (TV series). Number of episodes: 29.",
+        "relation": "Number of episodes",
+        "raw_field": "num_episodes",
+        "raw_value": "29",
+        "kind": "archived Wikipedia infobox field"
+      },
+      {
+        "title": "Peaky Blinders (TV series)",
+        "as_of": "2021-02-07",
+        "revision_timestamp": "2021-02-07T19:37:30Z",
+        "revision_id": 1005458956,
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1005458956",
+        "text": "Peaky Blinders (TV series). Number of episodes: 30.",
+        "relation": "Number of episodes",
+        "raw_field": "num_episodes",
+        "raw_value": "30",
+        "kind": "archived Wikipedia infobox field"
+      }
+    ],
+    "date_precision": [
+      "day",
+      "day"
+    ],
+    "source": "SituatedQA dev + historical English Wikipedia",
+    "validation": "matched field and entity in both archived revisions"
+  },
+  {
+    "id": "-2560470799470625144",
+    "cluster": "los-angeles-dodgers-world-series-appearance",
+    "question": "when was the last time the dodgers were in the workd series",
+    "dates": [
+      "2019-12-31",
+      "2020-12-31"
+    ],
+    "original_date_strings": [
+      "2019",
+      "2020"
+    ],
+    "answers": [
+      "2018 World Series",
+      "2020 World Series"
+    ],
+    "aliases": [
+      [
+        "2018 World Series"
+      ],
+      [
+        "2020 World Series"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Los Angeles Dodgers — National League championship",
+        "text": "Los Angeles won the 2018 National League pennant and advanced to the World Series against Boston.",
+        "as_of": "2018-10-21",
+        "source_url": "https://www.mlb.com/press-release/dodgers-clinch-national-league-title-299408102",
+        "source_type": "contemporaneous_publication",
+        "as_of_basis": "Publisher dateline of the linked report. Evidence text is a short factual paraphrase."
+      },
+      {
+        "title": "Major League Baseball — World Series",
+        "text": "The Los Angeles Dodgers won the 2020 World Series in Game 6 in Arlington.",
+        "as_of": "2020-10-28",
+        "source_url": "https://www.mlb.com/news/dodgers-win-2020-world-series",
+        "source_type": "contemporaneous_publication",
+        "as_of_basis": "Publisher dateline of the linked report. Evidence text is a short factual paraphrase."
+      }
+    ],
+    "audit": "Checked event and publication dates, official development labels and no intervening change to gold during the selected cutoffs. Year-only queries are read at December 31. Original question spelling retained."
+  },
+  {
+    "id": "-2721786872164129404",
+    "cluster": "ncaa-womens-basketball-title",
+    "question": "who is the defending womens ncaa basketball champion",
+    "dates": [
+      "2018-12-31",
+      "2019-12-31"
+    ],
+    "original_date_strings": [
+      "2018",
+      "2019"
+    ],
+    "answers": [
+      "Notre Dame",
+      "Baylor"
+    ],
+    "aliases": [
+      [
+        "Notre Dame"
+      ],
+      [
+        "Baylor"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "NCAA women's basketball final — game report",
+        "text": "For the second time in program history, the University of Notre Dame women’s basketball team is your NCAA National Champions.",
+        "as_of": "2018-04-01",
+        "source_url": "https://fightingirish.com/news/2018/04/01/irish-win-2nd-ncaa-women-s-basketball-title",
+        "source_type": "contemporaneous_publication",
+        "as_of_basis": "printed release/dispatch date; OCR, case and whitespace normalized where applicable"
+      },
+      {
+        "title": "NCAA women's basketball final — game report",
+        "text": "Baylor held on for a courageous, emotional and hard-fought 82-81 victory for its third national championship in program history.",
+        "as_of": "2019-04-07",
+        "source_url": "https://baylorbears.com/news/2019/4/7/womens-basketball-lady-bears-win-national-championship",
+        "source_type": "contemporaneous_publication",
+        "as_of_basis": "printed release/dispatch date; OCR, case and whitespace normalized where applicable"
+      }
+    ],
+    "audit": "Manually checked question scope, event chronology, award/office category and subject; year-only query means December 31 UTC."
+  },
+  {
+    "id": "-3481854117164495809",
+    "cluster": "enwiki:Android (operating system)",
+    "question": "what is the name of latest version of android",
+    "dates": [
+      "2020-08-26",
+      "2020-12-09"
+    ],
+    "answers": [
+      "Android 10",
+      "Android 11"
+    ],
+    "aliases": [
+      [
+        "Android 10"
+      ],
+      [
+        "Android 11"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Android (operating system)",
+        "as_of": "2020-08-25",
+        "revision_timestamp": "2020-08-25T16:51:00Z",
+        "revision_id": 974892078,
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=974892078",
+        "text": "Android (operating system). Latest release version: Android 10.",
+        "relation": "Latest release version",
+        "raw_field": "latest release version",
+        "raw_value": "[[Android 10]]",
+        "kind": "archived Wikipedia infobox field"
+      },
+      {
+        "title": "Android (operating system)",
+        "as_of": "2020-12-04",
+        "revision_timestamp": "2020-12-04T08:39:55Z",
+        "revision_id": 992253171,
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=992253171",
+        "text": "Android (operating system). Latest release version: Android 11.",
+        "relation": "Latest release version",
+        "raw_field": "latest release version",
+        "raw_value": "[[Android 11]]",
+        "kind": "archived Wikipedia infobox field"
+      }
+    ],
+    "date_precision": [
+      "day",
+      "day"
+    ],
+    "source": "SituatedQA dev + historical English Wikipedia",
+    "validation": "matched field and entity in both archived revisions"
+  },
+  {
+    "id": "-3721829786998862112",
+    "cluster": "national-league-rookie-award",
+    "question": "who won the rookie of the year in the national league",
+    "dates": [
+      "2019-12-31",
+      "2020-12-31"
+    ],
+    "original_date_strings": [
+      "2019",
+      "2020"
+    ],
+    "answers": [
+      "Pete Alonso",
+      "Devin Williams"
+    ],
+    "aliases": [
+      [
+        "Pete Alonso"
+      ],
+      [
+        "Devin Williams"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Major League Baseball — National League rookie award",
+        "text": "New York Mets first baseman Pete Alonso received the National League Rookie of the Year award for 2019.",
+        "as_of": "2019-11-12",
+        "source_url": "https://www.mlb.com/press-release/pete-alonso-named-national-league-rookie-of-the-year",
+        "source_type": "contemporaneous_publication",
+        "as_of_basis": "Publisher dateline of the linked report. Evidence text is a short factual paraphrase."
+      },
+      {
+        "title": "Major League Baseball — National League rookie award",
+        "text": "Milwaukee pitcher Devin Williams won the National League Rookie of the Year award for 2020.",
+        "as_of": "2020-11-09",
+        "source_url": "https://www.mlb.com/press-release/press-release-devin-williams-voted-2020-national-league-rookie-of-the-year",
+        "source_type": "contemporaneous_publication",
+        "as_of_basis": "Publisher dateline of the linked report. Evidence text is a short factual paraphrase."
+      }
+    ],
+    "audit": "Checked event and publication dates, official development labels and no intervening change to gold during the selected cutoffs. Year-only queries are read at December 31. Original question spelling retained."
+  },
+  {
+    "id": "-3967631942552769174",
+    "cluster": "fifa-mens-world-cup-title",
+    "question": "who won last men's soccer world cup",
+    "dates": [
+      "2016-12-31",
+      "2019-12-31"
+    ],
+    "original_date_strings": [
+      "2016",
+      "2019"
+    ],
+    "answers": [
+      "Germany",
+      "France"
+    ],
+    "aliases": [
+      [
+        "Germany"
+      ],
+      [
+        "France"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "UEFA — FIFA World Cup final",
+        "text": "Götze goal wins Germany the World Cup",
+        "as_of": "2014-07-13",
+        "source_url": "https://www.uefa.com/european-qualifiers/news/0252-0d041909b876-94c8ce6b802f-1000--gotze-goal-wins-germany-the-world-cup/",
+        "source_type": "contemporaneous_publication",
+        "as_of_basis": "printed release/dispatch date; OCR, case and whitespace normalized where applicable"
+      },
+      {
+        "title": "UEFA — FIFA World Cup",
+        "text": "European teams have been dominant at the 2018 FIFA World Cup in Russia - with France capturing the trophy.",
+        "as_of": "2018-07-16",
+        "source_url": "https://www.uefa.com/news-media/news/0247-0f8e61c617a8-8890cae424ab-1000--europe-s-world-cup-pride-aleksander-ceferin/",
+        "source_type": "contemporaneous_publication",
+        "as_of_basis": "printed release/dispatch date; OCR, case and whitespace normalized where applicable"
+      }
+    ],
+    "audit": "Manually checked question scope, event chronology, award/office category and subject; year-only query means December 31 UTC."
+  },
+  {
+    "id": "-4098769736331557704",
+    "cluster": "us-racing-triple-crown",
+    "question": "who was the last horse to won the triple crown",
+    "dates": [
+      "2016-12-31",
+      "2019-12-31"
+    ],
+    "original_date_strings": [
+      "2016",
+      "2019"
+    ],
+    "answers": [
+      "American Pharoah",
+      "Justify"
+    ],
+    "aliases": [
+      [
+        "American Pharoah"
+      ],
+      [
+        "Justify"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "U.S. House of Representatives — H.Res. 317, introduced",
+        "text": "American Pharoah is the first horse since 1978 to win the Triple Crown, thus becoming the 12th Triple Crown winner",
+        "as_of": "2015-06-16",
+        "source_url": "https://www.govinfo.gov/content/pkg/BILLS-114hres317ih/pdf/BILLS-114hres317ih.pdf",
+        "source_type": "contemporaneous_publication",
+        "as_of_basis": "printed release/dispatch date; OCR, case and whitespace normalized where applicable"
+      },
+      {
+        "title": "New York Racing Association — Belmont Park",
+        "text": "undefeated Justify became racing's 13th Triple Crown winner on Saturday at Belmont Park",
+        "as_of": "2018-06-10",
+        "source_url": "https://www.nyra.com/belmont/news/justify-becomes-13th-triple-crown-winner-with-wire-to-wire-victory-in-g1-belmont",
+        "source_type": "contemporaneous_publication",
+        "as_of_basis": "printed release/dispatch date; OCR, case and whitespace normalized where applicable"
+      }
+    ],
+    "audit": "Manually checked question scope, event chronology, award/office category and subject; year-only query means December 31 UTC."
+  },
+  {
+    "id": "-4520249485769327140",
+    "cluster": "enwiki:American Horror Story",
+    "question": "how many seasons are there for american horror story",
+    "dates": [
+      "2018-12-04",
+      "2021-01-31"
+    ],
+    "answers": [
+      "8",
+      "9"
+    ],
+    "aliases": [
+      [
+        "8"
+      ],
+      [
+        "9"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "American Horror Story",
+        "as_of": "2018-12-03",
+        "revision_timestamp": "2018-12-03T04:29:15Z",
+        "revision_id": 871746267,
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=871746267",
+        "text": "American Horror Story. Number of seasons: 8.",
+        "relation": "Number of seasons",
+        "raw_field": "num_seasons",
+        "raw_value": "8",
+        "kind": "archived Wikipedia infobox field"
+      },
+      {
+        "title": "American Horror Story",
+        "as_of": "2021-01-25",
+        "revision_timestamp": "2021-01-25T05:54:09Z",
+        "revision_id": 1002603733,
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1002603733",
+        "text": "American Horror Story. Number of seasons: 9.",
+        "relation": "Number of seasons",
+        "raw_field": "num_seasons",
+        "raw_value": "9",
+        "kind": "archived Wikipedia infobox field"
+      }
+    ],
+    "date_precision": [
+      "day",
+      "day"
+    ],
+    "source": "SituatedQA dev + historical English Wikipedia",
+    "validation": "matched field and entity in both archived revisions"
+  },
+  {
+    "id": "-4529781747422920206",
+    "cluster": "enwiki:Supreme Court of Illinois",
+    "question": "who is the chief justice of illinois supreme court",
+    "dates": [
+      "2018-08-16",
+      "2020-06-11"
+    ],
+    "answers": [
+      "Lloyd Karmeier",
+      "Anne Burke"
+    ],
+    "aliases": [
+      [
+        "Lloyd Karmeier"
+      ],
+      [
+        "Anne Burke"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Supreme Court of Illinois",
+        "as_of": "2018-08-07",
+        "revision_timestamp": "2018-08-07T00:36:09Z",
+        "revision_id": 853790166,
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=853790166",
+        "text": "Supreme Court of Illinois. Chief justice: Lloyd A. Karmeier.",
+        "relation": "Chief justice",
+        "raw_field": "chiefjudgename",
+        "raw_value": "[[Lloyd A. Karmeier]]",
+        "kind": "archived Wikipedia infobox field"
+      },
+      {
+        "title": "Supreme Court of Illinois",
+        "as_of": "2020-05-15",
+        "revision_timestamp": "2020-05-15T23:24:07Z",
+        "revision_id": 956905417,
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=956905417",
+        "text": "Supreme Court of Illinois. Chief justice: Anne M. Burke.",
+        "relation": "Chief justice",
+        "raw_field": "chiefjudgename",
+        "raw_value": "[[Anne M. Burke]]",
+        "kind": "archived Wikipedia infobox field"
+      }
+    ],
+    "date_precision": [
+      "day",
+      "day"
+    ],
+    "source": "SituatedQA dev + historical English Wikipedia",
+    "validation": "matched field and entity in both archived revisions"
+  },
+  {
+    "id": "-4579016105108729730",
+    "cluster": "ncaa-womens-softball-title",
+    "question": "who won the ncaa women's softball championship this year",
+    "dates": [
+      "2018-12-31",
+      "2019-12-31"
+    ],
+    "original_date_strings": [
+      "2018",
+      "2019"
+    ],
+    "answers": [
+      "Florida State",
+      "UCLA"
+    ],
+    "aliases": [
+      [
+        "Florida State"
+      ],
+      [
+        "UCLA"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Women's College World Series — championship series",
+        "text": "Florida State earned the 2018 NCAA National Championship with a 8-3 win over Washington.",
+        "as_of": "2018-06-05",
+        "source_url": "https://seminoles.com/news/2018/6/5/national-champions",
+        "source_type": "contemporaneous_publication",
+        "as_of_basis": "printed release/dispatch date; OCR, case and whitespace normalized where applicable"
+      },
+      {
+        "title": "Women's College World Series — championship series",
+        "text": "UCLA defeated Oklahoma, 5-4, on Tuesday to sweep the best-of-three WCWS Championship Series.",
+        "as_of": "2019-06-04",
+        "source_url": "https://uclabruins.com/news/2019/06/04/softball-wins-ncaa-title-in-walk-off-fashion",
+        "source_type": "contemporaneous_publication",
+        "as_of_basis": "printed release/dispatch date; OCR, case and whitespace normalized where applicable"
+      }
+    ],
+    "audit": "Manually checked question scope, event chronology, award/office category and subject; year-only query means December 31 UTC."
+  },
+  {
+    "id": "-4980452301598266766",
+    "cluster": "enwiki:Minister for Defence (Ireland)",
+    "question": "who is the minister for defence in ireland",
+    "dates": [
+      "2019-12-31",
+      "2021-03-07"
+    ],
+    "answers": [
+      "Leo Varadkar",
+      "Simon Coveney"
+    ],
+    "aliases": [
+      [
+        "Leo Varadkar"
+      ],
+      [
+        "Simon Coveney"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Minister for Defence (Ireland)",
+        "as_of": "2019-10-21",
+        "revision_timestamp": "2019-10-21T15:58:24Z",
+        "revision_id": 922349791,
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=922349791",
+        "text": "Minister for Defence (Ireland). Incumbent: Leo Varadkar.",
+        "relation": "Incumbent",
+        "raw_field": "incumbent",
+        "raw_value": "[[Leo Varadkar]]<ref name=\"Varadkar\">{{cite news|url=http://www.taoiseach.gov.ie/eng/Taoiseach_and_Government/List_of_Ministers_Ministers_of_State/ |title=List of Ministers and Ministers of State |publisher=Department of the Taoiseach |accessdate=2 July 2017}}</ref>",
+        "kind": "archived Wikipedia infobox field"
+      },
+      {
+        "title": "Minister for Defence (Ireland)",
+        "as_of": "2020-12-31",
+        "revision_timestamp": "2020-12-31T00:17:22Z",
+        "revision_id": 997324341,
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=997324341",
+        "text": "Minister for Defence (Ireland). Incumbent: Simon Coveney.",
+        "relation": "Incumbent",
+        "raw_field": "incumbent",
+        "raw_value": "[[Simon Coveney]]",
+        "kind": "archived Wikipedia infobox field"
+      }
+    ],
+    "date_precision": [
+      "day",
+      "day"
+    ],
+    "source": "SituatedQA dev + historical English Wikipedia",
+    "validation": "matched field and entity in both archived revisions"
+  },
+  {
+    "id": "-5444919067274671718",
+    "cluster": "enwiki:Academy Award for Best Picture",
+    "question": "who won the best picture in the oscars",
+    "dates": [
+      "2019-10-30",
+      "2020-07-30"
+    ],
+    "answers": [
+      "Green Book",
+      "Parasite"
+    ],
+    "aliases": [
+      [
+        "Green Book"
+      ],
+      [
+        "Parasite"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Academy Award for Best Picture",
+        "as_of": "2019-10-20",
+        "revision_timestamp": "2019-10-20T14:43:39Z",
+        "revision_id": 922186232,
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=922186232",
+        "text": "Academy Award for Best Picture. Current recipient: Green Book (2018).",
+        "relation": "Current recipient",
+        "raw_field": "holder",
+        "raw_value": "''[[Green Book (film)|Green Book]]'' ([[91st Academy Awards|2018]])",
+        "kind": "archived Wikipedia infobox field"
+      },
+      {
+        "title": "Academy Award for Best Picture",
+        "as_of": "2020-07-28",
+        "revision_timestamp": "2020-07-28T14:50:57Z",
+        "revision_id": 969981917,
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=969981917",
+        "text": "Academy Award for Best Picture. Current recipient: Parasite (2019).",
+        "relation": "Current recipient",
+        "raw_field": "holder",
+        "raw_value": "''[[Parasite (2019 film)|Parasite]]'' ([[92nd Academy Awards|2019]])",
+        "kind": "archived Wikipedia infobox field"
+      }
+    ],
+    "date_precision": [
+      "day",
+      "day"
+    ],
+    "source": "SituatedQA dev + historical English Wikipedia",
+    "validation": "matched field and entity in both archived revisions"
+  },
+  {
+    "id": "-6038879691505389432",
+    "cluster": "enwiki:Governor of Madhya Pradesh",
+    "question": "who became the new governor of madhya pradesh",
+    "dates": [
+      "2019-11-09",
+      "2020-12-15"
+    ],
+    "answers": [
+      "Lalji Tandon",
+      "Anandiben Patel"
+    ],
+    "aliases": [
+      [
+        "Lalji Tandon"
+      ],
+      [
+        "Anandiben Patel"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "List of governors of Madhya Pradesh",
+        "as_of": "2019-09-20",
+        "revision_timestamp": "2019-09-20T15:06:39Z",
+        "revision_id": 916769014,
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=916769014",
+        "text": "List of governors of Madhya Pradesh. Incumbent: Lalji Tandon.",
+        "relation": "Incumbent",
+        "raw_field": "incumbent",
+        "raw_value": "[[Lalji Tandon]]",
+        "kind": "archived Wikipedia infobox field"
+      },
+      {
+        "title": "List of governors of Madhya Pradesh",
+        "as_of": "2020-10-20",
+        "revision_timestamp": "2020-10-20T10:55:00Z",
+        "revision_id": 984493094,
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=984493094",
+        "text": "List of governors of Madhya Pradesh. Incumbent: Anandiben Patel (Additional Charge).",
+        "relation": "Incumbent",
+        "raw_field": "incumbent",
+        "raw_value": "[[Anandiben Patel]]<br />''{{small|(Additional Charge)}}''",
+        "kind": "archived Wikipedia infobox field"
+      }
+    ],
+    "date_precision": [
+      "day",
+      "day"
+    ],
+    "source": "SituatedQA dev + historical English Wikipedia",
+    "validation": "matched field and entity in both archived revisions"
+  },
+  {
+    "id": "-6047997140375916807",
+    "cluster": "tiger-woods-us-open-golf",
+    "question": "when's the last time tiger woods won the us open",
+    "dates": [
+      "2006-12-31",
+      "2013-12-31"
+    ],
+    "original_date_strings": [
+      "2006",
+      "2013"
+    ],
+    "answers": [
+      "2002",
+      "2008"
+    ],
+    "aliases": [
+      [
+        "2002"
+      ],
+      [
+        "2008"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "USGA — U.S. Open final",
+        "text": "Tiger Woods won the 2002 U.S. Open at Bethpage, finishing three strokes ahead of Phil Mickelson.",
+        "as_of": "2002-06-16",
+        "source_url": "https://www.usga.org/content/usga/home-page/articles/championship-archives/us-open/2002.html",
+        "source_type": "contemporaneous_publication",
+        "as_of_basis": "Publisher dateline of the linked report. Evidence text is a short factual paraphrase."
+      },
+      {
+        "title": "USGA — U.S. Open final",
+        "text": "Tiger Woods secured the 2008 U.S. Open at Torrey Pines after a playoff with Rocco Mediate.",
+        "as_of": "2008-06-16",
+        "source_url": "https://www.usga.org/content/usga/home-page/articles/championship-archives/us-open/2008.html",
+        "source_type": "contemporaneous_publication",
+        "as_of_basis": "Publisher dateline of the linked report. Evidence text is a short factual paraphrase."
+      }
+    ],
+    "audit": "Checked event and publication dates, official development labels and no intervening change to gold during the selected cutoffs. Year-only queries are read at December 31. Original question spelling retained."
+  },
+  {
+    "id": "-6265826361503753802",
+    "cluster": "so-you-think-you-can-dance-winner",
+    "question": "who won this year's so you think you can dance",
+    "dates": [
+      "2018-12-31",
+      "2019-12-31"
+    ],
+    "original_date_strings": [
+      "2018",
+      "2019"
+    ],
+    "answers": [
+      "Hannahlei Cabanilla",
+      "Bailey Muñoz"
+    ],
+    "aliases": [
+      [
+        "Hannahlei Cabanilla"
+      ],
+      [
+        "Bailey Muñoz"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Orange Unified School District — television competition",
+        "text": "Canyon High School alumna Hannahlei Cabanilla was named America's Favorite Dancer on So You Think You Can Dance.",
+        "as_of": "2018-09-13",
+        "source_url": "https://www.orangeusd.org/about-us/news/release-article/~board/2018/post/canyon-high-school-alumna-crowned-americas-favorite-dancer",
+        "source_type": "contemporaneous_publication",
+        "as_of_basis": "Publisher dateline of the linked report. Evidence text is a short factual paraphrase."
+      },
+      {
+        "title": "Fox affiliate WXXV — television competition",
+        "text": "Bailey Muñoz won the live season finale of So You Think You Can Dance on FOX.",
+        "as_of": "2019-09-17",
+        "source_url": "https://www.wxxv25.com/bailey-munoz-named-americas-favorite-dancer-season-finale-think-can-dance/",
+        "source_type": "contemporaneous_publication",
+        "as_of_basis": "Publisher dateline of the linked report. Evidence text is a short factual paraphrase."
+      }
+    ],
+    "audit": "Checked event and publication dates, official development labels and no intervening change to gold during the selected cutoffs. Year-only queries are read at December 31. Original question spelling retained."
+  },
+  {
+    "id": "-6389688961489141810",
+    "cluster": "enwiki:Minister of Information and Broadcasting (India)",
+    "question": "who is the information broadcasting minister of india",
+    "dates": [
+      "2018-10-07",
+      "2020-11-24"
+    ],
+    "answers": [
+      "Col. Rajyavardhan Singh Rathore",
+      "Prakash Javadekar"
+    ],
+    "aliases": [
+      [
+        "Col. Rajyavardhan Singh Rathore"
+      ],
+      [
+        "Prakash Javadekar"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Ministry of Information and Broadcasting (India)",
+        "as_of": "2018-09-15",
+        "revision_timestamp": "2018-09-15T17:08:49Z",
+        "revision_id": 859689543,
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=859689543",
+        "text": "Ministry of Information and Broadcasting (India). Minister: Rajyavardhan Singh Rathore.",
+        "relation": "Minister",
+        "raw_field": "minister1_name",
+        "raw_value": "[[Rajyavardhan Singh Rathore]]<ref>{{Cite news|url=https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/smriti-irani-removed-as-information-and-broadcasting-minister/articleshow/64164321.cms|title=Smriti Irani replaced by Rajyavardhan Rathore as I&B Minister - Times of India|work=The Times of India|access-date=2018-05-15}}</ref>",
+        "kind": "archived Wikipedia infobox field"
+      },
+      {
+        "title": "Ministry of Information and Broadcasting (India)",
+        "as_of": "2020-11-16",
+        "revision_timestamp": "2020-11-16T22:15:24Z",
+        "revision_id": 989073907,
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=989073907",
+        "text": "Ministry of Information and Broadcasting (India). Minister: Prakash Javadekar.",
+        "relation": "Minister",
+        "raw_field": "minister1_name",
+        "raw_value": "[[Prakash Javadekar]]",
+        "kind": "archived Wikipedia infobox field"
+      }
+    ],
+    "date_precision": [
+      "day",
+      "day"
+    ],
+    "source": "SituatedQA dev + historical English Wikipedia",
+    "validation": "matched field and entity in both archived revisions"
+  },
+  {
+    "id": "-7844101902268754591",
+    "cluster": "us-supreme-court-appointment",
+    "question": "who was most recently appointed supreme court justice",
+    "dates": [
+      "2019-12-21",
+      "2020-12-05"
+    ],
+    "original_date_strings": [
+      "December 21, 2019",
+      "December 05, 2020"
+    ],
+    "answers": [
+      "Brett Kavanaugh",
+      "Amy Coney Barrett"
+    ],
+    "aliases": [
+      [
+        "Brett Kavanaugh"
+      ],
+      [
+        "Amy Coney Barrett"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Supreme Court of the United States — announcement",
+        "text": "The Honorable Brett M. Kavanaugh will be sworn in as the 102nd Associate Justice of the Supreme Court on October 6, 2018.",
+        "as_of": "2018-10-06",
+        "source_url": "https://www.supremecourt.gov/publicinfo/press/pressreleases/pr_10-06-18",
+        "source_type": "contemporaneous_publication",
+        "as_of_basis": "printed release/dispatch date; OCR, case and whitespace normalized where applicable"
+      },
+      {
+        "title": "Supreme Court of the United States — announcement",
+        "text": "the Judicial Oath to the Honorable Amy Coney Barrett, as the 103rd Associate Justice of the Supreme Court",
+        "as_of": "2020-10-26",
+        "source_url": "https://www.supremecourt.gov/publicinfo/press/pressreleases/pr_10-26-20",
+        "source_type": "contemporaneous_publication",
+        "as_of_basis": "printed release/dispatch date; OCR, case and whitespace normalized where applicable"
+      }
+    ],
+    "audit": "Manually checked question scope, event chronology, award/office category and subject; year-only query means December 31 UTC."
+  },
+  {
+    "id": "-8488721476977524134",
+    "cluster": "enwiki:OPEC",
+    "question": "who is the current secretary general of opec",
+    "dates": [
+      "2010-09-12",
+      "2018-03-14"
+    ],
+    "answers": [
+      "Abdallah Salem el-Badri",
+      "Mohammed Sanusi Barkindo"
+    ],
+    "aliases": [
+      [
+        "Abdallah Salem el-Badri"
+      ],
+      [
+        "Mohammed Sanusi Barkindo"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "OPEC",
+        "as_of": "2010-09-06",
+        "revision_timestamp": "2010-09-06T20:12:52Z",
+        "revision_id": 383314260,
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=383314260",
+        "text": "OPEC. Secretary General: Abdallah Salem el-Badri (since January 1, 2007).",
+        "relation": "Secretary General",
+        "raw_field": "leader_name1",
+        "raw_value": "[[Abdallah Salem el-Badri]]<br/><small>(since January 1, 2007)</small>",
+        "kind": "archived Wikipedia infobox field"
+      },
+      {
+        "title": "OPEC",
+        "as_of": "2018-03-13",
+        "revision_timestamp": "2018-03-13T06:09:05Z",
+        "revision_id": 830175570,
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=830175570",
+        "text": "OPEC. Secretary General: Mohammed Barkindo.",
+        "relation": "Secretary General",
+        "raw_field": "leader_name1",
+        "raw_value": "[[Mohammed Barkindo]]",
+        "kind": "archived Wikipedia infobox field"
+      }
+    ],
+    "date_precision": [
+      "day",
+      "day"
+    ],
+    "source": "SituatedQA dev + historical English Wikipedia",
+    "validation": "matched field and entity in both archived revisions"
+  },
+  {
+    "id": "-8697680618933519343",
+    "cluster": "olympic-womens-singles-luge",
+    "question": "who won the women's luge at the olympics",
+    "dates": [
+      "2013-12-31",
+      "2020-12-31"
+    ],
+    "original_date_strings": [
+      "2013",
+      "2020"
+    ],
+    "answers": [
+      "Tatjana Hüfner",
+      "Natalie Geisenberger"
+    ],
+    "aliases": [
+      [
+        "Tatjana Hüfner"
+      ],
+      [
+        "Natalie Geisenberger"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Winter Olympics — women's singles luge, ABC/Reuters",
+        "text": "Germany's Tatjana Huefner claimed gold in the women's singles on Tuesday",
+        "as_of": "2010-02-17",
+        "source_url": "https://www.abc.net.au/news/2010-02-17/huefner-wins-second-luge-gold/334222",
+        "source_type": "contemporaneous_publication",
+        "as_of_basis": "printed release/dispatch date; OCR, case and whitespace normalized where applicable"
+      },
+      {
+        "title": "Canadian Olympic Committee — women's singles luge",
+        "text": "Natalie Geisenberger of Germany successfully defended her gold medal from four years ago, finishing in 3:05.232.",
+        "as_of": "2018-02-13",
+        "source_url": "https://olympic.ca/2018/02/13/gough-slides-to-bronze-for-canadas-first-ever-olympic-luge-medal/",
+        "source_type": "contemporaneous_publication",
+        "as_of_basis": "printed release/dispatch date; OCR, case and whitespace normalized where applicable"
+      }
+    ],
+    "audit": "Manually checked question scope, event chronology, award/office category and subject; year-only query means December 31 UTC."
+  },
+  {
+    "id": "-8864124330232932139",
+    "cluster": "enwiki:Karnataka Legislative Assembly",
+    "question": "who is the present speaker of karnataka legislative assembly",
+    "dates": [
+      "2018-12-23",
+      "2021-01-14"
+    ],
+    "answers": [
+      "K. R. Ramesh Kumar",
+      "Vishweshwar Hegde Kageri"
+    ],
+    "aliases": [
+      [
+        "K. R. Ramesh Kumar"
+      ],
+      [
+        "Vishweshwar Hegde Kageri"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Karnataka Legislative Assembly",
+        "as_of": "2018-12-18",
+        "revision_timestamp": "2018-12-18T03:31:05Z",
+        "revision_id": 874261567,
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=874261567",
+        "text": "Karnataka Legislative Assembly. Speaker: K. R. Ramesh Kumar.",
+        "relation": "Speaker",
+        "raw_field": "leader1",
+        "raw_value": "[[K. R. Ramesh Kumar]]",
+        "kind": "archived Wikipedia infobox field"
+      },
+      {
+        "title": "Karnataka Legislative Assembly",
+        "as_of": "2021-01-06",
+        "revision_timestamp": "2021-01-06T09:59:07Z",
+        "revision_id": 998639783,
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=998639783",
+        "text": "Karnataka Legislative Assembly. Speaker: Vishweshwar Hegde Kageri.",
+        "relation": "Speaker",
+        "raw_field": "leader1",
+        "raw_value": "'''[[Vishweshwar Hegde Kageri]]'''",
+        "kind": "archived Wikipedia infobox field"
+      }
+    ],
+    "date_precision": [
+      "day",
+      "day"
+    ],
+    "source": "SituatedQA dev + historical English Wikipedia",
+    "validation": "matched field and entity in both archived revisions"
+  },
+  {
+    "id": "1117378308255839634",
+    "cluster": "ncaa-mens-baseball-title",
+    "question": "who won the college world series men's",
+    "dates": [
+      "2018-12-31",
+      "2019-12-31"
+    ],
+    "original_date_strings": [
+      "2018",
+      "2019"
+    ],
+    "answers": [
+      "Oregon State",
+      "Vanderbilt"
+    ],
+    "aliases": [
+      [
+        "Oregon State"
+      ],
+      [
+        "Vanderbilt"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Men's College World Series — championship",
+        "text": "Oregon State notched its third College World Series Championship Thursday evening with a 5-0 win over Arkansas",
+        "as_of": "2018-06-28",
+        "source_url": "https://osubeavers.com/news/2018/6/28/baseball-oregon-state-wins-college-world-series?path=baseball",
+        "source_type": "contemporaneous_publication",
+        "as_of_basis": "printed release/dispatch date; OCR, case and whitespace normalized where applicable"
+      },
+      {
+        "title": "Men's College World Series — championship",
+        "text": "Vanderbilt’s baseball team clinched its second NCAA championship June 26, winning a final Game 3 against the Michigan Wolverines at the College World Series",
+        "as_of": "2019-08-20",
+        "source_url": "https://news.vanderbilt.edu/2019/08/20/vandy-boy-baseball-team-clinches-second-ncaa-championship/",
+        "source_type": "contemporaneous_publication",
+        "as_of_basis": "printed release/dispatch date; OCR, case and whitespace normalized where applicable"
+      }
+    ],
+    "audit": "Manually checked question scope, event chronology, award/office category and subject; year-only query means December 31 UTC."
+  },
+  {
+    "id": "1325556942782624176",
+    "cluster": "olympic-womens-figure-skating-singles",
+    "question": "who won the gold in women's singles figure skating",
+    "dates": [
+      "2015-12-31",
+      "2019-12-31"
+    ],
+    "original_date_strings": [
+      "2015",
+      "2019"
+    ],
+    "answers": [
+      "Adelina Sotnikova",
+      "Alina Zagitova"
+    ],
+    "aliases": [
+      [
+        "Adelina Sotnikova"
+      ],
+      [
+        "Alina Zagitova"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "International Skating Union — Olympic women's singles",
+        "text": "Russia's Adelina Sotnikova earned the Olympic ladies' singles gold medal in Sochi.",
+        "as_of": "2014-02-20",
+        "source_url": "https://isu-skating.com/en/news/olympic-winter-games-2014-adelina-sotnikova-rus-skates-off-with-gold/",
+        "source_type": "contemporaneous_publication",
+        "as_of_basis": "Publisher dateline of the linked report. Evidence text is a short factual paraphrase."
+      },
+      {
+        "title": "International Skating Union — Olympic women's singles",
+        "text": "Alina Zagitova won the Olympic gold medal over Evgenia Medvedeva at the Gangneung Ice Arena.",
+        "as_of": "2018-02-23",
+        "source_url": "https://isu-skating.com/en/news/alina-zagitova-edges-evgenia-medvedeva-to-claim-olympic-gold/",
+        "source_type": "contemporaneous_publication",
+        "as_of_basis": "Publisher dateline of the linked report. Evidence text is a short factual paraphrase."
+      }
+    ],
+    "audit": "Checked event and publication dates, official development labels and no intervening change to gold during the selected cutoffs. Year-only queries are read at December 31. Original question spelling retained."
+  },
+  {
+    "id": "1534529210376581065",
+    "cluster": "enwiki:Orange Is the New Black",
+    "question": "orange is the new black number of seasons",
+    "dates": [
+      "2019-05-22",
+      "2020-12-31"
+    ],
+    "answers": [
+      "6",
+      "7"
+    ],
+    "aliases": [
+      [
+        "6"
+      ],
+      [
+        "7"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Orange Is the New Black",
+        "as_of": "2019-05-20",
+        "revision_timestamp": "2019-05-20T11:53:49Z",
+        "revision_id": 897950643,
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=897950643",
+        "text": "Orange Is the New Black. Number of seasons: 6.",
+        "relation": "Number of seasons",
+        "raw_field": "num_seasons",
+        "raw_value": "6",
+        "kind": "archived Wikipedia infobox field"
+      },
+      {
+        "title": "Orange Is the New Black",
+        "as_of": "2020-12-20",
+        "revision_timestamp": "2020-12-20T21:01:25Z",
+        "revision_id": 995401294,
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=995401294",
+        "text": "Orange Is the New Black. Number of seasons: 7.",
+        "relation": "Number of seasons",
+        "raw_field": "num_seasons",
+        "raw_value": "7",
+        "kind": "archived Wikipedia infobox field"
+      }
+    ],
+    "date_precision": [
+      "day",
+      "day"
+    ],
+    "source": "SituatedQA dev + historical English Wikipedia",
+    "validation": "matched field and entity in both archived revisions"
+  },
+  {
+    "id": "16249599952448400",
+    "cluster": "enwiki:Friday Night Lights (TV series)",
+    "question": "how many seasons is there of friday night lights",
+    "dates": [
+      "2010-06-30",
+      "2020-09-20"
+    ],
+    "answers": [
+      "4",
+      "5"
+    ],
+    "aliases": [
+      [
+        "4"
+      ],
+      [
+        "5"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Friday Night Lights (TV series)",
+        "as_of": "2010-06-27",
+        "revision_timestamp": "2010-06-27T02:10:20Z",
+        "revision_id": 370341663,
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=370341663",
+        "text": "Friday Night Lights (TV series). Number of seasons: 4.",
+        "relation": "Number of seasons",
+        "raw_field": "num_seasons",
+        "raw_value": "4",
+        "kind": "archived Wikipedia infobox field"
+      },
+      {
+        "title": "Friday Night Lights (TV series)",
+        "as_of": "2020-09-06",
+        "revision_timestamp": "2020-09-06T23:52:17Z",
+        "revision_id": 977104770,
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=977104770",
+        "text": "Friday Night Lights (TV series). Number of seasons: 5.",
+        "relation": "Number of seasons",
+        "raw_field": "num_seasons",
+        "raw_value": "5",
+        "kind": "archived Wikipedia infobox field"
+      }
+    ],
+    "date_precision": [
+      "day",
+      "day"
+    ],
+    "source": "SituatedQA dev + historical English Wikipedia",
+    "validation": "matched field and entity in both archived revisions"
+  },
+  {
+    "id": "1989938489654289884",
+    "cluster": "novak-djokovic-latest-major",
+    "question": "when was the last time novak djokovic won a grand slam",
+    "dates": [
+      "2019-12-31",
+      "2020-12-31"
+    ],
+    "original_date_strings": [
+      "2019",
+      "2020"
+    ],
+    "answers": [
+      "2019 Wimbledon",
+      "2020 Australian Open"
+    ],
+    "aliases": [
+      [
+        "2019 Wimbledon",
+        "Wimbledon 2019"
+      ],
+      [
+        "2020 Australian Open",
+        "Australian Open 2020"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Novak Djokovic — men's Grand Slam singles",
+        "text": "Novak Djokovic retained the Wimbledon title in 2019, beating Roger Federer in the final.",
+        "as_of": "2019-07-14",
+        "source_url": "https://novakdjokovic.com/en/news/tennis/novak-beats-roger-in-epic-wins-fifth-wimbledon-crown/",
+        "source_type": "contemporaneous_publication",
+        "as_of_basis": "Publisher dateline of the linked report. Evidence text is a short factual paraphrase."
+      },
+      {
+        "title": "ATP Tour — men's Grand Slam singles",
+        "text": "Novak Djokovic won his eighth Australian Open in 2020 after defeating Dominic Thiem.",
+        "as_of": "2020-02-02",
+        "source_url": "https://www.atptour.com/en/news/djokovic-thiem-2020-australian-open-final-sets",
+        "source_type": "contemporaneous_publication",
+        "as_of_basis": "Publisher dateline of the linked report. Evidence text is a short factual paraphrase."
+      }
+    ],
+    "audit": "Checked event and publication dates, official development labels and no intervening change to gold during the selected cutoffs. Year-only queries are read at December 31. Original question spelling retained."
+  },
+  {
+    "id": "2177118760125934773",
+    "cluster": "enwiki:Chief of the Naval Staff (India)",
+    "question": "who is the chief of indian navy at present",
+    "dates": [
+      "2016-12-22",
+      "2021-03-02"
+    ],
+    "answers": [
+      "Sunil Lanba",
+      "Karambir Singh"
+    ],
+    "aliases": [
+      [
+        "Sunil Lanba",
+        "Admiral Sunil Lanba"
+      ],
+      [
+        "Karambir Singh",
+        "Admiral Karambir Singh"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Chief of the Naval Staff (India)",
+        "as_of": "2016-12-16",
+        "revision_timestamp": "2016-12-16T14:56:35Z",
+        "revision_id": 755151876,
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=755151876",
+        "text": "Chief of the Naval Staff (India). Incumbent: Admiral Sunil Lanba.",
+        "relation": "Incumbent",
+        "raw_field": "incumbent",
+        "raw_value": "[[Admiral Sunil Lanba]]",
+        "kind": "archived Wikipedia infobox field"
+      },
+      {
+        "title": "Chief of the Naval Staff (India)",
+        "as_of": "2021-01-16",
+        "revision_timestamp": "2021-01-16T06:09:59Z",
+        "revision_id": 1000684547,
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1000684547",
+        "text": "Chief of the Naval Staff (India). Incumbent: Admiral Karambir Singh, PVSM, AVSM.",
+        "relation": "Incumbent",
+        "raw_field": "incumbent",
+        "raw_value": "[[Admiral (India)|Admiral]] [[Karambir Singh]], [[PVSM]], [[AVSM]]",
+        "kind": "archived Wikipedia infobox field"
+      }
+    ],
+    "date_precision": [
+      "day",
+      "day"
+    ],
+    "source": "SituatedQA dev + historical English Wikipedia",
+    "validation": "matched field and entity in both archived revisions"
+  },
+  {
+    "id": "2503238194604993882",
+    "cluster": "enwiki:Governor of the United States Virgin Islands",
+    "question": "who is the governor of the virgin islands",
+    "dates": [
+      "2017-06-07",
+      "2020-06-25"
+    ],
+    "answers": [
+      "Kenneth Mapp",
+      "Albert Bryan"
+    ],
+    "aliases": [
+      [
+        "Kenneth Mapp"
+      ],
+      [
+        "Albert Bryan"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "List of governors of the United States Virgin Islands",
+        "as_of": "2017-05-18",
+        "revision_timestamp": "2017-05-18T02:38:49Z",
+        "revision_id": 780939806,
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=780939806",
+        "text": "List of governors of the United States Virgin Islands. Incumbent: Kenneth Mapp.",
+        "relation": "Incumbent",
+        "raw_field": "governor list; term-end = Incumbent",
+        "raw_value": "Kenneth Mapp",
+        "kind": "archived Wikipedia infobox field"
+      },
+      {
+        "title": "List of governors of the United States Virgin Islands",
+        "as_of": "2020-04-24",
+        "revision_timestamp": "2020-04-24T21:37:06Z",
+        "revision_id": 952940660,
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=952940660",
+        "text": "List of governors of the United States Virgin Islands. Incumbent: Albert Bryan.",
+        "relation": "Incumbent",
+        "raw_field": "incumbent",
+        "raw_value": "[[Albert Bryan (politician)|Albert Bryan]]",
+        "kind": "archived Wikipedia infobox field"
+      }
+    ],
+    "date_precision": [
+      "day",
+      "day"
+    ],
+    "source": "SituatedQA dev + historical English Wikipedia",
+    "validation": "matched field and entity in both archived revisions"
+  },
+  {
+    "id": "2813684577876516528",
+    "cluster": "enwiki:Making a Murderer",
+    "question": "how many episodes of making a murderer are there",
+    "dates": [
+      "2017-02-12",
+      "2019-11-11"
+    ],
+    "answers": [
+      "10",
+      "20"
+    ],
+    "aliases": [
+      [
+        "10"
+      ],
+      [
+        "20"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Making a Murderer",
+        "as_of": "2017-02-09",
+        "revision_timestamp": "2017-02-09T20:17:44Z",
+        "revision_id": 764591501,
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=764591501",
+        "text": "Making a Murderer. Number of episodes: 10.",
+        "relation": "Number of episodes",
+        "raw_field": "num_episodes",
+        "raw_value": "10",
+        "kind": "archived Wikipedia infobox field"
+      },
+      {
+        "title": "Making a Murderer",
+        "as_of": "2019-11-06",
+        "revision_timestamp": "2019-11-06T14:30:06Z",
+        "revision_id": 924882831,
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=924882831",
+        "text": "Making a Murderer. Number of episodes: 20.",
+        "relation": "Number of episodes",
+        "raw_field": "num_episodes",
+        "raw_value": "20",
+        "kind": "archived Wikipedia infobox field"
+      }
+    ],
+    "date_precision": [
+      "day",
+      "day"
+    ],
+    "source": "SituatedQA dev + historical English Wikipedia",
+    "validation": "matched field and entity in both archived revisions"
+  },
+  {
+    "id": "3847174049231925066",
+    "cluster": "us-open-tennis-mens-doubles-champions",
+    "question": "who won the men's doubles at the us open",
+    "dates": [
+      "2019-12-31",
+      "2020-12-31"
+    ],
+    "original_date_strings": [
+      "2019",
+      "2020"
+    ],
+    "answers": [
+      "Juan Sebastián Cabal and Robert Farah",
+      "Mate Pavić and Bruno Soares"
+    ],
+    "aliases": [
+      [
+        "Juan Sebastián Cabal and Robert Farah",
+        "Juan Sebastián Cabal Robert Farah"
+      ],
+      [
+        "Mate Pavić and Bruno Soares",
+        "Mate Pavić Bruno Soares"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "USTA — US Open men's doubles",
+        "text": "Juan Sebastián Cabal and Robert Farah won the men's doubles championship at the 2019 US Open.",
+        "as_of": "2019-09-06",
+        "source_url": "https://www.usopen.org/en_US/news/articles/2019-09-06/juan_sebastian_cabal_and_robert_farah_capture_2019_us_open_mens_doubles_title.html",
+        "source_type": "contemporaneous_publication",
+        "as_of_basis": "Publisher dateline of the linked report. Evidence text is a short factual paraphrase."
+      },
+      {
+        "title": "USTA — US Open men's doubles",
+        "text": "Croatia's Mate Pavić and Brazil's Bruno Soares took the men's doubles title at the 2020 US Open.",
+        "as_of": "2020-09-10",
+        "source_url": "https://www.usopen.org/en_US/news/articles/2020-09-10/2020-09-10_mate_pavic_bruno_soares_win_mens_doubles_title_at_2020_us_open.html",
+        "source_type": "contemporaneous_publication",
+        "as_of_basis": "Publisher dateline of the linked report. Evidence text is a short factual paraphrase."
+      }
+    ],
+    "audit": "Checked event and publication dates, official development labels and no intervening change to gold during the selected cutoffs. Year-only queries are read at December 31. Original question spelling retained."
+  },
+  {
+    "id": "3895510272033333545",
+    "cluster": "enwiki:Abia State",
+    "question": "what is the name of governor of abia state",
+    "dates": [
+      "2011-09-15",
+      "2018-10-06"
+    ],
+    "answers": [
+      "Theodore A. Orji",
+      "Okezie Ikpeazu"
+    ],
+    "aliases": [
+      [
+        "Theodore A. Orji"
+      ],
+      [
+        "Okezie Ikpeazu"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Abia State",
+        "as_of": "2011-08-28",
+        "revision_timestamp": "2011-08-28T18:39:05Z",
+        "revision_id": 447176836,
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=447176836",
+        "text": "Abia State. Governor: Theodore Orji.",
+        "relation": "Governor",
+        "raw_field": "leader_name",
+        "raw_value": "[[Theodore Orji]]",
+        "kind": "archived Wikipedia infobox field"
+      },
+      {
+        "title": "Abia State",
+        "as_of": "2018-09-03",
+        "revision_timestamp": "2018-09-03T01:57:02Z",
+        "revision_id": 857793372,
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=857793372",
+        "text": "Abia State. Governor: Okezie Ikpeazu.",
+        "relation": "Governor",
+        "raw_field": "leader_name",
+        "raw_value": "[[Okezie Ikpeazu]]",
+        "kind": "archived Wikipedia infobox field"
+      }
+    ],
+    "date_precision": [
+      "day",
+      "day"
+    ],
+    "source": "SituatedQA dev + historical English Wikipedia",
+    "validation": "matched field and entity in both archived revisions"
+  },
+  {
+    "id": "5739818953425536581",
+    "cluster": "enwiki:The Punisher (TV series)",
+    "question": "how many episodes are there of the punisher on netflix",
+    "dates": [
+      "2018-05-17",
+      "2020-02-27"
+    ],
+    "answers": [
+      "13",
+      "26"
+    ],
+    "aliases": [
+      [
+        "13"
+      ],
+      [
+        "26"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "The Punisher (TV series)",
+        "as_of": "2018-05-10",
+        "revision_timestamp": "2018-05-10T21:26:17Z",
+        "revision_id": 840595059,
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=840595059",
+        "text": "The Punisher (TV series). Number of episodes: 13.",
+        "relation": "Number of episodes",
+        "raw_field": "num_episodes",
+        "raw_value": "<onlyinclude>13</onlyinclude>",
+        "kind": "archived Wikipedia infobox field"
+      },
+      {
+        "title": "The Punisher (TV series)",
+        "as_of": "2020-01-31",
+        "revision_timestamp": "2020-01-31T19:06:45Z",
+        "revision_id": 938525224,
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=938525224",
+        "text": "The Punisher (TV series). Number of episodes: 26.",
+        "relation": "Number of episodes",
+        "raw_field": "num_episodes",
+        "raw_value": "26",
+        "kind": "archived Wikipedia infobox field"
+      }
+    ],
+    "date_precision": [
+      "day",
+      "day"
+    ],
+    "source": "SituatedQA dev + historical English Wikipedia",
+    "validation": "matched field and entity in both archived revisions"
+  },
+  {
+    "id": "5808041995654311727",
+    "cluster": "chicago-blackhawks-stanley-cups",
+    "question": "how many times have the chicago blackhawks won the stanley cup",
+    "dates": [
+      "2014-12-31",
+      "2016-12-31"
+    ],
+    "original_date_strings": [
+      "2014",
+      "2016"
+    ],
+    "answers": [
+      "5",
+      "6"
+    ],
+    "aliases": [
+      [
+        "5"
+      ],
+      [
+        "6"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "U.S. Senate — Chicago Blackhawks championship",
+        "text": "For the fifth time since 1926 and the second time in four seasons, the Chicago Blackhawks are the Stanley Cup champions.",
+        "as_of": "2013-06-26",
+        "source_url": "https://www.congress.gov/113/crec/2013/06/26/CREC-2013-06-26.pdf",
+        "source_type": "contemporaneous_publication",
+        "as_of_basis": "printed release/dispatch date; OCR, case and whitespace normalized where applicable"
+      },
+      {
+        "title": "U.S. Senate — Chicago Blackhawks championship",
+        "text": "the Blackhawks won their sixth Stanley Cup, tying the Boston Bruins for fourth on the franchise list of most titles won",
+        "as_of": "2015-06-18",
+        "source_url": "https://www.govinfo.gov/content/pkg/BILLS-114sres205ats/html/BILLS-114sres205ats.htm",
+        "source_type": "contemporaneous_publication",
+        "as_of_basis": "printed release/dispatch date; OCR, case and whitespace normalized where applicable"
+      }
+    ],
+    "audit": "Manually checked question scope, event chronology, award/office category and subject; year-only query means December 31 UTC."
+  },
+  {
+    "id": "628415519387968762",
+    "cluster": "enwiki:United States Secretary of Education",
+    "question": "who is the secretary of the department of education",
+    "dates": [
+      "2018-03-31",
+      "2021-03-03"
+    ],
+    "answers": [
+      "Betsy DeVos",
+      "Miguel Cardona"
+    ],
+    "aliases": [
+      [
+        "Betsy DeVos"
+      ],
+      [
+        "Miguel Cardona"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "United States Secretary of Education",
+        "as_of": "2018-03-28",
+        "revision_timestamp": "2018-03-28T23:59:16Z",
+        "revision_id": 832972956,
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=832972956",
+        "text": "United States Secretary of Education. Incumbent: Betsy DeVos.",
+        "relation": "Incumbent",
+        "raw_field": "incumbent",
+        "raw_value": "[[Betsy DeVos]]",
+        "kind": "archived Wikipedia infobox field"
+      },
+      {
+        "title": "United States Secretary of Education",
+        "as_of": "2021-03-02",
+        "revision_timestamp": "2021-03-02T22:39:07Z",
+        "revision_id": 1009912218,
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1009912218",
+        "text": "United States Secretary of Education. Incumbent: Miguel Cardona.",
+        "relation": "Incumbent",
+        "raw_field": "incumbent",
+        "raw_value": "[[Miguel Cardona]]",
+        "kind": "archived Wikipedia infobox field"
+      }
+    ],
+    "date_precision": [
+      "day",
+      "day"
+    ],
+    "source": "SituatedQA dev + historical English Wikipedia",
+    "validation": "matched field and entity in both archived revisions"
+  },
+  {
+    "id": "8739184774005456513",
+    "cluster": "enwiki:Director of the Central Intelligence Agency",
+    "question": "who is the current us director of the cia",
+    "dates": [
+      "2019-11-20",
+      "2021-03-16"
+    ],
+    "answers": [
+      "Gina Haspel",
+      "David Cohen"
+    ],
+    "aliases": [
+      [
+        "Gina Haspel"
+      ],
+      [
+        "David Cohen"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Director of the Central Intelligence Agency",
+        "as_of": "2019-10-13",
+        "revision_timestamp": "2019-10-13T23:09:31Z",
+        "revision_id": 921108481,
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=921108481",
+        "text": "Director of the Central Intelligence Agency. Incumbent: Gina Haspel.",
+        "relation": "Incumbent",
+        "raw_field": "incumbent",
+        "raw_value": "[[Gina Haspel]]",
+        "kind": "archived Wikipedia infobox field"
+      },
+      {
+        "title": "Director of the Central Intelligence Agency",
+        "as_of": "2021-03-10",
+        "revision_timestamp": "2021-03-10T23:53:48Z",
+        "revision_id": 1011453707,
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1011453707",
+        "text": "Director of the Central Intelligence Agency. Incumbent: David Cohen Acting.",
+        "relation": "Incumbent",
+        "raw_field": "incumbent",
+        "raw_value": "[[David S. Cohen (attorney)|David Cohen]] <br>Acting",
+        "kind": "archived Wikipedia infobox field"
+      }
+    ],
+    "date_precision": [
+      "day",
+      "day"
+    ],
+    "source": "SituatedQA dev + historical English Wikipedia",
+    "validation": "matched field and entity in both archived revisions"
+  },
+  {
+    "id": "9053415372830602125",
+    "cluster": "emmy-limited-lead-actress",
+    "question": "who won outstanding lead actress in a limited series or movie",
+    "dates": [
+      "2019-12-31",
+      "2020-12-31"
+    ],
+    "original_date_strings": [
+      "2019",
+      "2020"
+    ],
+    "answers": [
+      "Michelle Williams",
+      "Regina King"
+    ],
+    "aliases": [
+      [
+        "Michelle Williams"
+      ],
+      [
+        "Regina King"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "71st Emmy Awards — recipients",
+        "text": "OUTSTANDING LEAD ACTRESS IN A LIMITED SERIES OR MOVIE: MICHELLE WILLIAMS as Gwen Verdon",
+        "as_of": "2019-09-22",
+        "source_url": "https://www.televisionacademy.com/files/assets/press/71st-emmy-winners-v1.pdf",
+        "source_type": "contemporaneous_publication",
+        "as_of_basis": "printed release/dispatch date; OCR, case and whitespace normalized where applicable"
+      },
+      {
+        "title": "72nd Emmy Awards — recipients",
+        "text": "OUTSTANDING LEAD ACTRESS IN A LIMITED SERIES OR MOVIE: REGINA KING as Angela Abar / Sister Night",
+        "as_of": "2020-09-20",
+        "source_url": "https://www.televisionacademy.com/files/assets/press/emmys-200920-v1.pdf",
+        "source_type": "contemporaneous_publication",
+        "as_of_basis": "printed release/dispatch date; OCR, case and whitespace normalized where applicable"
+      }
+    ],
+    "audit": "Manually checked question scope, event chronology, award/office category and subject; year-only query means December 31 UTC."
+  }
+]

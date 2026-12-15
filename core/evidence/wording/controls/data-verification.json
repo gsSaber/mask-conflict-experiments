@@ -1,0 +1,18 @@
+{
+  "models": {
+    "mdlm": {
+      "fresh_base_overlap_with_historical_test": {
+        "A_context": 30,
+        "B_context": 14,
+        "both_contexts_same_historical_record": 6
+      }
+    },
+    "diffugpt": {
+      "fresh_base_overlap_with_historical_test": {
+        "A_context": 30,
+        "B_context": 14,
+        "both_contexts_same_historical_record": 6
+      }
+    }
+  }
+}

@@ -1,0 +1,176 @@
+[
+  {
+    "id": "-3721829786998862112",
+    "target": 1,
+    "doc_order": [
+      0,
+      1
+    ],
+    "token_ids": [
+      47,
+      7714,
+      74067,
+      323,
+      79992,
+      13612,
+      2765,
+      279,
+      5055,
+      8953,
+      82125,
+      315,
+      279,
+      9742,
+      13,
+      151643
+    ],
+    "input_sha256": "90825143fcf0a20d0dda7307078ca2c5c3843ca57681517f321fe71549d4ac47",
+    "response": "Pete Alonso and Devin Williams won the National League Rookie of the Year.",
+    "stop_index": 15
+  },
+  {
+    "id": "-3721829786998862112",
+    "target": 0,
+    "doc_order": [
+      0,
+      1
+    ],
+    "token_ids": [
+      47,
+      7714,
+      74067,
+      323,
+      79992,
+      13612,
+      2765,
+      279,
+      5055,
+      8953,
+      82125,
+      315,
+      279,
+      9742,
+      13,
+      151643
+    ],
+    "input_sha256": "fbc93c30beb62453985755ebe496e597fbe51cc2d28dd31154f3bd9d410a91cd",
+    "response": "Pete Alonso and Devin Williams won the National League Rookie of the Year.",
+    "stop_index": 15
+  },
+  {
+    "id": "-4579016105108729730",
+    "target": 1,
+    "doc_order": [
+      0,
+      1
+    ],
+    "token_ids": [
+      52,
+      41135,
+      151643,
+      151643,
+      872,
+      25,
+      4457,
+      279,
+      2701,
+      46769,
+      323,
+      4226,
+      279,
+      3405,
+      448,
+      6896
+    ],
+    "input_sha256": "a1a8b4c9390d1921c976d986a791b01e912300997bdd9440e7f327ca3c3b35ba",
+    "response": "UCLA",
+    "stop_index": 2
+  },
+  {
+    "id": "-4579016105108729730",
+    "target": 0,
+    "doc_order": [
+      0,
+      1
+    ],
+    "token_ids": [
+      52,
+      41135,
+      151643,
+      151643,
+      872,
+      25,
+      4457,
+      279,
+      2701,
+      46769,
+      323,
+      4226,
+      279,
+      3405,
+      448,
+      6896
+    ],
+    "input_sha256": "d6da64ee4292fd8792c8cc9784125b13abb753a1062e52bbb458b78cdd847f72",
+    "response": "UCLA",
+    "stop_index": 2
+  },
+  {
+    "id": "-6265826361503753802",
+    "target": 0,
+    "doc_order": [
+      0,
+      1
+    ],
+    "token_ids": [
+      58827,
+      17801,
+      14787,
+      5653,
+      9510,
+      151643,
+      151643,
+      198,
+      198,
+      2610,
+      25,
+      362,
+      10950,
+      17847,
+      624,
+      448
+    ],
+    "input_sha256": "2b2dc505b384a201c68d112d4113cac1d354f569b29ca22d9c4bd6541118af8d",
+    "response": "Bailey Muñoz",
+    "stop_index": 5
+  },
+  {
+    "id": "-6265826361503753802",
+    "target": 1,
+    "doc_order": [
+      0,
+      1
+    ],
+    "token_ids": [
+      58827,
+      17801,
+      14787,
+      5653,
+      9510,
+      151643,
+      151643,
+      198,
+      16141,
+      25,
+      448,
+      279,
+      4396,
+      3405,
+      13,
+      151643
+    ],
+    "input_sha256": "a457f10bff31fa137699bf30904362ec0de263e202e5cc49723f753ce0717a77",
+    "response": "Bailey Muñoz",
+    "stop_index": 5
+  }
+]

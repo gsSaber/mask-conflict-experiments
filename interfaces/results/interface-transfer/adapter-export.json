@@ -1,0 +1,61 @@
+{
+  "artifact_sha256": "55d51e49107d096d00cc4d571f7d07ee0578efcf96b9b7fc51d111f1a8d7c4bb",
+  "bytes": 81674230,
+  "files": {
+    "qwen-11.safetensors": {
+      "sha256": "b3950be169452b2227070f5a3cc6b881478b1489e076974ff601c759f1ecedf5",
+      "original_checkpoint_sha256": "c39960be00df341f23de49d980876ccb774fb222079140beb52ba8436985a6a0",
+      "tensors": 224,
+      "parameters": 2293760,
+      "seed": 11,
+      "step": 160,
+      "base": "dllm-hub/Qwen3-0.6B-diffusion-mdlm-v0.1@c8d24a3f4adaeef46881b450e1bf7d1005203bd7"
+    },
+    "qwen-22.safetensors": {
+      "sha256": "fe65301c81a04db256bea46246d57713eb2f05599717cd2c27bdba4636c6e72f",
+      "original_checkpoint_sha256": "e4c972d329df41173b20ba6560c65f953188abe5657c1cbe9d75966706beaade",
+      "tensors": 224,
+      "parameters": 2293760,
+      "seed": 22,
+      "step": 160,
+      "base": "dllm-hub/Qwen3-0.6B-diffusion-mdlm-v0.1@c8d24a3f4adaeef46881b450e1bf7d1005203bd7"
+    },
+    "qwen-33.safetensors": {
+      "sha256": "4db88ca8e03a321cf5de8e3fc55e466e6dc9e69c74cc45996a9ed88e9f634161",
+      "original_checkpoint_sha256": "01efb3ccd8418ab6617cd5e459a400658a9c028fc3718643e33dad42cd510afe",
+      "tensors": 224,
+      "parameters": 2293760,
+      "seed": 33,
+      "step": 160,
+      "base": "dllm-hub/Qwen3-0.6B-diffusion-mdlm-v0.1@c8d24a3f4adaeef46881b450e1bf7d1005203bd7"
+    },
+    "dream-11.safetensors": {
+      "sha256": "c0fdce10435999301bf79fba58fbe4a02d3036a7531f8bb0959dddb4656e5c16",
+      "original_checkpoint_sha256": "2b9a8c407fc86e3ff96d3accf01a63088da0ac0d0e4c8f540ffae0ac0e61dd2f",
+      "tensors": 224,
+      "parameters": 5046272,
+      "seed": 11,
+      "step": 400,
+      "base": "Dream-org/Dream-v0-Instruct-7B@05334cb9faaf763692dcf9d8737c642be2b2a6ae"
+    },
+    "dream-22.safetensors": {
+      "sha256": "7a8317ff9e0ff0327b784a56d9315a57470554adba29b685b6fbf55a22c5a7fa",
+      "original_checkpoint_sha256": "b6bb5525453b6f2fdc15525aa23bb6aa66129657e5819e7c0ffb3e60e04ab4b4",
+      "tensors": 224,
+      "parameters": 5046272,
+      "seed": 22,
+      "step": 400,
+      "base": "Dream-org/Dream-v0-Instruct-7B@05334cb9faaf763692dcf9d8737c642be2b2a6ae"
+    },
+    "dream-33.safetensors": {
+      "sha256": "f7b07f9fca351f729bcd6530ffb49f0e8b84aa2bd4ac9924c20a8e22de895957",
+      "original_checkpoint_sha256": "da9ad9d2f8e084218c0b571ee794f1c97fe72a91b63e7746ad6bf78686b002ab",
+      "tensors": 224,
+      "parameters": 5046272,
+      "seed": 33,
+      "step": 400,
+      "base": "Dream-org/Dream-v0-Instruct-7B@05334cb9faaf763692dcf9d8737c642be2b2a6ae"
+    }
+  },
+  "roundtrip_equal": true
+}

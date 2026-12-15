@@ -1,0 +1,39 @@
+{
+  "cross_subjects": 0,
+  "cross_subject_as_answer_pairs": [
+    [
+      "6203839542590166972",
+      "Q317008_P54"
+    ]
+  ],
+  "panels": {
+    "situated": {
+      "sensitivity_n": 28,
+      "drop_ids": [
+        "6203839542590166972"
+      ],
+      "format_change": 0.3973214285714286,
+      "mixed_pair_change": -0.4761904761904761,
+      "mixed_minus_single_change": -0.369047619047619,
+      "native_correct_change": 0.09672619047619047,
+      "all_four_input_manifests_equal": true,
+      "n_distinct_new_prompts": 348,
+      "shared_prompt_hashes_with_dev_or_other_panel": 0,
+      "all_archived_parity_checks_pass": true
+    },
+    "templama": {
+      "sensitivity_n": 47,
+      "drop_ids": [
+        "Q317008_P54"
+      ],
+      "format_change": 0.32978723404255317,
+      "mixed_pair_change": -0.12765957446808507,
+      "mixed_minus_single_change": -0.12765957446808507,
+      "native_correct_change": 0.007978723404255317,
+      "all_four_input_manifests_equal": true,
+      "n_distinct_new_prompts": 576,
+      "shared_prompt_hashes_with_dev_or_other_panel": 0,
+      "all_archived_parity_checks_pass": true
+    }
+  }
+}

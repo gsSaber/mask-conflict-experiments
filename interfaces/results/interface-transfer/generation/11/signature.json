@@ -1,0 +1,30 @@
+{
+  "state": "11",
+  "weight_spec": {
+    "state": "11",
+    "revision": "05334cb9faaf763692dcf9d8737c642be2b2a6ae",
+    "weight_manifest_sha256": "3a1f7bfad52742b9e0fd36a7425c9ba515006f8caf3fb3f180290762432ce619",
+    "adapter_sha256": "2b9a8c407fc86e3ff96d3accf01a63088da0ac0d0e4c8f540ffae0ac0e61dd2f"
+  },
+  "generation_source_sha256": "7f8ad01484898946b3c9c9d5ebc85e5ac726061d0fa7b4a522c4b8110c13a921",
+  "model_source_sha256": "3166e789f0d69beb1f4fbdee2317953d1c1c3b9bc21479b109afc5dd059de5b3",
+  "protocol": "95b35b720529c24ea17ef1872fbd2a4baf4305f16e1e5ea081777f0ba428df56",
+  "inputs": [
+    "ea920a83bf26882c9efe72105ae77555312d71c81d10492d2c14951c554ebd98",
+    "f9d562010b000383eef85f79ae5f1ad9b118b832a9951716e51142371a4b0674"
+  ],
+  "method": "501ce70518d9f3f579745a17e313130f65f199180e16baeafdb48645e25d746b",
+  "prompt_method": "e315e699b8a9d5cc8c0433327d022006b7bb75d36a066d6956d9d8596cd3b256",
+  "slots": 16,
+  "steps": 8,
+  "batch": 6,
+  "algorithm": "maskgit_plus",
+  "temperature": 0,
+  "alg_temp": 0,
+  "dtype": "float32",
+  "torch": "2.15.0",
+  "stops": [
+    151643,
+    151645
+  ]
+}

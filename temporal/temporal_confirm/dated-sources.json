@@ -1,0 +1,366 @@
+[
+  {
+    "id": "-6091423745844088608",
+    "entity": "National League Most Valuable Player Award",
+    "query_dates": [
+      "2019",
+      "2020"
+    ],
+    "answers": [
+      "Cody Bellinger",
+      "Freddie Freeman"
+    ],
+    "docs": [
+      {
+        "as_of": "2019-11-15",
+        "title": "National League Most Valuable Player Award",
+        "source_url": "https://www.mlb.com/news/cody-bellinger-2019-nl-mvp-award?sf112486253=1",
+        "text": "Cody Bellinger was named the 2019 National League Most Valuable Player."
+      },
+      {
+        "as_of": "2020-11-13",
+        "title": "National League Most Valuable Player Award",
+        "source_url": "https://www.mlb.com/press-release/press-release-freddie-freeman-named-nl-most-valuable-player",
+        "text": "Freddie Freeman of Atlanta won the 2020 National League Most Valuable Player award."
+      }
+    ]
+  },
+  {
+    "id": "-4656412633124562768",
+    "entity": "CMA Entertainer of the Year",
+    "query_dates": [
+      "2019",
+      "2020"
+    ],
+    "answers": [
+      "Garth Brooks",
+      "Eric Church"
+    ],
+    "docs": [
+      {
+        "as_of": "2019-11-18",
+        "title": "CMA Entertainer of the Year",
+        "source_url": "https://www.cmaworld.com/winners-announced-at-the-53rd-annual-cma-awards/",
+        "text": "Garth Brooks won Entertainer of the Year at the 53rd annual CMA Awards."
+      },
+      {
+        "as_of": "2020-11-11",
+        "title": "CMA Entertainer of the Year",
+        "source_url": "https://www.cmaworld.com/cma-awards-2020-big-wins-riveting-performances-and-touching-tributes/",
+        "text": "Eric Church received the Entertainer of the Year award at the 54th Annual CMA Awards."
+      }
+    ]
+  },
+  {
+    "id": "-6317843198214421041",
+    "entity": "Women's Royal Rumble",
+    "query_dates": [
+      "2020",
+      "2021"
+    ],
+    "answers": [
+      "Charlotte Flair",
+      "Bianca Belair"
+    ],
+    "docs": [
+      {
+        "as_of": "2020-01-26",
+        "title": "Women's Royal Rumble",
+        "source_url": "https://www.wwe.com/shows/royalrumble/2020/2020-womens-royal-rumble-match-results",
+        "text": "Charlotte Flair eliminated Shayna Baszler to win the Women's Royal Rumble Match."
+      },
+      {
+        "as_of": "2021-01-31",
+        "title": "Women's Royal Rumble",
+        "source_url": "https://www.wwe.com/shows/royalrumble/01-31-2021/womens-royal-rumble-match-results",
+        "text": "Bianca Belair won the Women's Royal Rumble Match."
+      }
+    ]
+  },
+  {
+    "id": "6203839542590166972",
+    "entity": "Kentucky Wildcats men's basketball",
+    "query_dates": [
+      "2008",
+      "2015"
+    ],
+    "answers": [
+      "Billy Gillispie",
+      "John Calipari"
+    ],
+    "docs": [
+      {
+        "as_of": "2007-04-06",
+        "title": "Kentucky Wildcats men's basketball",
+        "source_url": "https://ukathletics.com/news/2007/04/06/55aeaf50e4b05936b8463f5d-131468070291343330/",
+        "text": "The University of Kentucky named Billy Gillispie its 21st men's basketball head coach."
+      },
+      {
+        "as_of": "2009-04-01",
+        "title": "Kentucky Wildcats men's basketball",
+        "source_url": "https://ukathletics.com/news/2009/04/01/55aeb96ce4b05936b84663db-131468040529828290/",
+        "text": "Kentucky named John Calipari the 22nd head coach of its men's basketball team."
+      }
+    ]
+  },
+  {
+    "id": "-2796541333611735730",
+    "entity": "Army–Navy Game",
+    "query_dates": [
+      "2019",
+      "2020"
+    ],
+    "answers": [
+      "December 8, 2018",
+      "December 12, 2020"
+    ],
+    "docs": [
+      {
+        "as_of": "2018-12-08",
+        "title": "Army–Navy Game",
+        "source_url": "https://goarmywestpoint.com/news/2018/12/8/football-make-it-a-three-peat-army-victorious-over-navy",
+        "text": "Army beat Navy, extending its series winning streak to three games on December 8, 2018."
+      },
+      {
+        "as_of": "2020-12-12",
+        "title": "Army–Navy Game",
+        "source_url": "https://goarmywestpoint.com/game-center/11967",
+        "text": "Final score on December 12, 2020: Army 15, Navy 0."
+      }
+    ]
+  },
+  {
+    "id": "6239964562422611533",
+    "entity": "Chair of the Federal Election Commission",
+    "query_dates": [
+      "October 17, 2020",
+      "March 29, 2021"
+    ],
+    "answers": [
+      "James Trainor",
+      "Shana M. Broussard"
+    ],
+    "docs": [
+      {
+        "as_of": "2020-06-18",
+        "title": "Chair of the Federal Election Commission",
+        "source_url": "https://www.fec.gov/updates/fec-elects-james-e-trainor-chair-steven-t-walther-vice-chair-remainder-2020/",
+        "text": "The Federal Election Commission elected James E. Trainor III its chair for the remainder of 2020."
+      },
+      {
+        "as_of": "2020-12-22",
+        "title": "Chair of the Federal Election Commission",
+        "source_url": "https://www.fec.gov/updates/shana-m-broussard-elected-chair-allen-dickerson-elected-vice-chair-2021/",
+        "text": "The Federal Election Commission elected Shana M. Broussard chair for 2021."
+      }
+    ]
+  },
+  {
+    "id": "1627235089487061878",
+    "entity": "NBA regular season opening date",
+    "query_dates": [
+      "September 18, 2019",
+      "March 08, 2021"
+    ],
+    "answers": [
+      "October 22, 2019",
+      "December 22, 2020"
+    ],
+    "docs": [
+      {
+        "as_of": "2019-08-12",
+        "title": "NBA regular season opening date",
+        "source_url": "https://pr.nba.com/nba-unveils-2019-20-game-and-national-television-schedules/",
+        "text": "The NBA scheduled its first games of the 2019–20 regular season for October 22, 2019."
+      },
+      {
+        "as_of": "2020-12-04",
+        "title": "NBA regular season opening date",
+        "source_url": "https://www.nba.com/news/2020-21-nba-schedule-first-part-official-release",
+        "text": "The NBA announced that the 2020–21 regular season opens on December 22, 2020."
+      }
+    ]
+  },
+  {
+    "id": "3760975515527240258",
+    "entity": "FC Bayern Munich UEFA Champions League titles",
+    "query_dates": [
+      "2017",
+      "2020"
+    ],
+    "answers": [
+      "2013",
+      "2020"
+    ],
+    "docs": [
+      {
+        "as_of": "2013-05-25",
+        "title": "FC Bayern Munich UEFA Champions League titles",
+        "source_url": "https://www.uefa.com/uefachampionsleague/news/0250-0c50ff9a7f18-7e59ddb15025-1000/",
+        "text": "Arjen Robben scored the winning goal for Bayern in the 2013 UEFA Champions League final."
+      },
+      {
+        "as_of": "2020-08-23",
+        "title": "FC Bayern Munich UEFA Champions League titles",
+        "source_url": "https://www.uefa.com/uefachampionsleague/news/0260-1033c96091a1-3d127374ef80-1000--paris-0-1-bayern-coman-scores-champions-league-final-winner/",
+        "text": "Bayern beat Paris 1–0 to win the 2020 UEFA Champions League final."
+      }
+    ]
+  },
+  {
+    "id": "8968036245733884389",
+    "entity": "Stephen Curry NBA Most Valuable Player Award",
+    "query_dates": [
+      "2015",
+      "2017"
+    ],
+    "answers": [
+      "2015",
+      "2016"
+    ],
+    "docs": [
+      {
+        "as_of": "2015-05-04",
+        "title": "Stephen Curry NBA Most Valuable Player Award",
+        "source_url": "https://www.nba.com/warriors/news/curry-mvp-20150504",
+        "text": "Stephen Curry was named the 2014–15 Kia NBA Most Valuable Player in May 2015."
+      },
+      {
+        "as_of": "2016-05-10",
+        "title": "Stephen Curry NBA Most Valuable Player Award",
+        "source_url": "https://pr.nba.com/stephen-curry-2015-16-kia-nba-mvp-award-warriors/",
+        "text": "Stephen Curry won the 2015–16 Kia NBA Most Valuable Player award in May 2016."
+      }
+    ]
+  },
+  {
+    "id": "-7784622653428827347",
+    "entity": "Major League Baseball regular season opening date",
+    "query_dates": [
+      "2020",
+      "2021"
+    ],
+    "answers": [
+      "July 23 2020",
+      "April 1 2021"
+    ],
+    "docs": [
+      {
+        "as_of": "2020-08-24",
+        "title": "Major League Baseball regular season opening date",
+        "source_url": "https://www.mlb.com/news/faq-for-2020-baseball-season",
+        "text": "The 2020 MLB regular season opened on the evening of July 23, before the July 24 Opening Day games."
+      },
+      {
+        "as_of": "2021-02-11",
+        "title": "Major League Baseball regular season opening date",
+        "source_url": "https://www.mlb.com/press-release/press-release-mlb-announces-game-times-for-2021-regular-season-schedule",
+        "text": "MLB announced that the 2021 regular season would begin on April 1."
+      }
+    ]
+  },
+  {
+    "id": "-311518210106653803",
+    "entity": "American Idol season premiere",
+    "query_dates": [
+      "February 16, 2020",
+      "February 21, 2021"
+    ],
+    "answers": [
+      "February 16, 2020",
+      "February 14, 2021"
+    ],
+    "docs": [
+      {
+        "as_of": "2020-02-14",
+        "title": "American Idol season premiere",
+        "source_url": "https://abc.com/news/bf80fc70-f1c0-43b5-b9cc-6bf04925c75f/category/2027598",
+        "text": "ABC scheduled the 2020 American Idol season premiere for Sunday, February 16."
+      },
+      {
+        "as_of": "2020-11-10",
+        "title": "American Idol season premiere",
+        "source_url": "https://abc.com/news/bc3bc3f5-7415-4866-8005-e60a4cc4c4a1/category/1138628",
+        "text": "ABC scheduled the 2021 American Idol season premiere for Sunday, February 14."
+      }
+    ]
+  },
+  {
+    "id": "6248346513772649412",
+    "entity": "Chicago P.D. season premiere",
+    "query_dates": [
+      "September 25, 2019",
+      "November 11, 2020"
+    ],
+    "answers": [
+      "September 25, 2019",
+      "November 11, 2020"
+    ],
+    "docs": [
+      {
+        "as_of": "2019-09-16",
+        "title": "Chicago P.D. season premiere",
+        "source_url": "https://www.tvguide.com/news/nbc-fall-schedule-premiere-dates-2019/",
+        "text": "Chicago P.D. was scheduled to return on NBC on Wednesday, September 25, 2019."
+      },
+      {
+        "as_of": "2020-08-27",
+        "title": "Chicago P.D. season premiere",
+        "source_url": "https://wolfentertainment.com/news/law-order-svu-and-one-chicago-receive-season-premiere-dates/",
+        "text": "NBC scheduled Chicago P.D. to return on November 11, 2020."
+      }
+    ]
+  },
+  {
+    "id": "-180549795106449014",
+    "entity": "Sergeant Major of the Army",
+    "query_dates": [
+      "2018",
+      "2020"
+    ],
+    "answers": [
+      "Daniel A. Dailey",
+      "Michael A. Grinston"
+    ],
+    "docs": [
+      {
+        "as_of": "2015-01-07",
+        "title": "Sergeant Major of the Army",
+        "source_url": "https://www.army.mil/article/137455/csm_daniel_a_dailey_selected_to_be_next_sergeant_major_of_the_army",
+        "text": "The Army announced the selection of Daniel A. Dailey as its 15th Sergeant Major."
+      },
+      {
+        "as_of": "2019-06-11",
+        "title": "Sergeant Major of the Army",
+        "source_url": "https://www.army.mil/article/223000/csm_michael_grinston_selected_as_16th_sergeant_major_of_the_army/",
+        "text": "Army Public Affairs announced Michael A. Grinston had been selected as the 16th Sergeant Major of the Army."
+      }
+    ]
+  },
+  {
+    "id": "-654813784263793476",
+    "entity": "Crate & Barrel",
+    "query_dates": [
+      "2019",
+      "2020"
+    ],
+    "answers": [
+      "Neela Montgomery",
+      "Janet Hayes"
+    ],
+    "docs": [
+      {
+        "as_of": "2017-05-09",
+        "title": "Crate & Barrel",
+        "source_url": "https://www.gourmetbusiness.com/news/crate-barrel-names-ceo/",
+        "text": "Crate and Barrel announced the appointment of Neela Montgomery as chief executive officer."
+      },
+      {
+        "as_of": "2020-07-07",
+        "title": "Crate & Barrel",
+        "source_url": "https://www.prnewswire.com/news-releases/janet-hayes-named-new-ceo-of-crate-and-barrel-holdings-inc-301088781.html",
+        "text": "Crate & Barrel Holdings announced Janet Hayes would take over as CEO on August 1, 2020."
+      }
+    ]
+  }
+]

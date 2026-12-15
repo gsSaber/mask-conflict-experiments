@@ -1,0 +1,17 @@
+{
+  "torch": "2.15.0",
+  "threads": 3,
+  "device": "cpu",
+  "weight_A": 0.5677939781616044,
+  "source_sha256": {
+    "equalizer-protocol.md": "382453b4f72dc1fdebfd8089f77830ec37c05ab87a372a1d76d606a71682ee90",
+    "equalizer_fit.py": "8e6d5caf6bede2b3ddbcd10bd03740f752eaa4c6c2dec295c365f10f335e5afa",
+    "minimax.py": "c69cf50989df470af399e0d4da7135990332b9fef5ef930a8aa9424d817de114",
+    "equalizer_code/mask_conflict/__init__.py": "c5a8ea26653a285559abdddd1c9e50c80ceb13a999730fb5f1e6c9eaeb1ebd8c",
+    "equalizer_code/mask_conflict/data.py": "299c1fc25c260301c2c3058981f7f2ca96b1d746c6762f24c96501d451caffd4",
+    "equalizer_code/mask_conflict/experiment.py": "74ebb0671682d6cdd80bf642c7ebd7a495d2f0dc0bd37656a42694cbff64dab5",
+    "equalizer_code/mask_conflict/followup.py": "83394957bfbf2df54287efd8eec7d569ef27ec96b89cd891e0e4312b2dc08b28",
+    "equalizer_code/mask_conflict/mixture_prediction.py": "5f79b99246061815f08d55dd7ccf3f053961337ad7a00c2490f2a9a1a1ef18d2",
+    "equalizer_code/mask_conflict/model.py": "43832d82cd9ea0c1bbc8b6a37eeccc6886cad1dd6ae6774eee0b2817efe7bafe"
+  }
+}

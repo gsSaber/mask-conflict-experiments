@@ -1,0 +1,1339 @@
+[
+  {
+    "id": "-1173252802989599019",
+    "entity": "Bigg Boss Kannada",
+    "query_dates": [
+      "September 28, 2019",
+      "February 06, 2020"
+    ],
+    "answers": [
+      "Shashi Kumar",
+      "Shine Shetty"
+    ],
+    "docs": [
+      {
+        "as_of": "2019-01-27",
+        "title": "Bigg Boss Kannada",
+        "source_url": "https://timesofindia.indiatimes.com/tv/news/kannada/bigg-boss-kannada-6-winner-shashi-kumar-bags-the-title/articleshow/67714786.cms",
+        "text": "Shashi Kumar won the sixth season of Bigg Boss Kannada."
+      },
+      {
+        "as_of": "2020-02-03",
+        "title": "Bigg Boss Kannada",
+        "source_url": "https://www.mangalorean.com/shine-shetty-lifts-bigg-boss-kannada-trophy-kuri-prathap-is-the-runner-up-of-7th-season/",
+        "text": "Shine Shetty won the seventh season of Bigg Boss Kannada."
+      }
+    ],
+    "cluster": "Bigg Boss Kannada",
+    "question": "who is the winner of bigg boss kannada season",
+    "dates": [
+      "2019-09-28",
+      "2020-02-06"
+    ],
+    "aliases": [
+      [
+        "Shashi Kumar"
+      ],
+      [
+        "Shine Shetty"
+      ]
+    ],
+    "source": "dated publication",
+    "text_type": "short source-verified factual paraphrase"
+  },
+  {
+    "id": "-180549795106449014",
+    "entity": "Sergeant Major of the Army",
+    "query_dates": [
+      "2018",
+      "2020"
+    ],
+    "answers": [
+      "Daniel A. Dailey",
+      "Michael A. Grinston"
+    ],
+    "docs": [
+      {
+        "as_of": "2015-01-07",
+        "title": "Sergeant Major of the Army",
+        "source_url": "https://www.army.mil/article/137455/csm_daniel_a_dailey_selected_to_be_next_sergeant_major_of_the_army",
+        "text": "The Army announced the selection of Daniel A. Dailey as its 15th Sergeant Major."
+      },
+      {
+        "as_of": "2019-06-11",
+        "title": "Sergeant Major of the Army",
+        "source_url": "https://www.army.mil/article/223000/csm_michael_grinston_selected_as_16th_sergeant_major_of_the_army/",
+        "text": "Army Public Affairs announced Michael A. Grinston had been selected as the 16th Sergeant Major of the Army."
+      }
+    ],
+    "cluster": "Sergeant Major of the Army",
+    "question": "who is command sergeant major of the army",
+    "dates": [
+      "2018-12-31",
+      "2020-12-31"
+    ],
+    "aliases": [
+      [
+        "Daniel A. Dailey",
+        "Daniel A. Dailey"
+      ],
+      [
+        "Michael A. Grinston",
+        "Michael A. Grinston"
+      ]
+    ],
+    "source": "dated publication",
+    "text_type": "short source-verified factual paraphrase"
+  },
+  {
+    "id": "-2796541333611735730",
+    "entity": "Army–Navy Game",
+    "query_dates": [
+      "2019",
+      "2020"
+    ],
+    "answers": [
+      "December 8, 2018",
+      "December 12, 2020"
+    ],
+    "docs": [
+      {
+        "as_of": "2018-12-08",
+        "title": "Army–Navy Game",
+        "source_url": "https://goarmywestpoint.com/news/2018/12/8/football-make-it-a-three-peat-army-victorious-over-navy",
+        "text": "Army beat Navy, extending its series winning streak to three games on December 8, 2018."
+      },
+      {
+        "as_of": "2020-12-12",
+        "title": "Army–Navy Game",
+        "source_url": "https://goarmywestpoint.com/game-center/11967",
+        "text": "Final score on December 12, 2020: Army 15, Navy 0."
+      }
+    ],
+    "cluster": "Army–Navy Game",
+    "question": "when's the last time army won the army navy game",
+    "dates": [
+      "2019-12-31",
+      "2020-12-31"
+    ],
+    "aliases": [
+      [
+        "December 8, 2018",
+        "December 8, 2018"
+      ],
+      [
+        "December 12, 2020",
+        "December 12, 2020"
+      ]
+    ],
+    "source": "dated publication",
+    "text_type": "short source-verified factual paraphrase"
+  },
+  {
+    "id": "-2934130876264126716",
+    "cluster": "Grey's Anatomy",
+    "entity": "Grey's Anatomy",
+    "question": "how many seasons has greys anatomy been on tv",
+    "dates": [
+      "2019-12-31",
+      "2020-12-31"
+    ],
+    "answers": [
+      "16",
+      "17"
+    ],
+    "aliases": [
+      [
+        "16",
+        "16"
+      ],
+      [
+        "17",
+        "17"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Grey's Anatomy",
+        "as_of": "2019-12-30",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=933173960",
+        "text": "Grey's Anatomy. Series season count: 16.",
+        "revision_id": 933173960,
+        "field": "num_seasons",
+        "raw_value": "16",
+        "revision_timestamp": "2019-12-30T11:04:00Z"
+      },
+      {
+        "title": "Grey's Anatomy",
+        "as_of": "2020-12-27",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=996514696",
+        "text": "Grey's Anatomy. Series season count: 17.",
+        "revision_id": 996514696,
+        "field": "num_seasons",
+        "raw_value": "17",
+        "revision_timestamp": "2020-12-27T01:48:52Z"
+      }
+    ],
+    "source": "archived field",
+    "query_dates": [
+      "2019",
+      "2020"
+    ]
+  },
+  {
+    "id": "-2991400700385487821",
+    "cluster": "Governor of West Virginia",
+    "entity": "Governor of West Virginia",
+    "question": "who heads the executive department of west virginia government",
+    "dates": [
+      "2015-11-26",
+      "2020-06-04"
+    ],
+    "answers": [
+      "Earl Ray Tomblin",
+      "Jim Justice"
+    ],
+    "aliases": [
+      [
+        "Earl Ray Tomblin",
+        "Earl Ray Tomblin"
+      ],
+      [
+        "Jim Justice",
+        "Jim Justice"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "List of governors of West Virginia",
+        "as_of": "2015-10-04",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=684093332",
+        "text": "List of governors of West Virginia. Governor: Earl Ray Tomblin.",
+        "revision_id": 684093332,
+        "field": "incumbent",
+        "raw_value": "[[Earl Ray Tomblin]]",
+        "revision_timestamp": "2015-10-04T14:56:22Z"
+      },
+      {
+        "title": "List of governors of West Virginia",
+        "as_of": "2020-06-02",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=960266900",
+        "text": "List of governors of West Virginia. Governor: Jim Justice.",
+        "revision_id": 960266900,
+        "field": "incumbent",
+        "raw_value": "[[Jim Justice]]",
+        "revision_timestamp": "2020-06-02T01:05:53Z"
+      }
+    ],
+    "source": "archived field",
+    "query_dates": [
+      "November 26, 2015",
+      "June 04, 2020"
+    ]
+  },
+  {
+    "id": "-311518210106653803",
+    "entity": "American Idol season premiere",
+    "query_dates": [
+      "February 16, 2020",
+      "February 21, 2021"
+    ],
+    "answers": [
+      "February 16, 2020",
+      "February 14, 2021"
+    ],
+    "docs": [
+      {
+        "as_of": "2020-02-14",
+        "title": "American Idol season premiere",
+        "source_url": "https://abc.com/news/bf80fc70-f1c0-43b5-b9cc-6bf04925c75f/category/2027598",
+        "text": "ABC scheduled the 2020 American Idol season premiere for Sunday, February 16."
+      },
+      {
+        "as_of": "2020-11-10",
+        "title": "American Idol season premiere",
+        "source_url": "https://abc.com/news/bc3bc3f5-7415-4866-8005-e60a4cc4c4a1/category/1138628",
+        "text": "ABC scheduled the 2021 American Idol season premiere for Sunday, February 14."
+      }
+    ],
+    "cluster": "American Idol season premiere",
+    "question": "when did this season of american idol start",
+    "dates": [
+      "2020-02-16",
+      "2021-02-21"
+    ],
+    "aliases": [
+      [
+        "February 16, 2020",
+        "February 16, 2020"
+      ],
+      [
+        "February 14, 2021",
+        "February 14, 2021"
+      ]
+    ],
+    "source": "dated publication",
+    "text_type": "short source-verified factual paraphrase"
+  },
+  {
+    "id": "-404802678667633084",
+    "cluster": "President of Zambia",
+    "entity": "President of Zambia",
+    "question": "who is the president of the republic of zambia",
+    "dates": [
+      "2014-11-29",
+      "2017-11-17"
+    ],
+    "answers": [
+      "Guy Scott",
+      "Edgar Lungu"
+    ],
+    "aliases": [
+      [
+        "Guy Scott",
+        "Guy Scott"
+      ],
+      [
+        "Edgar Lungu",
+        "Edgar Lungu"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "President of Zambia",
+        "as_of": "2014-11-24",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=635246191",
+        "text": "President of Zambia. President: Guy Scott Acting.",
+        "revision_id": 635246191,
+        "field": "incumbent",
+        "raw_value": "[[Guy Scott]]<br>{{small|Acting}}",
+        "revision_timestamp": "2014-11-24T15:14:16Z"
+      },
+      {
+        "title": "President of Zambia",
+        "as_of": "2017-08-24",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=797094633",
+        "text": "President of Zambia. President: Edgar Lungu.",
+        "revision_id": 797094633,
+        "field": "incumbent",
+        "raw_value": "[[Edgar Lungu]]",
+        "revision_timestamp": "2017-08-24T23:04:30Z"
+      }
+    ],
+    "source": "archived field",
+    "query_dates": [
+      "November 29, 2014",
+      "November 17, 2017"
+    ]
+  },
+  {
+    "id": "-4112126220652987749",
+    "cluster": "Progressive Conservative Party of Ontario",
+    "entity": "Progressive Conservative Party of Ontario",
+    "question": "who is the leader of the ontario pc party",
+    "dates": [
+      "2018-02-02",
+      "2021-03-14"
+    ],
+    "answers": [
+      "Vic Fedeli",
+      "Doug Ford"
+    ],
+    "aliases": [
+      [
+        "Vic Fedeli"
+      ],
+      [
+        "Doug Ford"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Progressive Conservative Party of Ontario",
+        "as_of": "2018-02-01",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=823421683",
+        "text": "Progressive Conservative Party of Ontario. Leader: Vic Fedeli (interim).",
+        "revision_id": 823421683,
+        "field": "leader",
+        "raw_value": "[[Vic Fedeli]] ''(interim)''",
+        "revision_timestamp": "2018-02-01T03:47:41Z"
+      },
+      {
+        "title": "Progressive Conservative Party of Ontario",
+        "as_of": "2021-03-13",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1011893478",
+        "text": "Progressive Conservative Party of Ontario. Leader: Doug Ford.",
+        "revision_id": 1011893478,
+        "field": "leader",
+        "raw_value": "[[Doug Ford]]",
+        "revision_timestamp": "2021-03-13T13:05:56Z"
+      }
+    ],
+    "source": "archived field",
+    "query_dates": [
+      "February 02, 2018",
+      "March 14, 2021"
+    ]
+  },
+  {
+    "id": "-4185978578765420889",
+    "entity": "Chief Economic Adviser to the Government of India",
+    "query_dates": [
+      "November 15, 2015",
+      "May 28, 2019"
+    ],
+    "answers": [
+      "Arvind Subramanian",
+      "Krishnamurthy Subramanian"
+    ],
+    "docs": [
+      {
+        "as_of": "2014-10-16",
+        "title": "Chief Economic Adviser to the Government of India",
+        "source_url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=110611",
+        "text": "India's Ministry of Finance announced that Arvind Subramanian was appointed chief economic adviser."
+      },
+      {
+        "as_of": "2018-12-07",
+        "title": "Chief Economic Adviser to the Government of India",
+        "source_url": "https://www.indiatoday.in/india/story/krishnamurthy-subramanian-appointed-chief-economic-adviser-1404565-2018-12-07",
+        "text": "Krishnamurthy Subramanian was appointed India's new chief economic adviser."
+      }
+    ],
+    "cluster": "Chief Economic Adviser to the Government of India",
+    "question": "who is the chief economic advisor of india",
+    "dates": [
+      "2015-11-15",
+      "2019-05-28"
+    ],
+    "aliases": [
+      [
+        "Arvind Subramanian"
+      ],
+      [
+        "Krishnamurthy Subramanian"
+      ]
+    ],
+    "source": "dated publication",
+    "text_type": "short source-verified factual paraphrase"
+  },
+  {
+    "id": "-4656412633124562768",
+    "entity": "CMA Entertainer of the Year",
+    "query_dates": [
+      "2019",
+      "2020"
+    ],
+    "answers": [
+      "Garth Brooks",
+      "Eric Church"
+    ],
+    "docs": [
+      {
+        "as_of": "2019-11-18",
+        "title": "CMA Entertainer of the Year",
+        "source_url": "https://www.cmaworld.com/winners-announced-at-the-53rd-annual-cma-awards/",
+        "text": "Garth Brooks won Entertainer of the Year at the 53rd annual CMA Awards."
+      },
+      {
+        "as_of": "2020-11-11",
+        "title": "CMA Entertainer of the Year",
+        "source_url": "https://www.cmaworld.com/cma-awards-2020-big-wins-riveting-performances-and-touching-tributes/",
+        "text": "Eric Church received the Entertainer of the Year award at the 54th Annual CMA Awards."
+      }
+    ],
+    "cluster": "CMA Entertainer of the Year",
+    "question": "who won entertainer of the year country music awards",
+    "dates": [
+      "2019-12-31",
+      "2020-12-31"
+    ],
+    "aliases": [
+      [
+        "Garth Brooks"
+      ],
+      [
+        "Eric Church"
+      ]
+    ],
+    "source": "dated publication",
+    "text_type": "short source-verified factual paraphrase"
+  },
+  {
+    "id": "-5269403993925950076",
+    "cluster": "New York State Senate",
+    "entity": "New York State Senate",
+    "question": "who is the new york state senate majority leader",
+    "dates": [
+      "2018-12-31",
+      "2021-12-31"
+    ],
+    "answers": [
+      "John J. Flanagan",
+      "Andrea Stewart-Cousins"
+    ],
+    "aliases": [
+      [
+        "John J. Flanagan",
+        "John J. Flanagan"
+      ],
+      [
+        "Andrea Stewart-Cousins"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "New York State Senate",
+        "as_of": "2018-12-25",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=875289548",
+        "text": "New York State Senate. Majority leader: John J. Flanagan.",
+        "revision_id": 875289548,
+        "field": "leader2",
+        "raw_value": "[[John J. Flanagan]]",
+        "revision_timestamp": "2018-12-25T08:14:14Z"
+      },
+      {
+        "title": "New York State Senate",
+        "as_of": "2021-12-30",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1062695785",
+        "text": "New York State Senate. Majority leader: Andrea Stewart-Cousins.",
+        "revision_id": 1062695785,
+        "field": "leader2",
+        "raw_value": "[[Andrea Stewart-Cousins]]",
+        "revision_timestamp": "2021-12-30T00:18:46Z"
+      }
+    ],
+    "source": "archived field",
+    "query_dates": [
+      "2018",
+      "2021"
+    ]
+  },
+  {
+    "id": "-6091423745844088608",
+    "entity": "National League Most Valuable Player Award",
+    "query_dates": [
+      "2019",
+      "2020"
+    ],
+    "answers": [
+      "Cody Bellinger",
+      "Freddie Freeman"
+    ],
+    "docs": [
+      {
+        "as_of": "2019-11-15",
+        "title": "National League Most Valuable Player Award",
+        "source_url": "https://www.mlb.com/news/cody-bellinger-2019-nl-mvp-award?sf112486253=1",
+        "text": "Cody Bellinger was named the 2019 National League Most Valuable Player."
+      },
+      {
+        "as_of": "2020-11-13",
+        "title": "National League Most Valuable Player Award",
+        "source_url": "https://www.mlb.com/press-release/press-release-freddie-freeman-named-nl-most-valuable-player",
+        "text": "Freddie Freeman of Atlanta won the 2020 National League Most Valuable Player award."
+      }
+    ],
+    "cluster": "National League Most Valuable Player Award",
+    "question": "who won the mvp for the national league",
+    "dates": [
+      "2019-12-31",
+      "2020-12-31"
+    ],
+    "aliases": [
+      [
+        "Cody Bellinger",
+        "Cody Bellinger"
+      ],
+      [
+        "Freddie Freeman",
+        "Freddie Freeman"
+      ]
+    ],
+    "source": "dated publication",
+    "text_type": "short source-verified factual paraphrase"
+  },
+  {
+    "id": "-6317843198214421041",
+    "entity": "Women's Royal Rumble",
+    "query_dates": [
+      "2020",
+      "2021"
+    ],
+    "answers": [
+      "Charlotte Flair",
+      "Bianca Belair"
+    ],
+    "docs": [
+      {
+        "as_of": "2020-01-26",
+        "title": "Women's Royal Rumble",
+        "source_url": "https://www.wwe.com/shows/royalrumble/2020/2020-womens-royal-rumble-match-results",
+        "text": "Charlotte Flair eliminated Shayna Baszler to win the Women's Royal Rumble Match."
+      },
+      {
+        "as_of": "2021-01-31",
+        "title": "Women's Royal Rumble",
+        "source_url": "https://www.wwe.com/shows/royalrumble/01-31-2021/womens-royal-rumble-match-results",
+        "text": "Bianca Belair won the Women's Royal Rumble Match."
+      }
+    ],
+    "cluster": "Women's Royal Rumble",
+    "question": "winner of the women's royal rumble match",
+    "dates": [
+      "2020-12-31",
+      "2021-12-31"
+    ],
+    "aliases": [
+      [
+        "Charlotte Flair",
+        "Charlotte Flair"
+      ],
+      [
+        "Bianca Belair",
+        "Bianca Belair"
+      ]
+    ],
+    "source": "dated publication",
+    "text_type": "short source-verified factual paraphrase"
+  },
+  {
+    "id": "-654813784263793476",
+    "entity": "Crate & Barrel",
+    "query_dates": [
+      "2019",
+      "2020"
+    ],
+    "answers": [
+      "Neela Montgomery",
+      "Janet Hayes"
+    ],
+    "docs": [
+      {
+        "as_of": "2017-05-09",
+        "title": "Crate & Barrel",
+        "source_url": "https://www.gourmetbusiness.com/news/crate-barrel-names-ceo/",
+        "text": "Crate and Barrel announced the appointment of Neela Montgomery as chief executive officer."
+      },
+      {
+        "as_of": "2020-07-07",
+        "title": "Crate & Barrel",
+        "source_url": "https://www.prnewswire.com/news-releases/janet-hayes-named-new-ceo-of-crate-and-barrel-holdings-inc-301088781.html",
+        "text": "Crate & Barrel Holdings announced Janet Hayes would take over as CEO on August 1, 2020."
+      }
+    ],
+    "cluster": "Crate & Barrel",
+    "question": "who is the ceo of crate and barrel",
+    "dates": [
+      "2019-12-31",
+      "2020-12-31"
+    ],
+    "aliases": [
+      [
+        "Neela Montgomery",
+        "Neela Montgomery",
+        "Neela Montgomery"
+      ],
+      [
+        "Janet Hayes",
+        "Janet Hayes",
+        "Janet Hayes"
+      ]
+    ],
+    "source": "dated publication",
+    "text_type": "short source-verified factual paraphrase"
+  },
+  {
+    "id": "-7709111104155953766",
+    "cluster": "President of the United States",
+    "entity": "President of the United States",
+    "question": "who is the president of usa right now",
+    "dates": [
+      "2017-12-31",
+      "2021-03-20"
+    ],
+    "answers": [
+      "Donald Trump",
+      "Biden"
+    ],
+    "aliases": [
+      [
+        "Donald Trump"
+      ],
+      [
+        "Biden",
+        "Joe Biden"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "President of the United States",
+        "as_of": "2017-12-29",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=817655407",
+        "text": "President of the United States. President: Donald Trump.",
+        "revision_id": 817655407,
+        "field": "incumbent",
+        "raw_value": "[[Donald Trump]]",
+        "revision_timestamp": "2017-12-29T19:41:54Z"
+      },
+      {
+        "title": "President of the United States",
+        "as_of": "2021-03-19",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1013071277",
+        "text": "President of the United States. President: Joe Biden.",
+        "revision_id": 1013071277,
+        "field": "incumbent",
+        "raw_value": "[[Joe Biden]]",
+        "revision_timestamp": "2021-03-19T21:28:04Z"
+      }
+    ],
+    "source": "archived field",
+    "query_dates": [
+      "2017",
+      "March 20, 2021"
+    ]
+  },
+  {
+    "id": "-9203958203595622889",
+    "cluster": "President of India",
+    "entity": "President of India",
+    "question": "who is president of india in present time",
+    "dates": [
+      "2016-12-31",
+      "2020-12-31"
+    ],
+    "query_dates": [
+      "2016",
+      "2020"
+    ],
+    "docs": [
+      {
+        "title": "President of India",
+        "as_of": "2016-12-28",
+        "revision_timestamp": "2016-12-28T11:02:55Z",
+        "revision_id": 757037947,
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=757037947",
+        "field": "incumbent",
+        "raw_value": "[[Pranab Mukherjee]]",
+        "text": "President of India. Incumbent: Pranab Mukherjee."
+      },
+      {
+        "title": "President of India",
+        "as_of": "2020-12-27",
+        "revision_timestamp": "2020-12-27T19:37:14Z",
+        "revision_id": 996631100,
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=996631100",
+        "field": "incumbent",
+        "raw_value": "[[Ram Nath Kovind]]",
+        "text": "President of India. Incumbent: Ram Nath Kovind."
+      }
+    ],
+    "answers": [
+      "Pranab Kumar Mukherjee",
+      "Ram Nath Kovind"
+    ],
+    "aliases": [
+      [
+        "Pranab Kumar Mukherjee",
+        "Pranab Kumar Mukherjee"
+      ],
+      [
+        "Ram Nath Kovind",
+        "Ram Nath Kovind"
+      ]
+    ],
+    "source": "archived field",
+    "equivalence_note": "Pranab Mukherjee and Pranab Kumar Mukherjee denote the same office holder."
+  },
+  {
+    "id": "1313603041913512234",
+    "entity": "Fountain of Youth Stakes",
+    "query_dates": [
+      "2019",
+      "2020"
+    ],
+    "answers": [
+      "Code of Honor",
+      "Ete Indien"
+    ],
+    "docs": [
+      {
+        "as_of": "2019-03-27",
+        "title": "Fountain of Youth Stakes",
+        "source_url": "https://www.xpressbet.com/component/content/article/4311-code-of-honor-has-tough-act-to-follow-in-grade-1-xpressbet-florida-derby",
+        "text": "Code of Honor won the Fountain of Youth Stakes at Gulfstream Park on March 2."
+      },
+      {
+        "as_of": "2020-02-29",
+        "title": "Fountain of Youth Stakes",
+        "source_url": "https://www.thoroughbreddailynews.com/ete-indien-runs-them-off-their-feet-in-fountain-of-youth/",
+        "text": "Ete Indien won the Fountain of Youth Stakes at Gulfstream Park."
+      }
+    ],
+    "cluster": "Fountain of Youth Stakes",
+    "question": "who won the fountain of youth stakes at gulfstream park",
+    "dates": [
+      "2019-12-31",
+      "2020-12-31"
+    ],
+    "aliases": [
+      [
+        "Code of Honor",
+        "Code of Honor"
+      ],
+      [
+        "Ete Indien",
+        "Ete Indien"
+      ]
+    ],
+    "source": "dated publication",
+    "text_type": "short source-verified factual paraphrase"
+  },
+  {
+    "id": "1627235089487061878",
+    "entity": "NBA regular season opening date",
+    "query_dates": [
+      "September 18, 2019",
+      "March 08, 2021"
+    ],
+    "answers": [
+      "October 22, 2019",
+      "December 22, 2020"
+    ],
+    "docs": [
+      {
+        "as_of": "2019-08-12",
+        "title": "NBA regular season opening date",
+        "source_url": "https://pr.nba.com/nba-unveils-2019-20-game-and-national-television-schedules/",
+        "text": "The NBA scheduled its first games of the 2019–20 regular season for October 22, 2019."
+      },
+      {
+        "as_of": "2020-12-04",
+        "title": "NBA regular season opening date",
+        "source_url": "https://www.nba.com/news/2020-21-nba-schedule-first-part-official-release",
+        "text": "The NBA announced that the 2020–21 regular season opens on December 22, 2020."
+      }
+    ],
+    "cluster": "NBA regular season opening date",
+    "question": "when does the first nba basketball game start",
+    "dates": [
+      "2019-09-18",
+      "2021-03-08"
+    ],
+    "aliases": [
+      [
+        "October 22, 2019"
+      ],
+      [
+        "December 22, 2020"
+      ]
+    ],
+    "source": "dated publication",
+    "text_type": "short source-verified factual paraphrase"
+  },
+  {
+    "id": "3562729819386821776",
+    "cluster": "Governor of Maharashtra",
+    "entity": "Governor of Maharashtra",
+    "question": "what is the name of governor of maharashtra",
+    "dates": [
+      "2018-12-31",
+      "2021-12-31"
+    ],
+    "answers": [
+      "Chennamaneni Vidyasagar Rao",
+      "Bhagat Singh Koshyari"
+    ],
+    "aliases": [
+      [
+        "Chennamaneni Vidyasagar Rao",
+        "Chennamaneni Vidyasagar Rao"
+      ],
+      [
+        "Bhagat Singh Koshyari"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "List of governors of Maharashtra",
+        "as_of": "2018-11-16",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=869166959",
+        "text": "List of governors of Maharashtra. Governor: Chennamaneni Vidyasagar Rao.",
+        "revision_id": 869166959,
+        "field": "incumbent",
+        "raw_value": "[[Chennamaneni Vidyasagar Rao]]",
+        "revision_timestamp": "2018-11-16T20:56:56Z"
+      },
+      {
+        "title": "List of governors of Maharashtra",
+        "as_of": "2021-11-26",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1057315685",
+        "text": "List of governors of Maharashtra. Governor: Bhagat Singh Koshyari.",
+        "revision_id": 1057315685,
+        "field": "incumbent",
+        "raw_value": "[[Bhagat Singh Koshyari]]",
+        "revision_timestamp": "2021-11-26T21:32:37Z"
+      }
+    ],
+    "source": "archived field",
+    "query_dates": [
+      "2018",
+      "2021"
+    ]
+  },
+  {
+    "id": "3587717836446003640",
+    "cluster": "Arizona's 9th congressional district",
+    "entity": "Arizona's 9th congressional district",
+    "question": "who represents the arizona 9th district in the house",
+    "dates": [
+      "2016-12-31",
+      "2021-12-31"
+    ],
+    "answers": [
+      "Kyrsten Sinema",
+      "Greg Stanton"
+    ],
+    "aliases": [
+      [
+        "Kyrsten Sinema",
+        "Kyrsten Sinema"
+      ],
+      [
+        "Greg Stanton"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Arizona's 9th congressional district",
+        "as_of": "2016-12-10",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=754082273",
+        "text": "Arizona's 9th congressional district. Representative: Kyrsten Sinema.",
+        "revision_id": 754082273,
+        "field": "representative",
+        "raw_value": "[[Kyrsten Sinema]]",
+        "revision_timestamp": "2016-12-10T19:32:11Z"
+      },
+      {
+        "title": "Arizona's 9th congressional district",
+        "as_of": "2021-11-18",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1055846703",
+        "text": "Arizona's 9th congressional district. Representative: Greg Stanton.",
+        "revision_id": 1055846703,
+        "field": "representative",
+        "raw_value": "[[Greg Stanton]]",
+        "revision_timestamp": "2021-11-18T04:27:21Z"
+      }
+    ],
+    "source": "archived field",
+    "query_dates": [
+      "2016",
+      "2021"
+    ]
+  },
+  {
+    "id": "3760975515527240258",
+    "entity": "FC Bayern Munich UEFA Champions League titles",
+    "query_dates": [
+      "2017",
+      "2020"
+    ],
+    "answers": [
+      "2013",
+      "2020"
+    ],
+    "docs": [
+      {
+        "as_of": "2013-05-25",
+        "title": "FC Bayern Munich UEFA Champions League titles",
+        "source_url": "https://www.uefa.com/uefachampionsleague/news/0250-0c50ff9a7f18-7e59ddb15025-1000/",
+        "text": "Arjen Robben scored the winning goal for Bayern in the 2013 UEFA Champions League final."
+      },
+      {
+        "as_of": "2020-08-23",
+        "title": "FC Bayern Munich UEFA Champions League titles",
+        "source_url": "https://www.uefa.com/uefachampionsleague/news/0260-1033c96091a1-3d127374ef80-1000--paris-0-1-bayern-coman-scores-champions-league-final-winner/",
+        "text": "Bayern beat Paris 1–0 to win the 2020 UEFA Champions League final."
+      }
+    ],
+    "cluster": "FC Bayern Munich UEFA Champions League titles",
+    "question": "when was last time bayern munich won champions league",
+    "dates": [
+      "2017-12-31",
+      "2020-12-31"
+    ],
+    "aliases": [
+      [
+        "2013",
+        "2013"
+      ],
+      [
+        "2020",
+        "2020"
+      ]
+    ],
+    "source": "dated publication",
+    "text_type": "short source-verified factual paraphrase"
+  },
+  {
+    "id": "5364680911815100032",
+    "cluster": "The Glades (TV series)",
+    "entity": "The Glades (TV series)",
+    "question": "how many seasons of the glades were made",
+    "dates": [
+      "2013-01-03",
+      "2021-01-10"
+    ],
+    "answers": [
+      "3",
+      "4"
+    ],
+    "aliases": [
+      [
+        "3"
+      ],
+      [
+        "4"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "The Glades (TV series)",
+        "as_of": "2012-12-17",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=528417881",
+        "text": "The Glades (TV series). Number of seasons: 3.",
+        "revision_id": 528417881,
+        "field": "num_seasons",
+        "raw_value": "3",
+        "revision_timestamp": "2012-12-17T03:54:16Z"
+      },
+      {
+        "title": "The Glades (TV series)",
+        "as_of": "2020-12-23",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=995904206",
+        "text": "The Glades (TV series). Number of seasons: 4.",
+        "revision_id": 995904206,
+        "field": "num_seasons",
+        "raw_value": "4",
+        "revision_timestamp": "2020-12-23T14:25:02Z"
+      }
+    ],
+    "source": "archived field",
+    "query_dates": [
+      "January 03, 2013",
+      "January 10, 2021"
+    ]
+  },
+  {
+    "id": "5547510168729772989",
+    "cluster": "Secretary of State for Northern Ireland",
+    "entity": "Secretary of State for Northern Ireland",
+    "question": "who is the secretary of state for northern ireland",
+    "dates": [
+      "2019-12-31",
+      "2021-12-31"
+    ],
+    "answers": [
+      "Julian Smith",
+      "Brandon Lewis"
+    ],
+    "aliases": [
+      [
+        "Julian Smith"
+      ],
+      [
+        "Brandon Lewis"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Secretary of State for Northern Ireland",
+        "as_of": "2019-12-03",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=929030419",
+        "text": "Secretary of State for Northern Ireland. Secretary of State: Julian Smith.",
+        "revision_id": 929030419,
+        "field": "incumbent",
+        "raw_value": "[[Julian Smith (politician)|Julian Smith]]",
+        "revision_timestamp": "2019-12-03T05:59:37Z"
+      },
+      {
+        "title": "Secretary of State for Northern Ireland",
+        "as_of": "2021-12-07",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1059093308",
+        "text": "Secretary of State for Northern Ireland. Secretary of State: Brandon Lewis.",
+        "revision_id": 1059093308,
+        "field": "incumbent",
+        "raw_value": "[[Brandon Lewis]]",
+        "revision_timestamp": "2021-12-07T11:47:47Z"
+      }
+    ],
+    "source": "archived field",
+    "query_dates": [
+      "2019",
+      "2021"
+    ]
+  },
+  {
+    "id": "6102709804231023771",
+    "cluster": "Prime Minister of India",
+    "entity": "Prime Minister of India",
+    "question": "who is the prime minister of india full name",
+    "dates": [
+      "2012-02-10",
+      "2017-10-25"
+    ],
+    "answers": [
+      "Manmohan Singh",
+      "Narendra Damodardas Modi"
+    ],
+    "aliases": [
+      [
+        "Manmohan Singh",
+        "Manmohan Singh"
+      ],
+      [
+        "Narendra Damodardas Modi",
+        "Narendra Damodardas Modi"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Prime Minister of India",
+        "as_of": "2012-02-09",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=476034104",
+        "text": "Prime Minister of India. Prime minister: Manmohan Singh.",
+        "revision_id": 476034104,
+        "field": "incumbent",
+        "raw_value": "[[Manmohan Singh]]",
+        "revision_timestamp": "2012-02-09T23:31:42Z"
+      },
+      {
+        "title": "Prime Minister of India",
+        "as_of": "2017-10-23",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=806731452",
+        "text": "Prime Minister of India. Prime minister: Narendra Damodardas Modi.",
+        "revision_id": 806731452,
+        "field": "incumbent",
+        "raw_value": "[[Narendra Damodardas Modi]]",
+        "revision_timestamp": "2017-10-23T20:28:26Z"
+      }
+    ],
+    "source": "archived field",
+    "query_dates": [
+      "February 10, 2012",
+      "October 25, 2017"
+    ]
+  },
+  {
+    "id": "6203839542590166972",
+    "entity": "Kentucky Wildcats men's basketball",
+    "query_dates": [
+      "2008",
+      "2015"
+    ],
+    "answers": [
+      "Billy Gillispie",
+      "John Calipari"
+    ],
+    "docs": [
+      {
+        "as_of": "2007-04-06",
+        "title": "Kentucky Wildcats men's basketball",
+        "source_url": "https://ukathletics.com/news/2007/04/06/55aeaf50e4b05936b8463f5d-131468070291343330/",
+        "text": "The University of Kentucky named Billy Gillispie its 21st men's basketball head coach."
+      },
+      {
+        "as_of": "2009-04-01",
+        "title": "Kentucky Wildcats men's basketball",
+        "source_url": "https://ukathletics.com/news/2009/04/01/55aeb96ce4b05936b84663db-131468040529828290/",
+        "text": "Kentucky named John Calipari the 22nd head coach of its men's basketball team."
+      }
+    ],
+    "cluster": "Kentucky Wildcats men's basketball",
+    "question": "who is the coach of university of kentucky basketball",
+    "dates": [
+      "2008-12-31",
+      "2015-12-31"
+    ],
+    "aliases": [
+      [
+        "Billy Gillispie",
+        "Billy Gillispie"
+      ],
+      [
+        "John Calipari",
+        "John Calipari"
+      ]
+    ],
+    "source": "dated publication",
+    "text_type": "short source-verified factual paraphrase"
+  },
+  {
+    "id": "6239964562422611533",
+    "entity": "Chair of the Federal Election Commission",
+    "query_dates": [
+      "October 17, 2020",
+      "March 29, 2021"
+    ],
+    "answers": [
+      "James Trainor",
+      "Shana M. Broussard"
+    ],
+    "docs": [
+      {
+        "as_of": "2020-06-18",
+        "title": "Chair of the Federal Election Commission",
+        "source_url": "https://www.fec.gov/updates/fec-elects-james-e-trainor-chair-steven-t-walther-vice-chair-remainder-2020/",
+        "text": "The Federal Election Commission elected James E. Trainor III its chair for the remainder of 2020."
+      },
+      {
+        "as_of": "2020-12-22",
+        "title": "Chair of the Federal Election Commission",
+        "source_url": "https://www.fec.gov/updates/shana-m-broussard-elected-chair-allen-dickerson-elected-vice-chair-2021/",
+        "text": "The Federal Election Commission elected Shana M. Broussard chair for 2021."
+      }
+    ],
+    "cluster": "Chair of the Federal Election Commission",
+    "question": "who acts as the chairman of the election commission",
+    "dates": [
+      "2020-10-17",
+      "2021-03-29"
+    ],
+    "aliases": [
+      [
+        "James Trainor"
+      ],
+      [
+        "Shana M. Broussard"
+      ]
+    ],
+    "source": "dated publication",
+    "text_type": "short source-verified factual paraphrase"
+  },
+  {
+    "id": "6248346513772649412",
+    "entity": "Chicago P.D. season premiere",
+    "query_dates": [
+      "September 25, 2019",
+      "November 11, 2020"
+    ],
+    "answers": [
+      "September 25, 2019",
+      "November 11, 2020"
+    ],
+    "docs": [
+      {
+        "as_of": "2019-09-16",
+        "title": "Chicago P.D. season premiere",
+        "source_url": "https://www.tvguide.com/news/nbc-fall-schedule-premiere-dates-2019/",
+        "text": "Chicago P.D. was scheduled to return on NBC on Wednesday, September 25, 2019."
+      },
+      {
+        "as_of": "2020-08-27",
+        "title": "Chicago P.D. season premiere",
+        "source_url": "https://wolfentertainment.com/news/law-order-svu-and-one-chicago-receive-season-premiere-dates/",
+        "text": "NBC scheduled Chicago P.D. to return on November 11, 2020."
+      }
+    ],
+    "cluster": "Chicago P.D. season premiere",
+    "question": "when is the new season of chicago pd",
+    "dates": [
+      "2019-09-25",
+      "2020-11-11"
+    ],
+    "aliases": [
+      [
+        "September 25, 2019"
+      ],
+      [
+        "November 11, 2020"
+      ]
+    ],
+    "source": "dated publication",
+    "text_type": "short source-verified factual paraphrase"
+  },
+  {
+    "id": "6435985640151261178",
+    "entity": "Gotham (TV series)",
+    "query_dates": [
+      "September 21, 2017",
+      "February 12, 2019"
+    ],
+    "answers": [
+      "September 21, 2017",
+      "January 3, 2019"
+    ],
+    "docs": [
+      {
+        "as_of": "2017-07-28",
+        "title": "Gotham (TV series)",
+        "source_url": "https://www.foxflash.com/releases/view/gotham-to-return-thursday-september-21-followed-by-time-period-premiere-of-seth-macfarlanes-the-orville-on-fox",
+        "text": "FOX announced that the fourth season of Gotham would premiere on September 21, 2017."
+      },
+      {
+        "as_of": "2018-10-29",
+        "title": "Gotham (TV series)",
+        "source_url": "https://tvseriesfinale.com/tv-show/gotham-season-five-fox-confirms-final-season-premiere-and-episode-order/",
+        "text": "FOX scheduled the premiere of the fifth and final season of Gotham for January 3, 2019."
+      }
+    ],
+    "cluster": "Gotham (TV series)",
+    "question": "when does the new gotham season come out",
+    "dates": [
+      "2017-09-21",
+      "2019-02-12"
+    ],
+    "aliases": [
+      [
+        "September 21, 2017"
+      ],
+      [
+        "January 3, 2019"
+      ]
+    ],
+    "source": "dated publication",
+    "text_type": "short source-verified factual paraphrase"
+  },
+  {
+    "id": "8968036245733884389",
+    "entity": "Stephen Curry NBA Most Valuable Player Award",
+    "query_dates": [
+      "2015",
+      "2017"
+    ],
+    "answers": [
+      "2015",
+      "2016"
+    ],
+    "docs": [
+      {
+        "as_of": "2015-05-04",
+        "title": "Stephen Curry NBA Most Valuable Player Award",
+        "source_url": "https://www.nba.com/warriors/news/curry-mvp-20150504",
+        "text": "Stephen Curry was named the 2014–15 Kia NBA Most Valuable Player in May 2015."
+      },
+      {
+        "as_of": "2016-05-10",
+        "title": "Stephen Curry NBA Most Valuable Player Award",
+        "source_url": "https://pr.nba.com/stephen-curry-2015-16-kia-nba-mvp-award-warriors/",
+        "text": "Stephen Curry won the 2015–16 Kia NBA Most Valuable Player award in May 2016."
+      }
+    ],
+    "cluster": "Stephen Curry NBA Most Valuable Player Award",
+    "question": "when did stephen curry won the mvp award",
+    "dates": [
+      "2015-12-31",
+      "2017-12-31"
+    ],
+    "aliases": [
+      [
+        "2015"
+      ],
+      [
+        "2016"
+      ]
+    ],
+    "source": "dated publication",
+    "text_type": "short source-verified factual paraphrase"
+  }
+]

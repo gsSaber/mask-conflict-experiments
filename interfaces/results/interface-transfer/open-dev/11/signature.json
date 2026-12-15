@@ -1,0 +1,20 @@
+{
+  "weights": {
+    "state": "11",
+    "revision": "05334cb9faaf763692dcf9d8737c642be2b2a6ae",
+    "weight_manifest_sha256": "3a1f7bfad52742b9e0fd36a7425c9ba515006f8caf3fb3f180290762432ce619",
+    "adapter_sha256": "2b9a8c407fc86e3ff96d3accf01a63088da0ac0d0e4c8f540ffae0ac0e61dd2f"
+  },
+  "settings": {
+    "slots": 16,
+    "steps": 8,
+    "algorithm": "maskgit_plus",
+    "temperature": 0,
+    "alg_temp": 0,
+    "dtype": "float32"
+  },
+  "protocol": "e5741b9a545bb0248a8eea6537e7a094ce271421114b146288d1045f822819cd",
+  "source": "cc0828d6b65c604d9a994c0f6094fe5a41925b7f5672fc3c1661aafbd3835c28",
+  "decoder": "501ce70518d9f3f579745a17e313130f65f199180e16baeafdb48645e25d746b",
+  "data": "0a3f7d5eb91ff4d9e9c1e93bf50e28f5bca98c6b9639d2ec5ab3e6df24ebfa8a"
+}

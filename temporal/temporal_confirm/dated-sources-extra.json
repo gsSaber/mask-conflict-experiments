@@ -1,0 +1,106 @@
+[
+  {
+    "id": "-4185978578765420889",
+    "entity": "Chief Economic Adviser to the Government of India",
+    "query_dates": [
+      "November 15, 2015",
+      "May 28, 2019"
+    ],
+    "answers": [
+      "Arvind Subramanian",
+      "Krishnamurthy Subramanian"
+    ],
+    "docs": [
+      {
+        "as_of": "2014-10-16",
+        "title": "Chief Economic Adviser to the Government of India",
+        "source_url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=110611",
+        "text": "India's Ministry of Finance announced that Arvind Subramanian was appointed chief economic adviser."
+      },
+      {
+        "as_of": "2018-12-07",
+        "title": "Chief Economic Adviser to the Government of India",
+        "source_url": "https://www.indiatoday.in/india/story/krishnamurthy-subramanian-appointed-chief-economic-adviser-1404565-2018-12-07",
+        "text": "Krishnamurthy Subramanian was appointed India's new chief economic adviser."
+      }
+    ]
+  },
+  {
+    "id": "1313603041913512234",
+    "entity": "Fountain of Youth Stakes",
+    "query_dates": [
+      "2019",
+      "2020"
+    ],
+    "answers": [
+      "Code of Honor",
+      "Ete Indien"
+    ],
+    "docs": [
+      {
+        "as_of": "2019-03-27",
+        "title": "Fountain of Youth Stakes",
+        "source_url": "https://www.xpressbet.com/component/content/article/4311-code-of-honor-has-tough-act-to-follow-in-grade-1-xpressbet-florida-derby",
+        "text": "Code of Honor won the Fountain of Youth Stakes at Gulfstream Park on March 2."
+      },
+      {
+        "as_of": "2020-02-29",
+        "title": "Fountain of Youth Stakes",
+        "source_url": "https://www.thoroughbreddailynews.com/ete-indien-runs-them-off-their-feet-in-fountain-of-youth/",
+        "text": "Ete Indien won the Fountain of Youth Stakes at Gulfstream Park."
+      }
+    ]
+  },
+  {
+    "id": "6435985640151261178",
+    "entity": "Gotham (TV series)",
+    "query_dates": [
+      "September 21, 2017",
+      "February 12, 2019"
+    ],
+    "answers": [
+      "September 21, 2017",
+      "January 3, 2019"
+    ],
+    "docs": [
+      {
+        "as_of": "2017-07-28",
+        "title": "Gotham (TV series)",
+        "source_url": "https://www.foxflash.com/releases/view/gotham-to-return-thursday-september-21-followed-by-time-period-premiere-of-seth-macfarlanes-the-orville-on-fox",
+        "text": "FOX announced that the fourth season of Gotham would premiere on September 21, 2017."
+      },
+      {
+        "as_of": "2018-10-29",
+        "title": "Gotham (TV series)",
+        "source_url": "https://tvseriesfinale.com/tv-show/gotham-season-five-fox-confirms-final-season-premiere-and-episode-order/",
+        "text": "FOX scheduled the premiere of the fifth and final season of Gotham for January 3, 2019."
+      }
+    ]
+  },
+  {
+    "id": "-1173252802989599019",
+    "entity": "Bigg Boss Kannada",
+    "query_dates": [
+      "September 28, 2019",
+      "February 06, 2020"
+    ],
+    "answers": [
+      "Shashi Kumar",
+      "Shine Shetty"
+    ],
+    "docs": [
+      {
+        "as_of": "2019-01-27",
+        "title": "Bigg Boss Kannada",
+        "source_url": "https://timesofindia.indiatimes.com/tv/news/kannada/bigg-boss-kannada-6-winner-shashi-kumar-bags-the-title/articleshow/67714786.cms",
+        "text": "Shashi Kumar won the sixth season of Bigg Boss Kannada."
+      },
+      {
+        "as_of": "2020-02-03",
+        "title": "Bigg Boss Kannada",
+        "source_url": "https://www.mangalorean.com/shine-shetty-lifts-bigg-boss-kannada-trophy-kuri-prathap-is-the-runner-up-of-7th-season/",
+        "text": "Shine Shetty won the seventh season of Bigg Boss Kannada."
+      }
+    ]
+  }
+]

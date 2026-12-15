@@ -1,0 +1,15 @@
+{
+  "warm": {
+    "questions_verified": 512
+  },
+  "train": {
+    "questions_verified": 1536
+  },
+  "diagnostic": {
+    "questions_verified": 768
+  },
+  "test": {
+    "questions_verified": 1024,
+    "first_excerpt_only_pair_accuracy": 0.0
+  }
+}

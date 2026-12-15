@@ -1,0 +1,72 @@
+[
+  {
+    "panel": "templama",
+    "pair_id": "Q1473276_P6",
+    "entity": "Q1473276",
+    "target": 0,
+    "condition": "both",
+    "doc_order": [
+      0,
+      1
+    ],
+    "length": 180,
+    "input_sha256": "497b57a4731b1a006076b18d6356b4b9c06e9fe199fcc939ba3bc3e982dd50d5",
+    "token_ids": [
+      39,
+      2143,
+      7305,
+      5232,
+      8767,
+      51216,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643
+    ],
+    "raw_suffix": "Haijo Apotheker<|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|>",
+    "response": "Haijo Apotheker",
+    "stop_index": 6,
+    "remaining_masks": 0
+  },
+  {
+    "panel": "templama",
+    "pair_id": "Q1473276_P6",
+    "entity": "Q1473276",
+    "target": 1,
+    "condition": "both",
+    "doc_order": [
+      0,
+      1
+    ],
+    "length": 180,
+    "input_sha256": "94ea2ddf7fdb901598227c8bd6aec3993778aa275df9da5b9deb90c86967d020",
+    "token_ids": [
+      18315,
+      931,
+      80781,
+      440,
+      409,
+      647,
+      4019,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643
+    ],
+    "raw_suffix": "Jannewietske de Vries<|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|>",
+    "response": "Jannewietske de Vries",
+    "stop_index": 7,
+    "remaining_masks": 0
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "protocol_sha256": "94434bdeb46c69086635371da4cb83b7eed04531fbafce4a08ec04d5d2799c4a",
+  "dev_selector_sha256": "0af73223128252344ea247c2e8dd07a1dc4b34397912cf99e3cfabf7ea7254e5",
+  "outcome_analysis_sha256": "618c9d2d678545eaca807c1d443b493093670a4f7a6cb7ab044492bd93288f6d",
+  "model_runner_sha256": "ea6a6d45e41b16ab355c6facee0bbb710cbdea17f35d00f187f4397cf897ac63",
+  "pilot_model_runner_sha256": "53fd70a70a6ee2505b0972ff0003a1a58e84b4dbfdcc524dae0a1713b69fd3a1",
+  "official_situated_test_sha256": "4188a381aba574a3c964dfdf9f7a69fad4999c9fc6f9a6534fec6dcc731c66a6",
+  "templama_test_sha256": "bf3b424a2b5061300a4889439af14ec0c0c025c235c9ba799c34ddd3796020ba",
+  "official_situated_revision": "1ef854512fe0f692ca55f92ff2feedf3d7612eda",
+  "original_manuscript_sha256": "f600c9815e4b0e9728ab88e99ae72cab03e8cb9173d89cca991ea226c1cd2b95",
+  "original_source_zip_sha256": "ea522dd6743d56745ba99e8c63e26b02cd0f6a28c78e926ab99f39c841b9ff75"
+}

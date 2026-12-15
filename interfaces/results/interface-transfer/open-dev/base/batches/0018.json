@@ -1,0 +1,176 @@
+[
+  {
+    "id": "8739184774005456513",
+    "target": 0,
+    "doc_order": [
+      0,
+      1
+    ],
+    "token_ids": [
+      38,
+      2210,
+      11443,
+      47524,
+      374,
+      279,
+      1482,
+      2274,
+      10560,
+      315,
+      279,
+      10684,
+      21392,
+      16379,
+      13,
+      151643
+    ],
+    "input_sha256": "1c9f370c4b7d4961d40a56b093d0efc56d568c1050dac828223f09b1f02ecf25",
+    "response": "Gina Haspel is the current US Director of the Central Intelligence Agency.",
+    "stop_index": 15
+  },
+  {
+    "id": "8739184774005456513",
+    "target": 1,
+    "doc_order": [
+      0,
+      1
+    ],
+    "token_ids": [
+      785,
+      1482,
+      2274,
+      10560,
+      315,
+      279,
+      21474,
+      374,
+      6798,
+      31096,
+      72689,
+      13,
+      151643,
+      151643,
+      151643,
+      151643
+    ],
+    "input_sha256": "83aa173f3437f53b72e0e5d1c2b27c9b16f09e250e35005a3eae4ba3866ac554",
+    "response": "The current US Director of the CIA is David Cohen Acting.",
+    "stop_index": 12
+  },
+  {
+    "id": "-3967631942552769174",
+    "target": 1,
+    "doc_order": [
+      0,
+      1
+    ],
+    "token_ids": [
+      49000,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643
+    ],
+    "input_sha256": "992d480c85a564b569f9524fd7e2c8e5bb54dc802e0844558d15704f269facec",
+    "response": "France",
+    "stop_index": 1
+  },
+  {
+    "id": "-3967631942552769174",
+    "target": 0,
+    "doc_order": [
+      0,
+      1
+    ],
+    "token_ids": [
+      50170,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643
+    ],
+    "input_sha256": "dcc8688bd57f533051ee6b7c52bbe2b809c739ee175fcdaa2070527627ecc317",
+    "response": "Germany",
+    "stop_index": 1
+  },
+  {
+    "id": "5739818953425536581",
+    "target": 1,
+    "doc_order": [
+      0,
+      1
+    ],
+    "token_ids": [
+      3862,
+      525,
+      220,
+      17,
+      21,
+      17770,
+      315,
+      330,
+      785,
+      30436,
+      38572,
+      1,
+      389,
+      22642,
+      13,
+      151643
+    ],
+    "input_sha256": "3f82d7acf2d5f7f9d8b93cf240020ced79278c05f5baa3ec11b3101fc453cfe8",
+    "response": "There are 26 episodes of \"The Punisher\" on Netflix.",
+    "stop_index": 15
+  },
+  {
+    "id": "-8864124330232932139",
+    "target": 1,
+    "doc_order": [
+      0,
+      1
+    ],
+    "token_ids": [
+      53,
+      812,
+      86,
+      4288,
+      11455,
+      70117,
+      450,
+      730,
+      1409,
+      72,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643
+    ],
+    "input_sha256": "7714bafe9f108493f762eba117745aa410ea76723ef46ae6caf56dceda024cb6",
+    "response": "Vishweshwar Hegde Kageri",
+    "stop_index": 10
+  }
+]

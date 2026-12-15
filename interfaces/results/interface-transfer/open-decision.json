@@ -1,0 +1,47 @@
+{
+  "chosen": "base",
+  "development_scores": {
+    "base": 0.4,
+    "11": 0.2
+  },
+  "panels": {
+    "situated": {
+      "better_than": "11",
+      "exact_gain": {
+        "mean": 0.3793103448275862,
+        "ci95": [
+          0.1724137931034483,
+          0.5862068965517241
+        ]
+      },
+      "span_gain": {
+        "mean": 0.3103448275862069,
+        "ci95": [
+          0.06896551724137931,
+          0.5517241379310345
+        ]
+      },
+      "above_floor": true,
+      "decision_gain": true
+    },
+    "templama": {
+      "better_than": "11",
+      "exact_gain": {
+        "mean": 0.2708333333333333,
+        "ci95": [
+          0.125,
+          0.4166666666666667
+        ]
+      },
+      "span_gain": {
+        "mean": 0.875,
+        "ci95": [
+          0.75,
+          0.9791666666666666
+        ]
+      },
+      "above_floor": true,
+      "decision_gain": true
+    }
+  }
+}

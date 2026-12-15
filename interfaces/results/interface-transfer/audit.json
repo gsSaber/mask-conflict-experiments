@@ -1,0 +1,36 @@
+{
+  "qwen": {
+    "base": {
+      "observations": 924,
+      "anchor_ce_max_abs_error": 1.5382241969064125e-07,
+      "adapter_step": 0
+    },
+    "11": {
+      "observations": 924,
+      "anchor_ce_max_abs_error": 8.931187522875916e-08,
+      "adapter_step": 160
+    },
+    "22": {
+      "observations": 924,
+      "anchor_ce_max_abs_error": 1.565379541546008e-07,
+      "adapter_step": 160
+    },
+    "33": {
+      "observations": 924,
+      "anchor_ce_max_abs_error": 1.3720433145181232e-07,
+      "adapter_step": 160
+    }
+  },
+  "dream": {
+    "base": {
+      "verified_outputs": 308,
+      "summarized_training_step": "base",
+      "anchor_ce_max_abs_error": 4.2333071615274775e-05
+    },
+    "11": {
+      "verified_outputs": 308,
+      "summarized_training_step": "11",
+      "anchor_ce_max_abs_error": 1.76618191005673e-06
+    }
+  }
+}

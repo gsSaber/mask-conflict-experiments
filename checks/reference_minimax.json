@@ -1,0 +1,18 @@
+{
+  "classes": 4,
+  "weak_clue_accuracy": 0.75,
+  "view_reliabilities": [
+    0.95,
+    0.25
+  ],
+  "equalizer_reliability": 0.647455784713123,
+  "least_favourable_A_weight": 0.5677939781616044,
+  "equalizer_excess_A_B_nats": [
+    0.18204000305073345,
+    0.18204000305073345
+  ],
+  "weighted_lower_bound_nats": 0.18204000305073345,
+  "attainable_upper_bound_nats": 0.18204000305073345,
+  "numerical_primal_dual_gap_nats": 4.0541561100802643e-36,
+  "maximum_error_against_direct_enumeration_nats": 4.440892098500626e-16
+}

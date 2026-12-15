@@ -1,0 +1,143 @@
+{
+  "pairs_sha256": "ea920a83bf26882c9efe72105ae77555312d71c81d10492d2c14951c554ebd98",
+  "n": 29,
+  "source_test_sha256": "4188a381aba574a3c964dfdf9f7a69fad4999c9fc6f9a6534fec6dcc731c66a6",
+  "sources": {
+    "dated publication": 17,
+    "archived field": 12
+  },
+  "covered_entity_ids": [
+    "American Idol season premiere",
+    "Arizona's 9th congressional district",
+    "Army–Navy Game",
+    "Bigg Boss Kannada",
+    "CMA Entertainer of the Year",
+    "Chair of the Federal Election Commission",
+    "Chicago P.D. season premiere",
+    "Chief Economic Adviser to the Government of India",
+    "Crate & Barrel",
+    "FC Bayern Munich UEFA Champions League titles",
+    "Fountain of Youth Stakes",
+    "Gotham (TV series)",
+    "Governor of Maharashtra",
+    "Governor of West Virginia",
+    "Grey's Anatomy",
+    "Kentucky Wildcats men's basketball",
+    "NBA regular season opening date",
+    "National League Most Valuable Player Award",
+    "New York State Senate",
+    "President of India",
+    "President of Zambia",
+    "President of the United States",
+    "Prime Minister of India",
+    "Progressive Conservative Party of Ontario",
+    "Secretary of State for Northern Ireland",
+    "Sergeant Major of the Army",
+    "Stephen Curry NBA Most Valuable Player Award",
+    "The Glades (TV series)",
+    "Women's Royal Rumble"
+  ],
+  "exclusions": [
+    [
+      "-3480201839505834005",
+      "same US executive election transition as retained presidential item"
+    ],
+    [
+      "-7784622653428827347",
+      "Year-only target cannot disambiguate a completed season from the next announced season in the forward-looking question."
+    ],
+    [
+      "-7984751231760514910",
+      "An incumbent field alone does not establish the newly appointed chairman at the selected dates."
+    ],
+    [
+      "-8081431644783557175",
+      "same television series as retained series-season item"
+    ],
+    [
+      "3227997019205769806",
+      "Tournament location field does not establish a current running event during its pandemic hiatus."
+    ],
+    [
+      "5958945853226691114",
+      "Multiple team-level captains in the newer excerpt; the unqualified question does not identify the team."
+    ],
+    [
+      "-1555915271710194694",
+      "no verified pair of admissible archived fields for the chosen dates"
+    ],
+    [
+      "-1706439311294242589",
+      "no verified pair of admissible archived fields for the chosen dates"
+    ],
+    [
+      "-2162391145049066060",
+      "no verified pair of admissible archived fields for the chosen dates"
+    ],
+    [
+      "-3429928405660073272",
+      "no verified pair of admissible archived fields for the chosen dates"
+    ],
+    [
+      "-3473763058161537814",
+      "no verified pair of admissible archived fields for the chosen dates"
+    ],
+    [
+      "-5864856625806411702",
+      "no verified pair of admissible archived fields for the chosen dates"
+    ],
+    [
+      "-6281263110946016384",
+      "no verified pair of admissible archived fields for the chosen dates"
+    ],
+    [
+      "-6450570765214926500",
+      "no verified pair of admissible archived fields for the chosen dates"
+    ],
+    [
+      "-7008352380240766023",
+      "no verified pair of admissible archived fields for the chosen dates"
+    ],
+    [
+      "-8526247506624400769",
+      "no verified pair of admissible archived fields for the chosen dates"
+    ],
+    [
+      "1033762063117474533",
+      "no verified pair of admissible archived fields for the chosen dates"
+    ],
+    [
+      "307455002465526783",
+      "no verified pair of admissible archived fields for the chosen dates"
+    ],
+    [
+      "3085261203124604454",
+      "no verified pair of admissible archived fields for the chosen dates"
+    ],
+    [
+      "3172949410241605868",
+      "no verified pair of admissible archived fields for the chosen dates"
+    ],
+    [
+      "741276805202122163",
+      "no verified pair of admissible archived fields for the chosen dates"
+    ],
+    [
+      "7419886512720251384",
+      "no verified pair of admissible archived fields for the chosen dates"
+    ],
+    [
+      "8334020833022139216",
+      "no verified pair of admissible archived fields for the chosen dates"
+    ],
+    [
+      "840886606125679914",
+      "no verified pair of admissible archived fields for the chosen dates"
+    ]
+  ],
+  "metadata": "one pair per entity or event series; dated press paraphrases take precedence over an available structured field for the same id",
+  "year_rule": "December 31 for year-only gold. Record year is not the same as season or announcement year.",
+  "old_dev_shared_ids": 0,
+  "old_dev_shared_source_urls": 0,
+  "cross_panel_shared_subjects": 0
+}

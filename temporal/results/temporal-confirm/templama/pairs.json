@@ -1,0 +1,1778 @@
+[
+  {
+    "id": "Q10949778_P102",
+    "cluster": "Q10949778",
+    "entity": "Fernando Maura",
+    "relation": "P102",
+    "question": "Which option fills the blank? Fernando Maura is a member of the [blank].",
+    "dates": [
+      "2010-12-31",
+      "2020-12-31"
+    ],
+    "answers": [
+      "Union, Progress and Democracy",
+      "Ciudadanos"
+    ],
+    "aliases": [
+      [
+        "Union, Progress and Democracy"
+      ],
+      [
+        "Ciudadanos"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Fernando Maura — Membership",
+        "as_of": "2010-12-31",
+        "text": "Fernando Maura is a member of the Union, Progress and Democracy.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q10949778_P102_2010"
+      },
+      {
+        "title": "Fernando Maura — Membership",
+        "as_of": "2020-12-31",
+        "text": "Fernando Maura is a member of the Ciudadanos.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q10949778_P102_2020"
+      }
+    ]
+  },
+  {
+    "id": "Q10325468_P108",
+    "cluster": "Q10325468",
+    "entity": "Marcos Nogueira Eberlin",
+    "relation": "P108",
+    "question": "Which option fills the blank? Marcos Nogueira Eberlin works for [blank].",
+    "dates": [
+      "2010-12-31",
+      "2020-12-31"
+    ],
+    "answers": [
+      "University of Campinas",
+      "Universidade Presbiteriana Mackenzie"
+    ],
+    "aliases": [
+      [
+        "University of Campinas"
+      ],
+      [
+        "Universidade Presbiteriana Mackenzie"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Marcos Nogueira Eberlin — Employer",
+        "as_of": "2010-12-31",
+        "text": "Marcos Nogueira Eberlin works for University of Campinas.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q10325468_P108_2010"
+      },
+      {
+        "title": "Marcos Nogueira Eberlin — Employer",
+        "as_of": "2020-12-31",
+        "text": "Marcos Nogueira Eberlin works for Universidade Presbiteriana Mackenzie.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q10325468_P108_2020"
+      }
+    ]
+  },
+  {
+    "id": "Q1603114_P127",
+    "cluster": "Q1603114",
+    "entity": "Helly Hansen",
+    "relation": "P127",
+    "question": "Which option fills the blank? Helly Hansen is owned by [blank].",
+    "dates": [
+      "2012-12-31",
+      "2020-12-31"
+    ],
+    "answers": [
+      "Ontario Teachers' Pension Plan",
+      "Canadian Tire"
+    ],
+    "aliases": [
+      [
+        "Ontario Teachers' Pension Plan"
+      ],
+      [
+        "Canadian Tire"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Helly Hansen — Owner",
+        "as_of": "2012-12-31",
+        "text": "Helly Hansen is owned by Ontario Teachers' Pension Plan.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q1603114_P127_2012"
+      },
+      {
+        "title": "Helly Hansen — Owner",
+        "as_of": "2020-12-31",
+        "text": "Helly Hansen is owned by Canadian Tire.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q1603114_P127_2020"
+      }
+    ]
+  },
+  {
+    "id": "Q206585_P286",
+    "cluster": "Q206585",
+    "entity": "Hapoel Tel Aviv F.C.",
+    "relation": "P286",
+    "question": "Which option fills the blank? [blank] is the head coach of Hapoel Tel Aviv F.C..",
+    "dates": [
+      "2017-12-31",
+      "2020-12-31"
+    ],
+    "answers": [
+      "Kobi Refua",
+      "Nir Klinger"
+    ],
+    "aliases": [
+      [
+        "Kobi Refua"
+      ],
+      [
+        "Nir Klinger"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Hapoel Tel Aviv F.C. — Head coach",
+        "as_of": "2017-12-31",
+        "text": "Kobi Refua is the head coach of Hapoel Tel Aviv F.C..",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q206585_P286_2017"
+      },
+      {
+        "title": "Hapoel Tel Aviv F.C. — Head coach",
+        "as_of": "2020-12-31",
+        "text": "Nir Klinger is the head coach of Hapoel Tel Aviv F.C..",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q206585_P286_2020"
+      }
+    ]
+  },
+  {
+    "id": "Q12927_P39",
+    "cluster": "Q12927",
+    "entity": "Marine Le Pen",
+    "relation": "P39",
+    "question": "Which option fills the blank? Marine Le Pen holds the position of [blank].",
+    "dates": [
+      "2010-12-31",
+      "2020-12-31"
+    ],
+    "answers": [
+      "member of the European Parliament",
+      "chairperson"
+    ],
+    "aliases": [
+      [
+        "member of the European Parliament"
+      ],
+      [
+        "chairperson"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Marine Le Pen — Position",
+        "as_of": "2010-12-31",
+        "text": "Marine Le Pen holds the position of member of the European Parliament.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q12927_P39_2010"
+      },
+      {
+        "title": "Marine Le Pen — Position",
+        "as_of": "2020-12-31",
+        "text": "Marine Le Pen holds the position of chairperson.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q12927_P39_2020"
+      }
+    ]
+  },
+  {
+    "id": "Q2450519_P488",
+    "cluster": "Q2450519",
+    "entity": "Democratic and Republican Left",
+    "relation": "P488",
+    "question": "Which option fills the blank? [blank] is the chair of Democratic and Republican Left.",
+    "dates": [
+      "2010-12-31",
+      "2020-12-31"
+    ],
+    "answers": [
+      "Jean-Claude Sandrier",
+      "André Chassaigne"
+    ],
+    "aliases": [
+      [
+        "Jean-Claude Sandrier"
+      ],
+      [
+        "André Chassaigne"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Democratic and Republican Left — Chair",
+        "as_of": "2010-12-31",
+        "text": "Jean-Claude Sandrier is the chair of Democratic and Republican Left.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q2450519_P488_2010"
+      },
+      {
+        "title": "Democratic and Republican Left — Chair",
+        "as_of": "2020-12-31",
+        "text": "André Chassaigne is the chair of Democratic and Republican Left.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q2450519_P488_2020"
+      }
+    ]
+  },
+  {
+    "id": "Q536773_P54",
+    "cluster": "Q536773",
+    "entity": "Besart Berisha",
+    "relation": "P54",
+    "question": "Which option fills the blank? Besart Berisha plays for [blank].",
+    "dates": [
+      "2010-12-31",
+      "2020-12-31"
+    ],
+    "answers": [
+      "Arminia Bielefeld",
+      "Melbourne Victory"
+    ],
+    "aliases": [
+      [
+        "Arminia Bielefeld"
+      ],
+      [
+        "Melbourne Victory"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Besart Berisha — Team",
+        "as_of": "2010-12-31",
+        "text": "Besart Berisha plays for Arminia Bielefeld.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q536773_P54_2010"
+      },
+      {
+        "title": "Besart Berisha — Team",
+        "as_of": "2020-12-31",
+        "text": "Besart Berisha plays for Melbourne Victory.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q536773_P54_2020"
+      }
+    ]
+  },
+  {
+    "id": "Q1473276_P6",
+    "cluster": "Q1473276",
+    "entity": "Súdwest-Fryslân",
+    "relation": "P6",
+    "question": "Which option fills the blank? [blank] is the head of the government of Súdwest-Fryslân.",
+    "dates": [
+      "2011-12-31",
+      "2020-12-31"
+    ],
+    "answers": [
+      "Haijo Apotheker",
+      "Jannewietske de Vries"
+    ],
+    "aliases": [
+      [
+        "Haijo Apotheker"
+      ],
+      [
+        "Jannewietske de Vries"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Súdwest-Fryslân — Government head",
+        "as_of": "2011-12-31",
+        "text": "Haijo Apotheker is the head of the government of Súdwest-Fryslân.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q1473276_P6_2011"
+      },
+      {
+        "title": "Súdwest-Fryslân — Government head",
+        "as_of": "2020-12-31",
+        "text": "Jannewietske de Vries is the head of the government of Súdwest-Fryslân.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q1473276_P6_2020"
+      }
+    ]
+  },
+  {
+    "id": "Q61750379_P69",
+    "cluster": "Q61750379",
+    "entity": "Britt Baker",
+    "relation": "P69",
+    "question": "Which option fills the blank? Britt Baker attended [blank].",
+    "dates": [
+      "2010-12-31",
+      "2018-12-31"
+    ],
+    "answers": [
+      "Pennsylvania State University",
+      "University of Pittsburgh School of Dental Medicine"
+    ],
+    "aliases": [
+      [
+        "Pennsylvania State University"
+      ],
+      [
+        "University of Pittsburgh School of Dental Medicine"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Britt Baker — School",
+        "as_of": "2010-12-31",
+        "text": "Britt Baker attended Pennsylvania State University.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q61750379_P69_2010"
+      },
+      {
+        "title": "Britt Baker — School",
+        "as_of": "2018-12-31",
+        "text": "Britt Baker attended University of Pittsburgh School of Dental Medicine.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q61750379_P69_2018"
+      }
+    ]
+  },
+  {
+    "id": "Q5386615_P102",
+    "cluster": "Q5386615",
+    "entity": "Eric Greitens",
+    "relation": "P102",
+    "question": "Which option fills the blank? Eric Greitens is a member of the [blank].",
+    "dates": [
+      "2010-12-31",
+      "2020-12-31"
+    ],
+    "answers": [
+      "Democratic Party",
+      "Republican Party"
+    ],
+    "aliases": [
+      [
+        "Democratic Party"
+      ],
+      [
+        "Republican Party"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Eric Greitens — Membership",
+        "as_of": "2010-12-31",
+        "text": "Eric Greitens is a member of the Democratic Party.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q5386615_P102_2010"
+      },
+      {
+        "title": "Eric Greitens — Membership",
+        "as_of": "2020-12-31",
+        "text": "Eric Greitens is a member of the Republican Party.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q5386615_P102_2020"
+      }
+    ]
+  },
+  {
+    "id": "Q4991070_P108",
+    "cluster": "Q4991070",
+    "entity": "Susanne Ås Sivborg",
+    "relation": "P108",
+    "question": "Which option fills the blank? Susanne Ås Sivborg works for [blank].",
+    "dates": [
+      "2010-12-31",
+      "2020-12-31"
+    ],
+    "answers": [
+      "Swedish Patent and Registration Office",
+      "Lantmäteriet"
+    ],
+    "aliases": [
+      [
+        "Swedish Patent and Registration Office"
+      ],
+      [
+        "Lantmäteriet"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Susanne Ås Sivborg — Employer",
+        "as_of": "2010-12-31",
+        "text": "Susanne Ås Sivborg works for Swedish Patent and Registration Office.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q4991070_P108_2010"
+      },
+      {
+        "title": "Susanne Ås Sivborg — Employer",
+        "as_of": "2020-12-31",
+        "text": "Susanne Ås Sivborg works for Lantmäteriet.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q4991070_P108_2020"
+      }
+    ]
+  },
+  {
+    "id": "Q1965557_P127",
+    "cluster": "Q1965557",
+    "entity": "Skøyen Station",
+    "relation": "P127",
+    "question": "Which option fills the blank? Skøyen Station is owned by [blank].",
+    "dates": [
+      "2010-12-31",
+      "2020-12-31"
+    ],
+    "answers": [
+      "Norwegian National Rail Administration",
+      "Bane NOR Eiendom"
+    ],
+    "aliases": [
+      [
+        "Norwegian National Rail Administration"
+      ],
+      [
+        "Bane NOR Eiendom"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Skøyen Station — Owner",
+        "as_of": "2010-12-31",
+        "text": "Skøyen Station is owned by Norwegian National Rail Administration.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q1965557_P127_2010"
+      },
+      {
+        "title": "Skøyen Station — Owner",
+        "as_of": "2020-12-31",
+        "text": "Skøyen Station is owned by Bane NOR Eiendom.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q1965557_P127_2020"
+      }
+    ]
+  },
+  {
+    "id": "Q2052_P286",
+    "cluster": "Q2052",
+    "entity": "ACF Fiorentina",
+    "relation": "P286",
+    "question": "Which option fills the blank? [blank] is the head coach of ACF Fiorentina.",
+    "dates": [
+      "2010-12-31",
+      "2020-12-31"
+    ],
+    "answers": [
+      "Siniša Mihajlović",
+      "Giuseppe Iachini"
+    ],
+    "aliases": [
+      [
+        "Siniša Mihajlović"
+      ],
+      [
+        "Giuseppe Iachini"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "ACF Fiorentina — Head coach",
+        "as_of": "2010-12-31",
+        "text": "Siniša Mihajlović is the head coach of ACF Fiorentina.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q2052_P286_2010"
+      },
+      {
+        "title": "ACF Fiorentina — Head coach",
+        "as_of": "2020-12-31",
+        "text": "Giuseppe Iachini is the head coach of ACF Fiorentina.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q2052_P286_2020"
+      }
+    ]
+  },
+  {
+    "id": "Q262742_P39",
+    "cluster": "Q262742",
+    "entity": "Hilary Benn",
+    "relation": "P39",
+    "question": "Which option fills the blank? Hilary Benn holds the position of [blank].",
+    "dates": [
+      "2012-12-31",
+      "2016-12-31"
+    ],
+    "answers": [
+      "Shadow Secretary of State for Communities and Local Government",
+      "Shadow Foreign Secretary"
+    ],
+    "aliases": [
+      [
+        "Shadow Secretary of State for Communities and Local Government"
+      ],
+      [
+        "Shadow Foreign Secretary"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Hilary Benn — Position",
+        "as_of": "2012-12-31",
+        "text": "Hilary Benn holds the position of Shadow Secretary of State for Communities and Local Government.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q262742_P39_2012"
+      },
+      {
+        "title": "Hilary Benn — Position",
+        "as_of": "2016-12-31",
+        "text": "Hilary Benn holds the position of Shadow Foreign Secretary.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q262742_P39_2016"
+      }
+    ]
+  },
+  {
+    "id": "Q1186316_P488",
+    "cluster": "Q1186316",
+    "entity": "Democratic Party of Kosovo",
+    "relation": "P488",
+    "question": "Which option fills the blank? [blank] is the chair of Democratic Party of Kosovo.",
+    "dates": [
+      "2010-12-31",
+      "2020-12-31"
+    ],
+    "answers": [
+      "Hashim Thaçi",
+      "Kadri Veseli"
+    ],
+    "aliases": [
+      [
+        "Hashim Thaçi"
+      ],
+      [
+        "Kadri Veseli"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Democratic Party of Kosovo — Chair",
+        "as_of": "2010-12-31",
+        "text": "Hashim Thaçi is the chair of Democratic Party of Kosovo.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q1186316_P488_2010"
+      },
+      {
+        "title": "Democratic Party of Kosovo — Chair",
+        "as_of": "2020-12-31",
+        "text": "Kadri Veseli is the chair of Democratic Party of Kosovo.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q1186316_P488_2020"
+      }
+    ]
+  },
+  {
+    "id": "Q5107229_P54",
+    "cluster": "Q5107229",
+    "entity": "Chris Lewington",
+    "relation": "P54",
+    "question": "Which option fills the blank? Chris Lewington plays for [blank].",
+    "dates": [
+      "2010-12-31",
+      "2020-12-31"
+    ],
+    "answers": [
+      "Dagenham & Redbridge F.C.",
+      "Margate F.C."
+    ],
+    "aliases": [
+      [
+        "Dagenham & Redbridge F.C."
+      ],
+      [
+        "Margate F.C."
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Chris Lewington — Team",
+        "as_of": "2010-12-31",
+        "text": "Chris Lewington plays for Dagenham & Redbridge F.C..",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q5107229_P54_2010"
+      },
+      {
+        "title": "Chris Lewington — Team",
+        "as_of": "2020-12-31",
+        "text": "Chris Lewington plays for Margate F.C..",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q5107229_P54_2020"
+      }
+    ]
+  },
+  {
+    "id": "Q160284_P6",
+    "cluster": "Q160284",
+    "entity": "Free State",
+    "relation": "P6",
+    "question": "Which option fills the blank? [blank] is the head of the government of Free State.",
+    "dates": [
+      "2010-12-31",
+      "2020-12-31"
+    ],
+    "answers": [
+      "Ace Magashule",
+      "Sisi Ntombela"
+    ],
+    "aliases": [
+      [
+        "Ace Magashule"
+      ],
+      [
+        "Sisi Ntombela"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Free State — Government head",
+        "as_of": "2010-12-31",
+        "text": "Ace Magashule is the head of the government of Free State.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q160284_P6_2010"
+      },
+      {
+        "title": "Free State — Government head",
+        "as_of": "2020-12-31",
+        "text": "Sisi Ntombela is the head of the government of Free State.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q160284_P6_2020"
+      }
+    ]
+  },
+  {
+    "id": "Q38712878_P69",
+    "cluster": "Q38712878",
+    "entity": "Jake Fromm",
+    "relation": "P69",
+    "question": "Which option fills the blank? Jake Fromm attended [blank].",
+    "dates": [
+      "2013-12-31",
+      "2020-12-31"
+    ],
+    "answers": [
+      "Houston County High School",
+      "University of Georgia"
+    ],
+    "aliases": [
+      [
+        "Houston County High School"
+      ],
+      [
+        "University of Georgia"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Jake Fromm — School",
+        "as_of": "2013-12-31",
+        "text": "Jake Fromm attended Houston County High School.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q38712878_P69_2013"
+      },
+      {
+        "title": "Jake Fromm — School",
+        "as_of": "2020-12-31",
+        "text": "Jake Fromm attended University of Georgia.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q38712878_P69_2020"
+      }
+    ]
+  },
+  {
+    "id": "Q318508_P102",
+    "cluster": "Q318508",
+    "entity": "Andrés Manuel López Obrador",
+    "relation": "P102",
+    "question": "Which option fills the blank? Andrés Manuel López Obrador is a member of the [blank].",
+    "dates": [
+      "2010-12-31",
+      "2020-12-31"
+    ],
+    "answers": [
+      "Party of the Democratic Revolution",
+      "National Regeneration Movement"
+    ],
+    "aliases": [
+      [
+        "Party of the Democratic Revolution"
+      ],
+      [
+        "National Regeneration Movement"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Andrés Manuel López Obrador — Membership",
+        "as_of": "2010-12-31",
+        "text": "Andrés Manuel López Obrador is a member of the Party of the Democratic Revolution.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q318508_P102_2010"
+      },
+      {
+        "title": "Andrés Manuel López Obrador — Membership",
+        "as_of": "2020-12-31",
+        "text": "Andrés Manuel López Obrador is a member of the National Regeneration Movement.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q318508_P102_2020"
+      }
+    ]
+  },
+  {
+    "id": "Q607427_P108",
+    "cluster": "Q607427",
+    "entity": "Richard J. Evans",
+    "relation": "P108",
+    "question": "Which option fills the blank? Richard J. Evans works for [blank].",
+    "dates": [
+      "2010-12-31",
+      "2020-12-31"
+    ],
+    "answers": [
+      "University of Cambridge",
+      "Gresham College"
+    ],
+    "aliases": [
+      [
+        "University of Cambridge"
+      ],
+      [
+        "Gresham College"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Richard J. Evans — Employer",
+        "as_of": "2010-12-31",
+        "text": "Richard J. Evans works for University of Cambridge.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q607427_P108_2010"
+      },
+      {
+        "title": "Richard J. Evans — Employer",
+        "as_of": "2020-12-31",
+        "text": "Richard J. Evans works for Gresham College.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q607427_P108_2020"
+      }
+    ]
+  },
+  {
+    "id": "Q855168_P127",
+    "cluster": "Q855168",
+    "entity": "BiFi",
+    "relation": "P127",
+    "question": "Which option fills the blank? BiFi is owned by [blank].",
+    "dates": [
+      "2010-12-31",
+      "2020-12-31"
+    ],
+    "answers": [
+      "Unilever",
+      "Jack Link's"
+    ],
+    "aliases": [
+      [
+        "Unilever"
+      ],
+      [
+        "Jack Link's"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "BiFi — Owner",
+        "as_of": "2010-12-31",
+        "text": "BiFi is owned by Unilever.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q855168_P127_2010"
+      },
+      {
+        "title": "BiFi — Owner",
+        "as_of": "2020-12-31",
+        "text": "BiFi is owned by Jack Link's.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q855168_P127_2020"
+      }
+    ]
+  },
+  {
+    "id": "Q19477_P286",
+    "cluster": "Q19477",
+    "entity": "Hull City A.F.C.",
+    "relation": "P286",
+    "question": "Which option fills the blank? [blank] is the head coach of Hull City A.F.C..",
+    "dates": [
+      "2012-12-31",
+      "2020-12-31"
+    ],
+    "answers": [
+      "Steve Bruce",
+      "Grant McCann"
+    ],
+    "aliases": [
+      [
+        "Steve Bruce"
+      ],
+      [
+        "Grant McCann"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Hull City A.F.C. — Head coach",
+        "as_of": "2012-12-31",
+        "text": "Steve Bruce is the head coach of Hull City A.F.C..",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q19477_P286_2012"
+      },
+      {
+        "title": "Hull City A.F.C. — Head coach",
+        "as_of": "2020-12-31",
+        "text": "Grant McCann is the head coach of Hull City A.F.C..",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q19477_P286_2020"
+      }
+    ]
+  },
+  {
+    "id": "Q155164_P39",
+    "cluster": "Q155164",
+    "entity": "Imran Khan",
+    "relation": "P39",
+    "question": "Which option fills the blank? Imran Khan holds the position of [blank].",
+    "dates": [
+      "2010-12-31",
+      "2020-12-31"
+    ],
+    "answers": [
+      "chancellor",
+      "Prime Minister of Pakistan"
+    ],
+    "aliases": [
+      [
+        "chancellor"
+      ],
+      [
+        "Prime Minister of Pakistan"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Imran Khan — Position",
+        "as_of": "2010-12-31",
+        "text": "Imran Khan holds the position of chancellor.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q155164_P39_2010"
+      },
+      {
+        "title": "Imran Khan — Position",
+        "as_of": "2020-12-31",
+        "text": "Imran Khan holds the position of Prime Minister of Pakistan.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q155164_P39_2020"
+      }
+    ]
+  },
+  {
+    "id": "Q1783579_P488",
+    "cluster": "Q1783579",
+    "entity": "United States Cyber Command",
+    "relation": "P488",
+    "question": "Which option fills the blank? [blank] is the chair of United States Cyber Command.",
+    "dates": [
+      "2010-12-31",
+      "2020-12-31"
+    ],
+    "answers": [
+      "Keith B. Alexander",
+      "Michael S. Rogers"
+    ],
+    "aliases": [
+      [
+        "Keith B. Alexander"
+      ],
+      [
+        "Michael S. Rogers"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "United States Cyber Command — Chair",
+        "as_of": "2010-12-31",
+        "text": "Keith B. Alexander is the chair of United States Cyber Command.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q1783579_P488_2010"
+      },
+      {
+        "title": "United States Cyber Command — Chair",
+        "as_of": "2020-12-31",
+        "text": "Michael S. Rogers is the chair of United States Cyber Command.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q1783579_P488_2020"
+      }
+    ]
+  },
+  {
+    "id": "Q577537_P54",
+    "cluster": "Q577537",
+    "entity": "Harrison Afful",
+    "relation": "P54",
+    "question": "Which option fills the blank? Harrison Afful plays for [blank].",
+    "dates": [
+      "2010-12-31",
+      "2020-12-31"
+    ],
+    "answers": [
+      "ES Tunis",
+      "Columbus Crew SC"
+    ],
+    "aliases": [
+      [
+        "ES Tunis"
+      ],
+      [
+        "Columbus Crew SC"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Harrison Afful — Team",
+        "as_of": "2010-12-31",
+        "text": "Harrison Afful plays for ES Tunis.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q577537_P54_2010"
+      },
+      {
+        "title": "Harrison Afful — Team",
+        "as_of": "2020-12-31",
+        "text": "Harrison Afful plays for Columbus Crew SC.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q577537_P54_2020"
+      }
+    ]
+  },
+  {
+    "id": "Q47974_P6",
+    "cluster": "Q47974",
+    "entity": "Shaanxi",
+    "relation": "P6",
+    "question": "Which option fills the blank? [blank] is the head of the government of Shaanxi.",
+    "dates": [
+      "2012-12-31",
+      "2020-12-31"
+    ],
+    "answers": [
+      "Lou Qinjian",
+      "Liu Guozhong"
+    ],
+    "aliases": [
+      [
+        "Lou Qinjian"
+      ],
+      [
+        "Liu Guozhong"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Shaanxi — Government head",
+        "as_of": "2012-12-31",
+        "text": "Lou Qinjian is the head of the government of Shaanxi.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q47974_P6_2012"
+      },
+      {
+        "title": "Shaanxi — Government head",
+        "as_of": "2020-12-31",
+        "text": "Liu Guozhong is the head of the government of Shaanxi.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q47974_P6_2020"
+      }
+    ]
+  },
+  {
+    "id": "Q66678963_P69",
+    "cluster": "Q66678963",
+    "entity": "Evgeny Konnov",
+    "relation": "P69",
+    "question": "Which option fills the blank? Evgeny Konnov attended [blank].",
+    "dates": [
+      "2010-12-31",
+      "2020-12-31"
+    ],
+    "answers": [
+      "Academic Music College of the Moscow Conservatory",
+      "Leopold Mozart Centre"
+    ],
+    "aliases": [
+      [
+        "Academic Music College of the Moscow Conservatory"
+      ],
+      [
+        "Leopold Mozart Centre"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Evgeny Konnov — School",
+        "as_of": "2010-12-31",
+        "text": "Evgeny Konnov attended Academic Music College of the Moscow Conservatory.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q66678963_P69_2010"
+      },
+      {
+        "title": "Evgeny Konnov — School",
+        "as_of": "2020-12-31",
+        "text": "Evgeny Konnov attended Leopold Mozart Centre.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q66678963_P69_2020"
+      }
+    ]
+  },
+  {
+    "id": "Q26258815_P102",
+    "cluster": "Q26258815",
+    "entity": "Ana Brnabić",
+    "relation": "P102",
+    "question": "Which option fills the blank? Ana Brnabić is a member of the [blank].",
+    "dates": [
+      "2010-12-31",
+      "2020-12-31"
+    ],
+    "answers": [
+      "independent politician",
+      "Serbian Progressive Party"
+    ],
+    "aliases": [
+      [
+        "independent politician"
+      ],
+      [
+        "Serbian Progressive Party"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Ana Brnabić — Membership",
+        "as_of": "2010-12-31",
+        "text": "Ana Brnabić is a member of the independent politician.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q26258815_P102_2010"
+      },
+      {
+        "title": "Ana Brnabić — Membership",
+        "as_of": "2020-12-31",
+        "text": "Ana Brnabić is a member of the Serbian Progressive Party.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q26258815_P102_2020"
+      }
+    ]
+  },
+  {
+    "id": "Q6832031_P108",
+    "cluster": "Q6832031",
+    "entity": "Michael L. Littman",
+    "relation": "P108",
+    "question": "Which option fills the blank? Michael L. Littman works for [blank].",
+    "dates": [
+      "2010-12-31",
+      "2020-12-31"
+    ],
+    "answers": [
+      "Rutgers University",
+      "Brown University"
+    ],
+    "aliases": [
+      [
+        "Rutgers University"
+      ],
+      [
+        "Brown University"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Michael L. Littman — Employer",
+        "as_of": "2010-12-31",
+        "text": "Michael L. Littman works for Rutgers University.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q6832031_P108_2010"
+      },
+      {
+        "title": "Michael L. Littman — Employer",
+        "as_of": "2020-12-31",
+        "text": "Michael L. Littman works for Brown University.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q6832031_P108_2020"
+      }
+    ]
+  },
+  {
+    "id": "Q465449_P127",
+    "cluster": "Q465449",
+    "entity": "Miramax",
+    "relation": "P127",
+    "question": "Which option fills the blank? Miramax is owned by [blank].",
+    "dates": [
+      "2010-12-31",
+      "2019-12-31"
+    ],
+    "answers": [
+      "The Walt Disney Company",
+      "beIN Media Group"
+    ],
+    "aliases": [
+      [
+        "The Walt Disney Company"
+      ],
+      [
+        "beIN Media Group"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Miramax — Owner",
+        "as_of": "2010-12-31",
+        "text": "Miramax is owned by The Walt Disney Company.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q465449_P127_2010"
+      },
+      {
+        "title": "Miramax — Owner",
+        "as_of": "2019-12-31",
+        "text": "Miramax is owned by beIN Media Group.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q465449_P127_2019"
+      }
+    ]
+  },
+  {
+    "id": "Q274762_P286",
+    "cluster": "Q274762",
+    "entity": "FC Vorskla Poltava",
+    "relation": "P286",
+    "question": "Which option fills the blank? [blank] is the head coach of FC Vorskla Poltava.",
+    "dates": [
+      "2012-12-31",
+      "2020-12-31"
+    ],
+    "answers": [
+      "Serhiy Svystun",
+      "Yuriy Maksymov"
+    ],
+    "aliases": [
+      [
+        "Serhiy Svystun"
+      ],
+      [
+        "Yuriy Maksymov"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "FC Vorskla Poltava — Head coach",
+        "as_of": "2012-12-31",
+        "text": "Serhiy Svystun is the head coach of FC Vorskla Poltava.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q274762_P286_2012"
+      },
+      {
+        "title": "FC Vorskla Poltava — Head coach",
+        "as_of": "2020-12-31",
+        "text": "Yuriy Maksymov is the head coach of FC Vorskla Poltava.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q274762_P286_2020"
+      }
+    ]
+  },
+  {
+    "id": "Q276359_P39",
+    "cluster": "Q276359",
+    "entity": "Colleen Hanabusa",
+    "relation": "P39",
+    "question": "Which option fills the blank? Colleen Hanabusa holds the position of [blank].",
+    "dates": [
+      "2010-12-31",
+      "2019-12-31"
+    ],
+    "answers": [
+      "speaker",
+      "United States representative"
+    ],
+    "aliases": [
+      [
+        "speaker"
+      ],
+      [
+        "United States representative"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Colleen Hanabusa — Position",
+        "as_of": "2010-12-31",
+        "text": "Colleen Hanabusa holds the position of speaker.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q276359_P39_2010"
+      },
+      {
+        "title": "Colleen Hanabusa — Position",
+        "as_of": "2019-12-31",
+        "text": "Colleen Hanabusa holds the position of United States representative.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q276359_P39_2019"
+      }
+    ]
+  },
+  {
+    "id": "Q806651_P488",
+    "cluster": "Q806651",
+    "entity": "Central Bank of Russia",
+    "relation": "P488",
+    "question": "Which option fills the blank? [blank] is the chair of Central Bank of Russia.",
+    "dates": [
+      "2010-12-31",
+      "2020-12-31"
+    ],
+    "answers": [
+      "Sergey Mikhaylovich Ignatyev",
+      "Elvira Nabiullina"
+    ],
+    "aliases": [
+      [
+        "Sergey Mikhaylovich Ignatyev"
+      ],
+      [
+        "Elvira Nabiullina"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Central Bank of Russia — Chair",
+        "as_of": "2010-12-31",
+        "text": "Sergey Mikhaylovich Ignatyev is the chair of Central Bank of Russia.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q806651_P488_2010"
+      },
+      {
+        "title": "Central Bank of Russia — Chair",
+        "as_of": "2020-12-31",
+        "text": "Elvira Nabiullina is the chair of Central Bank of Russia.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q806651_P488_2020"
+      }
+    ]
+  },
+  {
+    "id": "Q6213284_P54",
+    "cluster": "Q6213284",
+    "entity": "Joel Byrom",
+    "relation": "P54",
+    "question": "Which option fills the blank? Joel Byrom plays for [blank].",
+    "dates": [
+      "2010-12-31",
+      "2020-12-31"
+    ],
+    "answers": [
+      "Stevenage F.C.",
+      "Northampton Town F.C."
+    ],
+    "aliases": [
+      [
+        "Stevenage F.C."
+      ],
+      [
+        "Northampton Town F.C."
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Joel Byrom — Team",
+        "as_of": "2010-12-31",
+        "text": "Joel Byrom plays for Stevenage F.C..",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q6213284_P54_2010"
+      },
+      {
+        "title": "Joel Byrom — Team",
+        "as_of": "2020-12-31",
+        "text": "Joel Byrom plays for Northampton Town F.C..",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q6213284_P54_2020"
+      }
+    ]
+  },
+  {
+    "id": "Q1041_P6",
+    "cluster": "Q1041",
+    "entity": "Senegal",
+    "relation": "P6",
+    "question": "Which option fills the blank? [blank] is the head of the government of Senegal.",
+    "dates": [
+      "2014-12-31",
+      "2020-12-31"
+    ],
+    "answers": [
+      "Mahammed Dionne",
+      "Macky Sall"
+    ],
+    "aliases": [
+      [
+        "Mahammed Dionne"
+      ],
+      [
+        "Macky Sall"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Senegal — Government head",
+        "as_of": "2014-12-31",
+        "text": "Mahammed Dionne is the head of the government of Senegal.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q1041_P6_2014"
+      },
+      {
+        "title": "Senegal — Government head",
+        "as_of": "2020-12-31",
+        "text": "Macky Sall is the head of the government of Senegal.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q1041_P6_2020"
+      }
+    ]
+  },
+  {
+    "id": "Q18764098_P69",
+    "cluster": "Q18764098",
+    "entity": "Will Grier",
+    "relation": "P69",
+    "question": "Which option fills the blank? Will Grier attended [blank].",
+    "dates": [
+      "2010-12-31",
+      "2020-12-31"
+    ],
+    "answers": [
+      "Davidson Day School",
+      "West Virginia University"
+    ],
+    "aliases": [
+      [
+        "Davidson Day School"
+      ],
+      [
+        "West Virginia University"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Will Grier — School",
+        "as_of": "2010-12-31",
+        "text": "Will Grier attended Davidson Day School.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q18764098_P69_2010"
+      },
+      {
+        "title": "Will Grier — School",
+        "as_of": "2020-12-31",
+        "text": "Will Grier attended West Virginia University.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q18764098_P69_2020"
+      }
+    ]
+  },
+  {
+    "id": "Q14041863_P102",
+    "cluster": "Q14041863",
+    "entity": "Miquel Buch Moya",
+    "relation": "P102",
+    "question": "Which option fills the blank? Miquel Buch Moya is a member of the [blank].",
+    "dates": [
+      "2010-12-31",
+      "2019-12-31"
+    ],
+    "answers": [
+      "Democratic Convergence of Catalonia",
+      "Catalan European Democratic Party"
+    ],
+    "aliases": [
+      [
+        "Democratic Convergence of Catalonia"
+      ],
+      [
+        "Catalan European Democratic Party"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Miquel Buch Moya — Membership",
+        "as_of": "2010-12-31",
+        "text": "Miquel Buch Moya is a member of the Democratic Convergence of Catalonia.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q14041863_P102_2010"
+      },
+      {
+        "title": "Miquel Buch Moya — Membership",
+        "as_of": "2019-12-31",
+        "text": "Miquel Buch Moya is a member of the Catalan European Democratic Party.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q14041863_P102_2019"
+      }
+    ]
+  },
+  {
+    "id": "Q1421573_P108",
+    "cluster": "Q1421573",
+    "entity": "La Tigresa del Oriente",
+    "relation": "P108",
+    "question": "Which option fills the blank? La Tigresa del Oriente works for [blank].",
+    "dates": [
+      "2010-12-31",
+      "2017-12-31"
+    ],
+    "answers": [
+      "Latina Televisión",
+      "Canal 9"
+    ],
+    "aliases": [
+      [
+        "Latina Televisión"
+      ],
+      [
+        "Canal 9"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "La Tigresa del Oriente — Employer",
+        "as_of": "2010-12-31",
+        "text": "La Tigresa del Oriente works for Latina Televisión.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q1421573_P108_2010"
+      },
+      {
+        "title": "La Tigresa del Oriente — Employer",
+        "as_of": "2017-12-31",
+        "text": "La Tigresa del Oriente works for Canal 9.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q1421573_P108_2017"
+      }
+    ]
+  },
+  {
+    "id": "Q26921_P127",
+    "cluster": "Q26921",
+    "entity": "Alfa Romeo",
+    "relation": "P127",
+    "question": "Which option fills the blank? Alfa Romeo is owned by [blank].",
+    "dates": [
+      "2010-12-31",
+      "2020-12-31"
+    ],
+    "answers": [
+      "Fiat S.p.A.",
+      "Fiat Chrysler Automobiles"
+    ],
+    "aliases": [
+      [
+        "Fiat S.p.A."
+      ],
+      [
+        "Fiat Chrysler Automobiles"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Alfa Romeo — Owner",
+        "as_of": "2010-12-31",
+        "text": "Alfa Romeo is owned by Fiat S.p.A..",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q26921_P127_2010"
+      },
+      {
+        "title": "Alfa Romeo — Owner",
+        "as_of": "2020-12-31",
+        "text": "Alfa Romeo is owned by Fiat Chrysler Automobiles.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q26921_P127_2020"
+      }
+    ]
+  },
+  {
+    "id": "Q170105_P286",
+    "cluster": "Q170105",
+    "entity": "Stuttgarter Kickers",
+    "relation": "P286",
+    "question": "Which option fills the blank? [blank] is the head coach of Stuttgarter Kickers.",
+    "dates": [
+      "2014-12-31",
+      "2016-12-31"
+    ],
+    "answers": [
+      "Horst Steffen",
+      "Tomislav Stipić"
+    ],
+    "aliases": [
+      [
+        "Horst Steffen"
+      ],
+      [
+        "Tomislav Stipić"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Stuttgarter Kickers — Head coach",
+        "as_of": "2014-12-31",
+        "text": "Horst Steffen is the head coach of Stuttgarter Kickers.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q170105_P286_2014"
+      },
+      {
+        "title": "Stuttgarter Kickers — Head coach",
+        "as_of": "2016-12-31",
+        "text": "Tomislav Stipić is the head coach of Stuttgarter Kickers.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q170105_P286_2016"
+      }
+    ]
+  },
+  {
+    "id": "Q7171821_P39",
+    "cluster": "Q7171821",
+    "entity": "Pete Aguilar",
+    "relation": "P39",
+    "question": "Which option fills the blank? Pete Aguilar holds the position of [blank].",
+    "dates": [
+      "2010-12-31",
+      "2020-12-31"
+    ],
+    "answers": [
+      "mayor",
+      "United States representative"
+    ],
+    "aliases": [
+      [
+        "mayor"
+      ],
+      [
+        "United States representative"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Pete Aguilar — Position",
+        "as_of": "2010-12-31",
+        "text": "Pete Aguilar holds the position of mayor.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q7171821_P39_2010"
+      },
+      {
+        "title": "Pete Aguilar — Position",
+        "as_of": "2020-12-31",
+        "text": "Pete Aguilar holds the position of United States representative.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q7171821_P39_2020"
+      }
+    ]
+  },
+  {
+    "id": "Q3781724_P488",
+    "cluster": "Q3781724",
+    "entity": "Jammu and Kashmir People's Democratic Party",
+    "relation": "P488",
+    "question": "Which option fills the blank? [blank] is the chair of Jammu and Kashmir People's Democratic Party.",
+    "dates": [
+      "2010-12-31",
+      "2020-12-31"
+    ],
+    "answers": [
+      "Mufti Mohammad Sayeed",
+      "Mehbooba Mufti"
+    ],
+    "aliases": [
+      [
+        "Mufti Mohammad Sayeed"
+      ],
+      [
+        "Mehbooba Mufti"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Jammu and Kashmir People's Democratic Party — Chair",
+        "as_of": "2010-12-31",
+        "text": "Mufti Mohammad Sayeed is the chair of Jammu and Kashmir People's Democratic Party.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q3781724_P488_2010"
+      },
+      {
+        "title": "Jammu and Kashmir People's Democratic Party — Chair",
+        "as_of": "2020-12-31",
+        "text": "Mehbooba Mufti is the chair of Jammu and Kashmir People's Democratic Party.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q3781724_P488_2020"
+      }
+    ]
+  },
+  {
+    "id": "Q317008_P54",
+    "cluster": "Q317008",
+    "entity": "Anthony Davis",
+    "relation": "P54",
+    "question": "Which option fills the blank? Anthony Davis plays for [blank].",
+    "dates": [
+      "2011-12-31",
+      "2020-12-31"
+    ],
+    "answers": [
+      "Kentucky Wildcats men's basketball",
+      "Los Angeles Lakers"
+    ],
+    "aliases": [
+      [
+        "Kentucky Wildcats men's basketball"
+      ],
+      [
+        "Los Angeles Lakers"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Anthony Davis — Team",
+        "as_of": "2011-12-31",
+        "text": "Anthony Davis plays for Kentucky Wildcats men's basketball.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q317008_P54_2011"
+      },
+      {
+        "title": "Anthony Davis — Team",
+        "as_of": "2020-12-31",
+        "text": "Anthony Davis plays for Los Angeles Lakers.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q317008_P54_2020"
+      }
+    ]
+  },
+  {
+    "id": "Q16555_P6",
+    "cluster": "Q16555",
+    "entity": "Houston",
+    "relation": "P6",
+    "question": "Which option fills the blank? [blank] is the head of the government of Houston.",
+    "dates": [
+      "2010-12-31",
+      "2020-12-31"
+    ],
+    "answers": [
+      "Annise Parker",
+      "Sylvester Turner"
+    ],
+    "aliases": [
+      [
+        "Annise Parker"
+      ],
+      [
+        "Sylvester Turner"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Houston — Government head",
+        "as_of": "2010-12-31",
+        "text": "Annise Parker is the head of the government of Houston.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q16555_P6_2010"
+      },
+      {
+        "title": "Houston — Government head",
+        "as_of": "2020-12-31",
+        "text": "Sylvester Turner is the head of the government of Houston.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q16555_P6_2020"
+      }
+    ]
+  },
+  {
+    "id": "Q83719342_P69",
+    "cluster": "Q83719342",
+    "entity": "Ruthy Hebard",
+    "relation": "P69",
+    "question": "Which option fills the blank? Ruthy Hebard attended [blank].",
+    "dates": [
+      "2012-12-31",
+      "2020-12-31"
+    ],
+    "answers": [
+      "West Valley High School",
+      "University of Oregon"
+    ],
+    "aliases": [
+      [
+        "West Valley High School"
+      ],
+      [
+        "University of Oregon"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Ruthy Hebard — School",
+        "as_of": "2012-12-31",
+        "text": "Ruthy Hebard attended West Valley High School.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q83719342_P69_2012"
+      },
+      {
+        "title": "Ruthy Hebard — School",
+        "as_of": "2020-12-31",
+        "text": "Ruthy Hebard attended University of Oregon.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q83719342_P69_2020"
+      }
+    ]
+  },
+  {
+    "id": "Q984127_P102",
+    "cluster": "Q984127",
+    "entity": "Manu Sareen",
+    "relation": "P102",
+    "question": "Which option fills the blank? Manu Sareen is a member of the [blank].",
+    "dates": [
+      "2010-12-31",
+      "2018-12-31"
+    ],
+    "answers": [
+      "Radical Left",
+      "The Alternative"
+    ],
+    "aliases": [
+      [
+        "Radical Left"
+      ],
+      [
+        "The Alternative"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Manu Sareen — Membership",
+        "as_of": "2010-12-31",
+        "text": "Manu Sareen is a member of the Radical Left.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q984127_P102_2010"
+      },
+      {
+        "title": "Manu Sareen — Membership",
+        "as_of": "2018-12-31",
+        "text": "Manu Sareen is a member of the The Alternative.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q984127_P102_2018"
+      }
+    ]
+  },
+  {
+    "id": "Q93570553_P108",
+    "cluster": "Q93570553",
+    "entity": "Sarah Feinberg",
+    "relation": "P108",
+    "question": "Which option fills the blank? Sarah Feinberg works for [blank].",
+    "dates": [
+      "2012-12-31",
+      "2020-12-31"
+    ],
+    "answers": [
+      "Facebook, Inc.",
+      "New York City Transit Authority"
+    ],
+    "aliases": [
+      [
+        "Facebook, Inc."
+      ],
+      [
+        "New York City Transit Authority"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Sarah Feinberg — Employer",
+        "as_of": "2012-12-31",
+        "text": "Sarah Feinberg works for Facebook, Inc..",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q93570553_P108_2012"
+      },
+      {
+        "title": "Sarah Feinberg — Employer",
+        "as_of": "2020-12-31",
+        "text": "Sarah Feinberg works for New York City Transit Authority.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q93570553_P108_2020"
+      }
+    ]
+  },
+  {
+    "id": "Q915748_P127",
+    "cluster": "Q915748",
+    "entity": "Sintra Line",
+    "relation": "P127",
+    "question": "Which option fills the blank? Sintra Line is owned by [blank].",
+    "dates": [
+      "2010-12-31",
+      "2020-12-31"
+    ],
+    "answers": [
+      "REFER",
+      "Infrastructures of Portugal"
+    ],
+    "aliases": [
+      [
+        "REFER"
+      ],
+      [
+        "Infrastructures of Portugal"
+      ]
+    ],
+    "docs": [
+      {
+        "title": "Sintra Line — Owner",
+        "as_of": "2010-12-31",
+        "text": "Sintra Line is owned by REFER.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q915748_P127_2010"
+      },
+      {
+        "title": "Sintra Line — Owner",
+        "as_of": "2020-12-31",
+        "text": "Sintra Line is owned by Infrastructures of Portugal.",
+        "source_url": "https://storage.googleapis.com/gresearch/templama/test.json#Q915748_P127_2020"
+      }
+    ]
+  }
+]

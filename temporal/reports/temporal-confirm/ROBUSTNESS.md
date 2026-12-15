@@ -1,0 +1,3 @@
+# Content-only overlap review
+
+The pre-specified separation is by question subject/entity, not every word in the passage. A literal entity audit after freezing both input files (before viewing any confirmation metrics) found one cross-role name: Kentucky Wildcats men's basketball is the subject of an official SituatedQA question and an answer in a TempLAMA item about Anthony Davis. The primary analysis retains all locked questions. Independently report the three principal point estimates after removing both associated questions, with new denominators 28/47. This sensitivity does not define success.

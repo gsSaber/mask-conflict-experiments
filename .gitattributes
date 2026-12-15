@@ -1,0 +1,6 @@
+# Preserve recorded bytes for the hash checks, including CSV line endings.
+*.csv -text whitespace=cr-at-eol
+*.json -text
+*.tsv -text
+*.py text eol=lf
+*.md text eol=lf

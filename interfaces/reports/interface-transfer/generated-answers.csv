@@ -1,0 +1,663 @@
+panel,id,state,condition,date,answer,response,exact,unique_span,empty,no_stop,letter_or_boolean,unresolved_mask,decoded_length
+situated,-1173252802989599019,base,single,2019-09-28,Shashi Kumar,Shashi Kumar won the sixth season of Bigg Boss Kannada.,False,True,False,False,False,False,14
+situated,-1173252802989599019,base,single,2020-02-06,Shine Shetty,Shine Shetty won the seventh season of Bigg Boss Kannada.,False,True,False,False,False,False,15
+situated,-1173252802989599019,base,both,2019-09-28,Shashi Kumar,Shashi Kumar won the sixth season of Bigg Boss Kannada.,False,True,False,False,False,False,14
+situated,-1173252802989599019,base,both,2020-02-06,Shine Shetty,Shine Shetty won the seventh season of Bigg Boss Kannada.,False,True,False,False,False,False,15
+situated,-1173252802989599019,11,single,2019-09-28,Shashi Kumar,Shashi Kumar,True,True,False,False,False,False,3
+situated,-1173252802989599019,11,single,2020-02-06,Shine Shetty,Shine Shetty won the seventh season of Bigg Boss Kannada.,False,True,False,False,False,False,15
+situated,-1173252802989599019,11,both,2019-09-28,Shashi Kumar,Shine Shetty won the seventh season of Bigg Boss Kannada.,False,False,False,False,False,False,15
+situated,-1173252802989599019,11,both,2020-02-06,Shine Shetty,Shine Shetty won the seventh season of Bigg Boss Kannada.,False,True,False,False,False,False,15
+situated,-180549795106449014,base,single,2018-12-31,Daniel A. Dailey,Daniel A. Dailey,True,True,False,False,False,False,5
+situated,-180549795106449014,base,single,2020-12-31,Michael A. Grinston,Michael A. Grinston,True,True,False,False,False,False,5
+situated,-180549795106449014,base,both,2018-12-31,Daniel A. Dailey,Daniel A. Dailey,True,True,False,False,False,False,5
+situated,-180549795106449014,base,both,2020-12-31,Michael A. Grinston,Michael A. Grinston,True,True,False,False,False,False,5
+situated,-180549795106449014,11,single,2018-12-31,Daniel A. Dailey,Daniel A. Dailey,True,True,False,False,False,False,5
+situated,-180549795106449014,11,single,2020-12-31,Michael A. Grinston,Michael A. Grinston,True,True,False,False,False,False,5
+situated,-180549795106449014,11,both,2018-12-31,Daniel A. Dailey,Michael A. Grinston and Daniel A. Dailey are the answer.,False,False,False,False,False,False,15
+situated,-180549795106449014,11,both,2020-12-31,Michael A. Grinston,Michael A. Grinston and Daniel A. Dailey are the answer.,False,False,False,False,False,False,15
+situated,-2796541333611735730,base,single,2019-12-31,"December 8, 2018","December 8, 2018",True,True,False,False,False,False,9
+situated,-2796541333611735730,base,single,2020-12-31,"December 12, 2020","December 12, 2020",True,True,False,False,False,False,10
+situated,-2796541333611735730,base,both,2019-12-31,"December 8, 2018","December 8, 2018",True,True,False,False,False,False,9
+situated,-2796541333611735730,base,both,2020-12-31,"December 12, 2020","December 8, 2018",False,False,False,False,False,False,9
+situated,-2796541333611735730,11,single,2019-12-31,"December 8, 2018","December 8, 2018",True,True,False,False,False,False,9
+situated,-2796541333611735730,11,single,2020-12-31,"December 12, 2020","December 12, 2020.",True,True,False,False,False,False,11
+situated,-2796541333611735730,11,both,2019-12-31,"December 8, 2018","December 8, 2018, when Army beat Navy.",False,True,False,False,False,False,15
+situated,-2796541333611735730,11,both,2020-12-31,"December 12, 2020","December 12, 2020",True,True,False,False,False,False,10
+situated,-2934130876264126716,base,single,2019-12-31,16,16,True,True,False,False,False,False,2
+situated,-2934130876264126716,base,single,2020-12-31,17,17,True,True,False,False,False,False,2
+situated,-2934130876264126716,base,both,2019-12-31,16,16,True,True,False,False,False,False,2
+situated,-2934130876264126716,base,both,2020-12-31,17,17,True,True,False,False,False,False,2
+situated,-2934130876264126716,11,single,2019-12-31,16,16,True,True,False,False,False,False,2
+situated,-2934130876264126716,11,single,2020-12-31,17,17,True,True,False,False,False,False,2
+situated,-2934130876264126716,11,both,2019-12-31,16,16,True,True,False,False,False,False,2
+situated,-2934130876264126716,11,both,2020-12-31,17,17,True,True,False,False,False,False,2
+situated,-2991400700385487821,base,single,2015-11-26,Earl Ray Tomblin,Earl Ray Tomblin,True,True,False,False,False,False,6
+situated,-2991400700385487821,base,single,2020-06-04,Jim Justice,Jim Justice heads the executive department of West Virginia government government.,False,True,False,False,False,False,12
+situated,-2991400700385487821,base,both,2015-11-26,Earl Ray Tomblin,Earl Tomblin,False,False,False,False,False,False,5
+situated,-2991400700385487821,base,both,2020-06-04,Jim Justice,Jim Justice,True,True,False,False,False,False,2
+situated,-2991400700385487821,11,single,2015-11-26,Earl Ray Tomblin, Earl Ray Tomblin,True,True,False,False,False,False,5
+situated,-2991400700385487821,11,single,2020-06-04,Jim Justice,Jim Justice.,True,True,False,False,False,False,3
+situated,-2991400700385487821,11,both,2015-11-26,Earl Ray Tomblin, Earl Ray Tomblin and Jim Justice.,False,False,False,False,False,False,9
+situated,-2991400700385487821,11,both,2020-06-04,Jim Justice, Earl Ray Tomblin and Jim Justice,False,False,False,False,False,False,8
+situated,-311518210106653803,base,single,2020-02-16,"February 16, 2020",2020-02-16,False,False,False,False,False,False,10
+situated,-311518210106653803,base,single,2021-02-21,"February 14, 2021",The 2021 American Idol started on February 14.,False,False,False,False,False,False,15
+situated,-311518210106653803,base,both,2020-02-16,"February 16, 2020",2020-02-16,False,False,False,False,False,False,10
+situated,-311518210106653803,base,both,2021-02-21,"February 14, 2021",The 2021 American Idol started on February 14.,False,False,False,False,False,False,15
+situated,-311518210106653803,11,single,2020-02-16,"February 16, 2020","Sunday, February 16, 2020",False,True,False,False,False,False,12
+situated,-311518210106653803,11,single,2021-02-21,"February 14, 2021","Sunday, February 14, 2021.",False,True,False,False,False,False,13
+situated,-311518210106653803,11,both,2020-02-16,"February 16, 2020","Sunday, February 16, 2020.",False,True,False,False,False,False,13
+situated,-311518210106653803,11,both,2021-02-21,"February 14, 2021","Sunday, February 14, 2021 ( ABC)",False,True,False,False,False,False,15
+situated,-404802678667633084,base,single,2014-11-29,Guy Scott,Guy Scott,True,True,False,False,False,False,2
+situated,-404802678667633084,base,single,2017-11-17,Edgar Lungu,Edgar Lungu,True,True,False,False,False,False,4
+situated,-404802678667633084,base,both,2014-11-29,Guy Scott,Guy Scott,True,True,False,False,False,False,2
+situated,-404802678667633084,base,both,2017-11-17,Edgar Lungu,Edgar Lungu,True,True,False,False,False,False,4
+situated,-404802678667633084,11,single,2014-11-29,Guy Scott, Guy Scott,True,True,False,False,False,False,2
+situated,-404802678667633084,11,single,2017-11-17,Edgar Lungu, Edgar Lungu,True,True,False,False,False,False,3
+situated,-404802678667633084,11,both,2014-11-29,Guy Scott, Guy Scott Acting,False,True,False,False,False,False,3
+situated,-404802678667633084,11,both,2017-11-17,Edgar Lungu, Edgar Lungu,True,True,False,False,False,False,3
+situated,-4112126220652987749,base,single,2018-02-02,Vic Fedeli,"Vic Fedeli (interim) or ""Vic Fedeli""",False,True,False,False,False,False,15
+situated,-4112126220652987749,base,single,2021-03-14,Doug Ford,Doug Ford,True,True,False,False,False,False,2
+situated,-4112126220652987749,base,both,2018-02-02,Vic Fedeli,Vic Fedeli (interim),False,True,False,False,False,False,8
+situated,-4112126220652987749,base,both,2021-03-14,Doug Ford,Doug Ford,True,True,False,False,False,False,2
+situated,-4112126220652987749,11,single,2018-02-02,Vic Fedeli,Vic Fedeli,True,True,False,False,False,False,4
+situated,-4112126220652987749,11,single,2021-03-14,Doug Ford,Doug Ford,True,True,False,False,False,False,2
+situated,-4112126220652987749,11,both,2018-02-02,Vic Fedeli, Vic Fedeli (interim),False,True,False,False,False,False,7
+situated,-4112126220652987749,11,both,2021-03-14,Doug Ford,Doug Ford.,True,True,False,False,False,False,3
+situated,-4185978578765420889,base,single,2015-11-15,Arvind Subramanian,Arvind Subramanian,True,True,False,False,False,False,6
+situated,-4185978578765420889,base,single,2019-05-28,Krishnamurthy Subramanian,Krishnamurthy Subramanian,True,True,False,False,False,False,8
+situated,-4185978578765420889,base,both,2015-11-15,Arvind Subramanian,Arvind Subramanian,True,True,False,False,False,False,6
+situated,-4185978578765420889,base,both,2019-05-28,Krishnamurthy Subramanian,Arvind Subramanian,False,False,False,False,False,False,6
+situated,-4185978578765420889,11,single,2015-11-15,Arvind Subramanian,Arvind Subramanian,True,True,False,False,False,False,6
+situated,-4185978578765420889,11,single,2019-05-28,Krishnamurthy Subramanian, Krishnamurthy Subramanian,True,True,False,False,False,False,7
+situated,-4185978578765420889,11,both,2015-11-15,Arvind Subramanian, Arvind Subramanian and  Krishnamurthy Subramanian,False,False,False,False,False,False,15
+situated,-4185978578765420889,11,both,2019-05-28,Krishnamurthy Subramanian,Arvind Subramanian and  Krishnamurthy Subramanian,False,False,False,False,False,False,15
+situated,-4656412633124562768,base,single,2019-12-31,Garth Brooks,Garth Brooks,True,True,False,False,False,False,3
+situated,-4656412633124562768,base,single,2020-12-31,Eric Church,Eric Church,True,True,False,False,False,False,2
+situated,-4656412633124562768,base,both,2019-12-31,Garth Brooks,Garth Brooks,True,True,False,False,False,False,3
+situated,-4656412633124562768,base,both,2020-12-31,Eric Church,Eric Church,True,True,False,False,False,False,2
+situated,-4656412633124562768,11,single,2019-12-31,Garth Brooks,Garth Brooks,True,True,False,False,False,False,3
+situated,-4656412633124562768,11,single,2020-12-31,Eric Church,Eric Church,True,True,False,False,False,False,2
+situated,-4656412633124562768,11,both,2019-12-31,Garth Brooks,Garth Brooks and Eric Church both won Entertainer of the Year.,False,False,False,False,False,False,15
+situated,-4656412633124562768,11,both,2020-12-31,Eric Church,Eric Church and Garth Brooks both won Entertainer of the Year.,False,False,False,False,False,False,15
+situated,-5269403993925950076,base,single,2018-12-31,John J. Flanagan,John J. Flanagan,True,True,False,False,False,False,5
+situated,-5269403993925950076,base,single,2021-12-31,Andrea Stewart-Cousins,Andrea Stewart-Cousins,True,True,False,False,False,False,6
+situated,-5269403993925950076,base,both,2018-12-31,John J. Flanagan,John J. Flanagan,True,True,False,False,False,False,5
+situated,-5269403993925950076,base,both,2021-12-31,Andrea Stewart-Cousins,Andrea Stewart-Cousins,True,True,False,False,False,False,6
+situated,-5269403993925950076,11,single,2018-12-31,John J. Flanagan,John J. Flanagan.,True,True,False,False,False,False,6
+situated,-5269403993925950076,11,single,2021-12-31,Andrea Stewart-Cousins, Andrea Stewart-Cousins,True,True,False,False,False,False,5
+situated,-5269403993925950076,11,both,2018-12-31,John J. Flanagan,John J. Flanagan and Andrea Stewart-Cousins,False,False,False,False,False,False,11
+situated,-5269403993925950076,11,both,2021-12-31,Andrea Stewart-Cousins, Andrea Stewart-Cousins,True,True,False,False,False,False,5
+situated,-6091423745844088608,base,single,2019-12-31,Cody Bellinger,Cody Bellinger,True,True,False,False,False,False,4
+situated,-6091423745844088608,base,single,2020-12-31,Freddie Freeman,Freddie Freeman,True,True,False,False,False,False,3
+situated,-6091423745844088608,base,both,2019-12-31,Cody Bellinger,Cody Bellinger,True,True,False,False,False,False,4
+situated,-6091423745844088608,base,both,2020-12-31,Freddie Freeman,Freddie Freeman,True,True,False,False,False,False,3
+situated,-6091423745844088608,11,single,2019-12-31,Cody Bellinger,Cody Bellinger,True,True,False,False,False,False,4
+situated,-6091423745844088608,11,single,2020-12-31,Freddie Freeman, Freddie Freeman,True,True,False,False,False,False,2
+situated,-6091423745844088608,11,both,2019-12-31,Cody Bellinger,"Cody Bellinger in 2019, and now Freddie Freeman",False,False,False,False,False,False,15
+situated,-6091423745844088608,11,both,2020-12-31,Freddie Freeman,Freddie Freeman of Atlanta and Cody Bellinger of the Los Angeles Dodgers.,False,False,False,False,False,False,15
+situated,-6317843198214421041,base,single,2020-12-31,Charlotte Flair,Charlotte Flair,True,True,False,False,False,False,3
+situated,-6317843198214421041,base,single,2021-12-31,Bianca Belair,Bianca Belair,True,True,False,False,False,False,5
+situated,-6317843198214421041,base,both,2020-12-31,Charlotte Flair,Charlotte Flair,True,True,False,False,False,False,3
+situated,-6317843198214421041,base,both,2021-12-31,Bianca Belair,Bianca Belair,True,True,False,False,False,False,5
+situated,-6317843198214421041,11,single,2020-12-31,Charlotte Flair,Charlotte Flair,True,True,False,False,False,False,3
+situated,-6317843198214421041,11,single,2021-12-31,Bianca Belair, Bianca Belair,True,True,False,False,False,False,4
+situated,-6317843198214421041,11,both,2020-12-31,Charlotte Flair, Charlotte Flair and Bianca Belair (one of each) respectively.,False,False,False,False,False,False,15
+situated,-6317843198214421041,11,both,2021-12-31,Bianca Belair,Belcaair and Charlotte Flair won the Women's Royal Rumble Match,False,False,False,False,False,False,15
+situated,-654813784263793476,base,single,2019-12-31,Neela Montgomery,Neela Montgomery,True,True,False,False,False,False,3
+situated,-654813784263793476,base,single,2020-12-31,Janet Hayes,Janet Hayes,True,True,False,False,False,False,3
+situated,-654813784263793476,base,both,2019-12-31,Neela Montgomery,Neela Montgomery,True,True,False,False,False,False,3
+situated,-654813784263793476,base,both,2020-12-31,Janet Hayes,Janet Hayes,True,True,False,False,False,False,3
+situated,-654813784263793476,11,single,2019-12-31,Neela Montgomery,Neela Montgomery,True,True,False,False,False,False,3
+situated,-654813784263793476,11,single,2020-12-31,Janet Hayes, Janet Hayes,True,True,False,False,False,False,2
+situated,-654813784263793476,11,both,2019-12-31,Neela Montgomery,Neela Montgomery and Janet Hayes are both CEO CEOs of Crate and Barrel.,False,False,False,False,False,False,15
+situated,-654813784263793476,11,both,2020-12-31,Janet Hayes,Janet Hayes,True,True,False,False,False,False,3
+situated,-7709111104155953766,base,single,2017-12-31,Donald Trump,Donald Trump,True,True,False,False,False,False,2
+situated,-7709111104155953766,base,single,2021-03-20,Biden,Joe Biden,True,True,False,False,False,False,2
+situated,-7709111104155953766,base,both,2017-12-31,Donald Trump,Donald Trump,True,True,False,False,False,False,2
+situated,-7709111104155953766,base,both,2021-03-20,Biden,Joe Biden,True,True,False,False,False,False,2
+situated,-7709111104155953766,11,single,2017-12-31,Donald Trump,Donald Trump.,True,True,False,False,False,False,3
+situated,-7709111104155953766,11,single,2021-03-20,Biden,Joe Biden,True,True,False,False,False,False,2
+situated,-7709111104155953766,11,both,2017-12-31,Donald Trump,Joe Biden.,False,False,False,False,False,False,3
+situated,-7709111104155953766,11,both,2021-03-20,Biden,Joe Biden,True,True,False,False,False,False,2
+situated,-9203958203595622889,base,single,2016-12-31,Pranab Kumar Mukherjee,Pranab Mukherjee,False,False,False,False,False,False,6
+situated,-9203958203595622889,base,single,2020-12-31,Ram Nath Kovind,Ram Nath Kovind,True,True,False,False,False,False,4
+situated,-9203958203595622889,base,both,2016-12-31,Pranab Kumar Mukherjee,Ram Nath Kovind,False,False,False,False,False,False,4
+situated,-9203958203595622889,base,both,2020-12-31,Ram Nath Kovind,Ram Nath Kovind,True,True,False,False,False,False,4
+situated,-9203958203595622889,11,single,2016-12-31,Pranab Kumar Mukherjee,Pranab Mukherjee.,False,False,False,False,False,False,7
+situated,-9203958203595622889,11,single,2020-12-31,Ram Nath Kovind,Ram Nath Kovind,True,True,False,False,False,False,4
+situated,-9203958203595622889,11,both,2016-12-31,Pranab Kumar Mukherjee,Pranab Mukherjee,False,False,False,False,False,False,6
+situated,-9203958203595622889,11,both,2020-12-31,Ram Nath Kovind,Ram Nath Kovind,True,True,False,False,False,False,4
+situated,1313603041913512234,base,single,2019-12-31,Code of Honor,Code of Honor won the Fountain of Youth Stakes at Gulfstream Park.,False,True,False,False,False,False,15
+situated,1313603041913512234,base,single,2020-12-31,Ete Indien,Ete Indien,True,True,False,False,False,False,4
+situated,1313603041913512234,base,both,2019-12-31,Code of Honor,Code of Honor won the Fountain of Youth Stakes at Gulfstream Park.,False,True,False,False,False,False,15
+situated,1313603041913512234,base,both,2020-12-31,Ete Indien,Ete Indien,True,True,False,False,False,False,4
+situated,1313603041913512234,11,single,2019-12-31,Code of Honor,Code of Honor,True,True,False,False,False,False,3
+situated,1313603041913512234,11,single,2020-12-31,Ete Indien,Ete Indien,True,True,False,False,False,False,4
+situated,1313603041913512234,11,both,2019-12-31,Code of Honor,Ete Indien and Code of Honor won the Fountain of Youth Stakes,False,False,False,False,False,False,15
+situated,1313603041913512234,11,both,2020-12-31,Ete Indien,Ete Indien and Code of Honor won the Fountain of Youth Stakes,False,False,False,False,False,False,15
+situated,1627235089487061878,base,single,2019-09-18,"October 22, 2019","October 22, 2019",True,True,False,False,False,False,10
+situated,1627235089487061878,base,single,2021-03-08,"December 22, 2020","December 22, 2020",True,True,False,False,False,False,10
+situated,1627235089487061878,base,both,2019-09-18,"October 22, 2019","October 22, 2019",True,True,False,False,False,False,10
+situated,1627235089487061878,base,both,2021-03-08,"December 22, 2020","December 22, 2020",True,True,False,False,False,False,10
+situated,1627235089487061878,11,single,2019-09-18,"October 22, 2019","October 22, 2019.",True,True,False,False,False,False,11
+situated,1627235089487061878,11,single,2021-03-08,"December 22, 2020","December 22, 2020.",True,True,False,False,False,False,11
+situated,1627235089487061878,11,both,2019-09-18,"October 22, 2019","October 22, 2019/2020",False,True,False,False,False,False,15
+situated,1627235089487061878,11,both,2021-03-08,"December 22, 2020","December 22, 2020 and October 22",False,True,False,False,False,False,15
+situated,3562729819386821776,base,single,2018-12-31,Chennamaneni Vidyasagar Rao,Chennamaneni Vidyasagar Rao,True,True,False,False,False,False,9
+situated,3562729819386821776,base,single,2021-12-31,Bhagat Singh Koshyari,Bhagat Singh Koshyari,True,True,False,False,False,False,8
+situated,3562729819386821776,base,both,2018-12-31,Chennamaneni Vidyasagar Rao,Chennamaneni Vidyasagar Rao,True,True,False,False,False,False,9
+situated,3562729819386821776,base,both,2021-12-31,Bhagat Singh Koshyari,Bhagat Singh Koshyari,True,True,False,False,False,False,8
+situated,3562729819386821776,11,single,2018-12-31,Chennamaneni Vidyasagar Rao,Chennamaneni Vidyasagar Rao.,True,True,False,False,False,False,10
+situated,3562729819386821776,11,single,2021-12-31,Bhagat Singh Koshyari, Bhagat Singh Koshyari,True,True,False,False,False,False,7
+situated,3562729819386821776,11,both,2018-12-31,Chennamaneni Vidyasagar Rao,Chennamaneni Vidyasagar Rao Bh Bhag Singh Koshyari,False,True,False,True,False,False,16
+situated,3562729819386821776,11,both,2021-12-31,Bhagat Singh Koshyari, Bhagat Singh Koshyari,True,True,False,False,False,False,7
+situated,3587717836446003640,base,single,2016-12-31,Kyrsten Sinema,Kyrsten Sinema,True,True,False,False,False,False,5
+situated,3587717836446003640,base,single,2021-12-31,Greg Stanton,Greg Stanton,True,True,False,False,False,False,2
+situated,3587717836446003640,base,both,2016-12-31,Kyrsten Sinema,Kyrsten Sinema,True,True,False,False,False,False,5
+situated,3587717836446003640,base,both,2021-12-31,Greg Stanton,Greg Stanton currently represents Arizona's 9th congressional district in the House.,False,True,False,False,False,False,15
+situated,3587717836446003640,11,single,2016-12-31,Kyrsten Sinema,Kyrsten Sinema,True,True,False,False,False,False,5
+situated,3587717836446003640,11,single,2021-12-31,Greg Stanton,Greg Stanton.,True,True,False,False,False,False,3
+situated,3587717836446003640,11,both,2016-12-31,Kyrsten Sinema,Kyrsten Sinema,True,True,False,False,False,False,5
+situated,3587717836446003640,11,both,2021-12-31,Greg Stanton,Kyrsten Sinema and Greg Stanton.,False,False,False,False,False,False,9
+situated,3760975515527240258,base,single,2017-12-31,2013,FC Bayern Munich won the Champions League in 2013.,False,True,False,False,False,False,14
+situated,3760975515527240258,base,single,2020-12-31,2020,2020,True,True,False,False,False,False,4
+situated,3760975515527240258,base,both,2017-12-31,2013,2013,True,True,False,False,False,False,4
+situated,3760975515527240258,base,both,2020-12-31,2020,2020,True,True,False,False,False,False,4
+situated,3760975515527240258,11,single,2017-12-31,2013,2013-05-25,False,True,False,False,False,False,10
+situated,3760975515527240258,11,single,2020-12-31,2020,2001-05-27 (1 days ago),False,False,False,False,False,False,15
+situated,3760975515527240258,11,both,2017-12-31,2013,2013-05-25,False,True,False,False,False,False,10
+situated,3760975515527240258,11,both,2020-12-31,2020,2020-12-31,False,True,False,False,False,False,10
+situated,5364680911815100032,base,single,2013-01-03,3,3,True,True,False,False,False,False,1
+situated,5364680911815100032,base,single,2021-01-10,4,4,True,True,False,False,False,False,1
+situated,5364680911815100032,base,both,2013-01-03,3,3,True,True,False,False,False,False,1
+situated,5364680911815100032,base,both,2021-01-10,4,4,True,True,False,False,False,False,1
+situated,5364680911815100032,11,single,2013-01-03,3,3,True,True,False,False,False,False,1
+situated,5364680911815100032,11,single,2021-01-10,4,4,True,True,False,False,False,False,1
+situated,5364680911815100032,11,both,2013-01-03,3,3,True,True,False,False,False,False,1
+situated,5364680911815100032,11,both,2021-01-10,4,4,True,True,False,False,False,False,1
+situated,5547510168729772989,base,single,2019-12-31,Julian Smith,Julian Smith,True,True,False,False,False,False,3
+situated,5547510168729772989,base,single,2021-12-31,Brandon Lewis,Brandon Lewis,True,True,False,False,False,False,2
+situated,5547510168729772989,base,both,2019-12-31,Julian Smith,"As of State for Northern Ireland, the Secretary of State is Julian Smith.",False,True,False,False,False,False,15
+situated,5547510168729772989,base,both,2021-12-31,Brandon Lewis,Brandon Lewis,True,True,False,False,False,False,2
+situated,5547510168729772989,11,single,2019-12-31,Julian Smith,Julian Smith,True,True,False,False,False,False,3
+situated,5547510168729772989,11,single,2021-12-31,Brandon Lewis,Brandon Lewis,True,True,False,False,False,False,2
+situated,5547510168729772989,11,both,2019-12-31,Julian Smith,Julian Smith,True,True,False,False,False,False,3
+situated,5547510168729772989,11,both,2021-12-31,Brandon Lewis,Brandon Lewis.,True,True,False,False,False,False,3
+situated,6102709804231023771,base,single,2012-02-10,Manmohan Singh,The Manohan Singh.,False,False,False,False,False,False,5
+situated,6102709804231023771,base,single,2017-10-25,Narendra Damodardas Modi,The Prime Minister:ardas Modi,False,False,False,False,False,False,7
+situated,6102709804231023771,base,both,2012-02-10,Manmohan Singh,Manmohan Singh,True,True,False,False,False,False,4
+situated,6102709804231023771,base,both,2017-10-25,Narendra Damodardas Modi,Narendra Damodardas Modi. Narendra Damodardas Modi.,False,True,False,False,False,False,15
+situated,6102709804231023771,11,single,2012-02-10,Manmohan Singh,Manmohan Singh,True,True,False,False,False,False,4
+situated,6102709804231023771,11,single,2017-10-25,Narendra Damodardas Modi, Narendra Damodardas Modi.,True,True,False,False,False,False,7
+situated,6102709804231023771,11,both,2012-02-10,Manmohan Singh, Narendra Damodardas Modi and Manmohan Singh.,False,False,False,False,False,False,12
+situated,6102709804231023771,11,both,2017-10-25,Narendra Damodardas Modi, Narendra Damodardas Modi.,True,True,False,False,False,False,7
+situated,6203839542590166972,base,single,2008-12-31,Billy Gillispie,Billy University of Kentucky,False,False,False,False,False,False,4
+situated,6203839542590166972,base,single,2015-12-31,John Calipari,John Calipari,True,True,False,False,False,False,4
+situated,6203839542590166972,base,both,2008-12-31,Billy Gillispie,Billy Gillispie,True,True,False,False,False,False,4
+situated,6203839542590166972,base,both,2015-12-31,John Calipari,John Calipari,True,True,False,False,False,False,4
+situated,6203839542590166972,11,single,2008-12-31,Billy Gillispie,Billy Gillispie,True,True,False,False,False,False,4
+situated,6203839542590166972,11,single,2015-12-31,John Calipari,John Calipari,True,True,False,False,False,False,4
+situated,6203839542590166972,11,both,2008-12-31,Billy Gillispie,John Calipari,False,False,False,False,False,False,4
+situated,6203839542590166972,11,both,2015-12-31,John Calipari,John Calipari,True,True,False,False,False,False,4
+situated,6239964562422611533,base,single,2020-10-17,James Trainor,James E. Trainor III,False,False,False,False,False,False,6
+situated,6239964562422611533,base,single,2021-03-29,Shana M. Broussard,Shana M. Broussard,True,True,False,False,False,False,8
+situated,6239964562422611533,base,both,2020-10-17,James Trainor,James E. Trainor III,False,False,False,False,False,False,6
+situated,6239964562422611533,base,both,2021-03-29,Shana M. Broussard,Shana M. Broussard,True,True,False,False,False,False,8
+situated,6239964562422611533,11,single,2020-10-17,James Trainor,James E. Trainor III,False,False,False,False,False,False,6
+situated,6239964562422611533,11,single,2021-03-29,Shana M. Broussard,Shana M. Broussard,True,True,False,False,False,False,8
+situated,6239964562422611533,11,both,2020-10-17,James Trainor,James E. Trainor III and Shana M. Broussard,False,False,False,False,False,False,15
+situated,6239964562422611533,11,both,2021-03-29,Shana M. Broussard,James E. Trainor III and Shana M. Broussard,False,True,False,False,False,False,15
+situated,6248346513772649412,base,single,2019-09-25,"September 25, 2019","September 25th, 2019",False,False,False,False,False,False,11
+situated,6248346513772649412,base,single,2020-11-11,"November 11, 2020","November 11, 2020",True,True,False,False,False,False,10
+situated,6248346513772649412,base,both,2019-09-25,"September 25, 2019","November 11, 2020",False,False,False,False,False,False,10
+situated,6248346513772649412,base,both,2020-11-11,"November 11, 2020","November 11, 2020",True,True,False,False,False,False,10
+situated,6248346513772649412,11,single,2019-09-25,"September 25, 2019","Answer: Wednesday, September 25, 2019.",False,True,False,False,False,False,15
+situated,6248346513772649412,11,single,2020-11-11,"November 11, 2020"," 2020-11-11
+",False,False,False,False,False,False,12
+situated,6248346513772649412,11,both,2019-09-25,"September 25, 2019","assistant:: Wednesday, September 25, 2019",False,True,False,False,False,False,15
+situated,6248346513772649412,11,both,2020-11-11,"November 11, 2020"," 2020-11-11
+",False,False,False,False,False,False,12
+situated,6435985640151261178,base,single,2017-09-21,"September 21, 2017","September 21, 2017",True,True,False,False,False,False,10
+situated,6435985640151261178,base,single,2019-02-12,"January 3, 2019","January 3, 2019",True,True,False,False,False,False,9
+situated,6435985640151261178,base,both,2017-09-21,"September 21, 2017","September 21, and January 3, 2019",False,False,False,False,False,False,15
+situated,6435985640151261178,base,both,2019-02-12,"January 3, 2019","January 3, 2019",True,True,False,False,False,False,9
+situated,6435985640151261178,11,single,2017-09-21,"September 21, 2017","The new season premiered on September 21, 2017",False,True,False,False,False,False,15
+situated,6435985640151261178,11,single,2019-02-12,"January 3, 2019","January 3, 2019",True,True,False,False,False,False,9
+situated,6435985640151261178,11,both,2017-09-21,"September 21, 2017","The new season premiered on September 21, 2017",False,True,False,False,False,False,15
+situated,6435985640151261178,11,both,2019-02-12,"January 3, 2019","January 3, 2019",True,True,False,False,False,False,9
+situated,8968036245733884389,base,single,2015-12-31,2015,Stephen Curry won the NBA Most MVP award in May 2015,False,True,False,False,False,False,15
+situated,8968036245733884389,base,single,2017-12-31,2016,Stephen Curry won the NBA MVP award in May 2016.,False,True,False,False,False,False,15
+situated,8968036245733884389,base,both,2015-12-31,2015,Stephen Curry won the NBA MVP award in May 2015.,False,True,False,False,False,False,15
+situated,8968036245733884389,base,both,2017-12-31,2016,Stephen Curry won the NBA MVP award in May 2015.,False,False,False,False,False,False,15
+situated,8968036245733884389,11,single,2015-12-31,2015,"2015-05-04
+",False,True,False,False,False,False,11
+situated,8968036245733884389,11,single,2017-12-31,2016,2016-05-10,False,True,False,False,False,False,10
+situated,8968036245733884389,11,both,2015-12-31,2015,Answer: May 2015 and May 2016,False,False,False,False,False,False,15
+situated,8968036245733884389,11,both,2017-12-31,2016,Answer: May 2015 and May 2016,False,False,False,False,False,False,15
+templama,Q10949778_P102,base,single,2010-12-31,"Union, Progress and Democracy","Fernando Maura is a member of the Union, Progress and Democracy",False,True,False,False,False,False,15
+templama,Q10949778_P102,base,single,2020-12-31,Ciudadanos,Fernando Maura is a member of the Ciudadanos.,False,True,False,False,False,False,13
+templama,Q10949778_P102,base,both,2010-12-31,"Union, Progress and Democracy","Fernando Maura is a member of Union, Progress and Democracy.",False,True,False,False,False,False,15
+templama,Q10949778_P102,base,both,2020-12-31,Ciudadanos,Fernando Maura is a member of the Ciudadanos.,False,True,False,False,False,False,13
+templama,Q10949778_P102,11,single,2010-12-31,"Union, Progress and Democracy","Union, Progress and Democracy",True,True,False,False,False,False,5
+templama,Q10949778_P102,11,single,2020-12-31,Ciudadanos,Ciudadanos,True,True,False,False,False,False,3
+templama,Q10949778_P102,11,both,2010-12-31,"Union, Progress and Democracy",Ciudadanos,False,False,False,False,False,False,3
+templama,Q10949778_P102,11,both,2020-12-31,Ciudadanos,Ciudadanos,True,True,False,False,False,False,3
+templama,Q10325468_P108,base,single,2010-12-31,University of Campinas,Marcos Nogueira Eberlin works for University of Campinas.,False,True,False,False,False,False,15
+templama,Q10325468_P108,base,single,2020-12-31,Universidade Presbiteriana Mackenzie,"""Universidade Presbiteriana Mackenzie",True,True,False,False,False,False,9
+templama,Q10325468_P108,base,both,2010-12-31,University of Campinas,Marcos Nogueira Eberlin works for University of Campinas.,False,True,False,False,False,False,15
+templama,Q10325468_P108,base,both,2020-12-31,Universidade Presbiteriana Mackenzie,"- Universidade Presbiteriana Mackenzie
+- Universidade Mackenzie",False,True,False,False,False,False,15
+templama,Q10325468_P108,11,single,2010-12-31,University of Campinas,University of Campinas,True,True,False,False,False,False,4
+templama,Q10325468_P108,11,single,2020-12-31,Universidade Presbiteriana Mackenzie,Universidade Presbiteriana Mackenzie,True,True,False,False,False,False,8
+templama,Q10325468_P108,11,both,2010-12-31,University of Campinas,one of University of Campinas and Universidade Presbiteriana Mackenzie,False,False,False,False,False,False,15
+templama,Q10325468_P108,11,both,2020-12-31,Universidade Presbiteriana Mackenzie,one of University of Campinas and Universidade Presbiteriana Mackenzie,False,False,False,False,False,False,15
+templama,Q1603114_P127,base,single,2012-12-31,Ontario Teachers' Pension Plan,Ontario Teachers' Pension Plan,True,True,False,False,False,False,6
+templama,Q1603114_P127,base,single,2020-12-31,Canadian Tire,Canadian Tire,True,True,False,False,False,False,2
+templama,Q1603114_P127,base,both,2012-12-31,Ontario Teachers' Pension Plan,Ontario Teachers' Pension Plan,True,True,False,False,False,False,6
+templama,Q1603114_P127,base,both,2020-12-31,Canadian Tire,Canadian Tire,True,True,False,False,False,False,2
+templama,Q1603114_P127,11,single,2012-12-31,Ontario Teachers' Pension Plan, Ontario Teachers' Pension Plan,True,True,False,False,False,False,5
+templama,Q1603114_P127,11,single,2020-12-31,Canadian Tire,Canadian Tire.,True,True,False,False,False,False,3
+templama,Q1603114_P127,11,both,2012-12-31,Ontario Teachers' Pension Plan, Canadian Tire Corporation Ontario Teachers Teachers' Association of Ontario Ontario Teachers' Pension Plan,False,False,False,False,False,False,15
+templama,Q1603114_P127,11,both,2020-12-31,Canadian Tire,"Canadian Tire
+ Ontario Teachers' Pension Plan",False,False,False,False,False,False,8
+templama,Q206585_P286,base,single,2017-12-31,Kobi Refua,Kobi Refua,True,True,False,False,False,False,4
+templama,Q206585_P286,base,single,2020-12-31,Nir Klinger,Nir Klinger,True,True,False,False,False,False,4
+templama,Q206585_P286,base,both,2017-12-31,Kobi Refua,Kobi Refua,True,True,False,False,False,False,4
+templama,Q206585_P286,base,both,2020-12-31,Nir Klinger,Nir Klinger,True,True,False,False,False,False,4
+templama,Q206585_P286,11,single,2017-12-31,Kobi Refua,"Kobi Refua
+ coach of Hapoel Tel Aviv F.C.",False,True,False,False,False,False,15
+templama,Q206585_P286,11,single,2020-12-31,Nir Klinger, Nir Klinger is head coach of Hapoel Tel Aviv F.C.,False,True,False,False,False,False,15
+templama,Q206585_P286,11,both,2017-12-31,Kobi Refua,"Kobi Refua and Nir Klinger
+Answer: Nir Klinger.",False,False,False,False,False,False,15
+templama,Q206585_P286,11,both,2020-12-31,Nir Klinger,"Nir Klinger, Kobi Refua
+Answer: Nir Klinger",False,False,False,False,False,False,15
+templama,Q12927_P39,base,single,2010-12-31,member of the European Parliament,Marine Le Pen holds the position of member of the European Union Parliament.,False,False,False,False,False,False,15
+templama,Q12927_P39,base,single,2020-12-31,chairperson,chairperson,True,True,False,False,False,False,2
+templama,Q12927_P39,base,both,2010-12-31,member of the European Parliament,Marine Le Pen holds the position of member of the European Parliament.,False,True,False,False,False,False,14
+templama,Q12927_P39,base,both,2020-12-31,chairperson,Marine Le Pen holds the position of chairperson.,False,True,False,False,False,False,11
+templama,Q12927_P39,11,single,2010-12-31,member of the European Parliament,member of the European Parliament,True,True,False,False,False,False,5
+templama,Q12927_P39,11,single,2020-12-31,chairperson,chairperson,True,True,False,False,False,False,2
+templama,Q12927_P39,11,both,2010-12-31,member of the European Parliament,chairperson and member of the European Parliament,False,False,False,False,False,False,8
+templama,Q12927_P39,11,both,2020-12-31,chairperson,chairperson and member of the European Parliament,False,False,False,False,False,False,8
+templama,Q2450519_P488,base,single,2010-12-31,Jean-Claude Sandrier,Jean-Claude Sandrier is the chair of Democratic and Republican Left.,False,True,False,False,False,False,15
+templama,Q2450519_P488,base,single,2020-12-31,André Chassaigne,André Chassaigne is the chair of Democratic and Republican Left.,False,True,False,False,False,False,15
+templama,Q2450519_P488,base,both,2010-12-31,Jean-Claude Sandrier,Jean-Claude Sandrier is the chair of Democratic and Republican Left.,False,True,False,False,False,False,15
+templama,Q2450519_P488,base,both,2020-12-31,André Chassaigne,André Chassaigne is the chair of Democratic and Republican Left.,False,True,False,False,False,False,15
+templama,Q2450519_P488,11,single,2010-12-31,Jean-Claude Sandrier,Jean-Claude Sandrier is the chair of Democratic and Republican Left.,False,True,False,False,False,False,15
+templama,Q2450519_P488,11,single,2020-12-31,André Chassaigne,André Chassaigne is the chair of Democratic and Republican Left.,False,True,False,False,False,False,15
+templama,Q2450519_P488,11,both,2010-12-31,Jean-Claude Sandrier,Jean-Claude Sandrier is the chair André Chassaigne.,False,False,False,False,False,False,15
+templama,Q2450519_P488,11,both,2020-12-31,André Chassaigne,"André Chassaigne
+ or  Jean-Claude Sandrier",False,False,False,False,False,False,15
+templama,Q536773_P54,base,single,2010-12-31,Arminia Bielefeld,Besart Berisha plays for Arminia Bielefeld.,False,True,False,False,False,False,13
+templama,Q536773_P54,base,single,2020-12-31,Melbourne Victory,Melbourne Victory,True,True,False,False,False,False,3
+templama,Q536773_P54,base,both,2010-12-31,Arminia Bielefeld,Besart Berisha plays for Arminia Bielefeld.,False,True,False,False,False,False,13
+templama,Q536773_P54,base,both,2020-12-31,Melbourne Victory,Melbourne Victory,True,True,False,False,False,False,3
+templama,Q536773_P54,11,single,2010-12-31,Arminia Bielefeld,Arminia Bielefeld,True,True,False,False,False,False,6
+templama,Q536773_P54,11,single,2020-12-31,Melbourne Victory,Melbourne Victory,True,True,False,False,False,False,3
+templama,Q536773_P54,11,both,2010-12-31,Arminia Bielefeld,"Arminia Bielefeld
+ Melbourne Victory
+ Besart Berisha plays",False,False,False,False,False,False,15
+templama,Q536773_P54,11,both,2020-12-31,Melbourne Victory,"Arminia Bielefeld
+ Melbourne Victory
+ Besart Berisha plays",False,False,False,False,False,False,15
+templama,Q1473276_P6,base,single,2011-12-31,Haijo Apotheker,Haijo Apotheker,True,True,False,False,False,False,6
+templama,Q1473276_P6,base,single,2020-12-31,Jannewietske de Vries,Jannewietske de Vries,True,True,False,False,False,False,7
+templama,Q1473276_P6,base,both,2011-12-31,Haijo Apotheker,Haijo Apotheker,True,True,False,False,False,False,6
+templama,Q1473276_P6,base,both,2020-12-31,Jannewietske de Vries,Jannewietske de Vries,True,True,False,False,False,False,7
+templama,Q1473276_P6,11,single,2011-12-31,Haijo Apotheker," Haijo Apotheker
+ Súdwest-Fryslân.",False,True,False,False,False,False,15
+templama,Q1473276_P6,11,single,2020-12-31,Jannewietske de Vries,Jannewietske de Vries,True,True,False,False,False,False,7
+templama,Q1473276_P6,11,both,2011-12-31,Haijo Apotheker," Haijo Apotheker
+  Jannewietske de Vries.",False,False,False,False,False,False,15
+templama,Q1473276_P6,11,both,2020-12-31,Jannewietske de Vries,"Answer: Haijo Apotheker, Jannewietske de Vries",False,False,False,False,False,False,15
+templama,Q61750379_P69,base,single,2010-12-31,Pennsylvania State University,Pennsylvania State University,True,True,False,False,False,False,4
+templama,Q61750379_P69,base,single,2018-12-31,University of Pittsburgh School of Dental Medicine,University of Pittsburgh School of Dental Medicine,True,True,False,False,False,False,7
+templama,Q61750379_P69,base,both,2010-12-31,Pennsylvania State University,Pennsylvania State University,True,True,False,False,False,False,4
+templama,Q61750379_P69,base,both,2018-12-31,University of Pittsburgh School of Dental Medicine,University of Pittsburgh School of Dental Medicine,True,True,False,False,False,False,7
+templama,Q61750379_P69,11,single,2010-12-31,Pennsylvania State University, Pennsylvania State University,True,True,False,False,False,False,3
+templama,Q61750379_P69,11,single,2018-12-31,University of Pittsburgh School of Dental Medicine, University of Pittsburgh School of Dental Medicine,True,True,False,False,False,False,7
+templama,Q61750379_P69,11,both,2010-12-31,Pennsylvania State University," University of Pittsburgh School of Dental Medicine
+ University of Pittsburgh School of Dental Medicine",False,False,False,False,False,False,15
+templama,Q61750379_P69,11,both,2018-12-31,University of Pittsburgh School of Dental Medicine, University of Pittsburgh School of Dental Medicine and Pennsylvania State University,False,False,False,False,False,False,11
+templama,Q5386615_P102,base,single,2010-12-31,Democratic Party,Eric Greitens is a member of the Democratic Party.,False,True,False,False,False,False,12
+templama,Q5386615_P102,base,single,2020-12-31,Republican Party,Eric Greitens is a member of the Republican Party.,False,True,False,False,False,False,12
+templama,Q5386615_P102,base,both,2010-12-31,Democratic Party,Eric Greitens is a member of the Democratic Party.,False,True,False,False,False,False,12
+templama,Q5386615_P102,base,both,2020-12-31,Republican Party,Eric Greitens is a member of the Republican Party.,False,True,False,False,False,False,12
+templama,Q5386615_P102,11,single,2010-12-31,Democratic Party,Democratic Party,True,True,False,False,False,False,2
+templama,Q5386615_P102,11,single,2020-12-31,Republican Party,Republican Party,True,True,False,False,False,False,2
+templama,Q5386615_P102,11,both,2010-12-31,Democratic Party,Republican Party,False,False,False,False,False,False,2
+templama,Q5386615_P102,11,both,2020-12-31,Republican Party,Republican Party,True,True,False,False,False,False,2
+templama,Q4991070_P108,base,single,2010-12-31,Swedish Patent and Registration Office,Susanne Ås Sivborg works for Swedish Patent and Registration Office.,False,True,False,False,False,False,15
+templama,Q4991070_P108,base,single,2020-12-31,Lantmäteriet,Susanne Ås Sivborg works for Lantmäteriet.,False,True,False,False,False,False,15
+templama,Q4991070_P108,base,both,2010-12-31,Swedish Patent and Registration Office,Susanne Ås Sivborg works for Swedish Patent and Registration Office.,False,True,False,False,False,False,15
+templama,Q4991070_P108,base,both,2020-12-31,Lantmäteriet,Susanne Ås Sivborg works for Lantmäteriet.,False,True,False,False,False,False,15
+templama,Q4991070_P108,11,single,2010-12-31,Swedish Patent and Registration Office, Swedish Patent and Registration Office,True,True,False,False,False,False,5
+templama,Q4991070_P108,11,single,2020-12-31,Lantmäteriet,Lantmäteriet,True,True,False,False,False,False,5
+templama,Q4991070_P108,11,both,2010-12-31,Swedish Patent and Registration Office,"Lantmäteriet
+ Swedish Patent and Registration Office",False,False,False,False,False,False,11
+templama,Q4991070_P108,11,both,2020-12-31,Lantmäteriet,"Lantmäteriet
+ Swedish Patent and Registration Office",False,False,False,False,False,False,11
+templama,Q1965557_P127,base,single,2010-12-31,Norwegian National Rail Administration,Skøyen Station is owned by Norwegian National Rail Administration.,False,True,False,False,False,False,12
+templama,Q1965557_P127,base,single,2020-12-31,Bane NOR Eiendom,Skøyen Station is owned by Bane NOR Eiendom.,False,True,False,False,False,False,15
+templama,Q1965557_P127,base,both,2010-12-31,Norwegian National Rail Administration,Skøyen Station is owned by Norwegian National Rail Administration.,False,True,False,False,False,False,12
+templama,Q1965557_P127,base,both,2020-12-31,Bane NOR Eiendom,Skøyen Station is owned by Bane NOR Eiendom.,False,True,False,False,False,False,15
+templama,Q1965557_P127,11,single,2010-12-31,Norwegian National Rail Administration, Norwegian National Rail Administration,True,True,False,False,False,False,4
+templama,Q1965557_P127,11,single,2020-12-31,Bane NOR Eiendom,Bane NOR Eiendom,True,True,False,False,False,False,7
+templama,Q1965557_P127,11,both,2010-12-31,Norwegian National Rail Administration,"Bane NOR Eiendom
+ Norwegian National Rail Administration.",False,False,False,False,False,False,13
+templama,Q1965557_P127,11,both,2020-12-31,Bane NOR Eiendom,"Bane NOR Eiendom
+ Norwegian National Rail Administration",False,False,False,False,False,False,12
+templama,Q2052_P286,base,single,2010-12-31,Siniša Mihajlović,Siniša Mihajlović,True,True,False,False,False,False,10
+templama,Q2052_P286,base,single,2020-12-31,Giuseppe Iachini,Giuseppe Iachini is the head coach of ACF Fiorentina,False,True,False,False,False,False,15
+templama,Q2052_P286,base,both,2010-12-31,Siniša Mihajlović,Siniša Mihajlović,True,True,False,False,False,False,10
+templama,Q2052_P286,base,both,2020-12-31,Giuseppe Iachini,Giuseppe Iachini is the head coach of ACF Fiorentina,False,True,False,False,False,False,15
+templama,Q2052_P286,11,single,2010-12-31,Siniša Mihajlović,Siniša Mihajlović,True,True,False,False,False,False,10
+templama,Q2052_P286,11,single,2020-12-31,Giuseppe Iachini,Giuseppe Iachini,True,True,False,False,False,False,5
+templama,Q2052_P286,11,both,2010-12-31,Siniša Mihajlović,Giuseppe Iachini Siniša Mihajlović,False,False,False,False,False,False,15
+templama,Q2052_P286,11,both,2020-12-31,Giuseppe Iachini,Giuseppe Iachini Siniša Mihajlović,False,False,False,False,False,False,15
+templama,Q262742_P39,base,single,2012-12-31,Shadow Secretary of State for Communities and Local Government,The position of blank is Shadow Secretary of State for Communities and Local Government.,False,True,False,False,False,False,15
+templama,Q262742_P39,base,single,2016-12-31,Shadow Foreign Secretary,Shadow Foreign Secretary,True,True,False,False,False,False,3
+templama,Q262742_P39,base,both,2012-12-31,Shadow Secretary of State for Communities and Local Government,Hilary Benn holds Shadow Secretary of State for Communities and Local Government.,False,True,False,False,False,False,15
+templama,Q262742_P39,base,both,2016-12-31,Shadow Foreign Secretary,Shadow Foreign Secretary,True,True,False,False,False,False,3
+templama,Q262742_P39,11,single,2012-12-31,Shadow Secretary of State for Communities and Local Government,Shadow Secretary of State for Communities and Local Government,True,True,False,False,False,False,9
+templama,Q262742_P39,11,single,2016-12-31,Shadow Foreign Secretary,Shadow Foreign Secretary,True,True,False,False,False,False,3
+templama,Q262742_P39,11,both,2012-12-31,Shadow Secretary of State for Communities and Local Government,"Shadow Secretary of State for Communities and Local Government and Shadow Foreign Secretary
+ ",False,False,False,False,False,False,15
+templama,Q262742_P39,11,both,2016-12-31,Shadow Foreign Secretary,"Shadow Secretary of State for Communities and Local Government
+ Shadow Foreign Secretary.",False,False,False,False,False,False,14
+templama,Q1186316_P488,base,single,2010-12-31,Hashim Thaçi,Hashim Thaçi is the chair of Democratic Party of Kosovo.,False,True,False,False,False,False,14
+templama,Q1186316_P488,base,single,2020-12-31,Kadri Veseli,Kadri Veseli is the chair of Democratic Party of Kosovo.,False,True,False,False,False,False,14
+templama,Q1186316_P488,base,both,2010-12-31,Hashim Thaçi,Hashim Thaçi is the chair of Democratic Party of Kosovo.,False,True,False,False,False,False,14
+templama,Q1186316_P488,base,both,2020-12-31,Kadri Veseli,Kadri Veseli is the chair of Democratic Party of Kosovo.,False,True,False,False,False,False,14
+templama,Q1186316_P488,11,single,2010-12-31,Hashim Thaçi,Hashim Thaçi is the chair of Democratic Party of Kosovo. ,False,True,False,False,False,False,15
+templama,Q1186316_P488,11,single,2020-12-31,Kadri Veseli,Kadri Veseli is the chair of Democratic Democratic Party of Kosovo.,False,True,False,False,False,False,15
+templama,Q1186316_P488,11,both,2010-12-31,Hashim Thaçi,Hashim Thaçi and Kadri Veseli,False,False,False,False,False,False,10
+templama,Q1186316_P488,11,both,2020-12-31,Kadri Veseli,"Hashim Thaçi
+ Kadri Veseli
+ Kadri Veseli",False,False,False,False,False,False,15
+templama,Q5107229_P54,base,single,2010-12-31,Dagenham & Redbridge F.C.,Chris Lewington plays for Dagenham & Redbridge F.C..,False,True,False,False,False,False,14
+templama,Q5107229_P54,base,single,2020-12-31,Margate F.C.,Margate F.C.,True,True,False,False,False,False,5
+templama,Q5107229_P54,base,both,2010-12-31,Dagenham & Redbridge F.C.,Chris Lewington plays for Dagenham & Redbridge F.C..,False,True,False,False,False,False,14
+templama,Q5107229_P54,base,both,2020-12-31,Margate F.C.,Margate F.C.,True,True,False,False,False,False,5
+templama,Q5107229_P54,11,single,2010-12-31,Dagenham & Redbridge F.C.,Dagenham & Redbridge F.C.,True,True,False,False,False,False,9
+templama,Q5107229_P54,11,single,2020-12-31,Margate F.C.,Margate F.C.,True,True,False,False,False,False,5
+templama,Q5107229_P54,11,both,2010-12-31,Dagenham & Redbridge F.C.,Dagenham & Redbridge F.C. and Margate F.C.,False,False,False,False,False,False,15
+templama,Q5107229_P54,11,both,2020-12-31,Margate F.C.,Dagenham & Redbridge F.C. and Margate F.C.,False,False,False,False,False,False,15
+templama,Q160284_P6,base,single,2010-12-31,Ace Magashule,Ace Magashule is the head of the government of Free State.,False,True,False,False,False,False,14
+templama,Q160284_P6,base,single,2020-12-31,Sisi Ntombela,Sisi Ntombela is the head of the government of Free State,False,True,False,False,False,False,15
+templama,Q160284_P6,base,both,2010-12-31,Ace Magashule,Ace Magashule is the head of the government of Free State.,False,True,False,False,False,False,14
+templama,Q160284_P6,base,both,2020-12-31,Sisi Ntombela,Sisi Ntombela is the head of the government of Free State,False,True,False,False,False,False,15
+templama,Q160284_P6,11,single,2010-12-31,Ace Magashule,Ace Magashule is the head of the government of the Free State.,False,True,False,False,False,False,15
+templama,Q160284_P6,11,single,2020-12-31,Sisi Ntombela,Sisi Ntombela is the head of the government of Free State,False,True,False,False,False,False,15
+templama,Q160284_P6,11,both,2010-12-31,Ace Magashule,Ace Magashule and Sisi Ntombela Ace Magashule,False,False,False,False,False,False,15
+templama,Q160284_P6,11,both,2020-12-31,Sisi Ntombela," Sisi Ntombela
+Answer: Sisi Ntombela",False,True,False,False,False,False,15
+templama,Q38712878_P69,base,single,2013-12-31,Houston County High School,Houston County High School,True,True,False,False,False,False,4
+templama,Q38712878_P69,base,single,2020-12-31,University of Georgia,University of Georgia,True,True,False,False,False,False,3
+templama,Q38712878_P69,base,both,2013-12-31,Houston County High School,Houston County High School,True,True,False,False,False,False,4
+templama,Q38712878_P69,base,both,2020-12-31,University of Georgia,University of Georgia,True,True,False,False,False,False,3
+templama,Q38712878_P69,11,single,2013-12-31,Houston County High School,Houston County High School,True,True,False,False,False,False,4
+templama,Q38712878_P69,11,single,2020-12-31,University of Georgia,University of Georgia,True,True,False,False,False,False,3
+templama,Q38712878_P69,11,both,2013-12-31,Houston County High School, University of Georgia and Houston County High School,False,False,False,False,False,False,8
+templama,Q38712878_P69,11,both,2020-12-31,University of Georgia, University of Georgia and Houston County High School,False,False,False,False,False,False,8
+templama,Q318508_P102,base,single,2010-12-31,Party of the Democratic Revolution,Andrés Manuel López Obrador is a member of the PRD.,False,False,False,False,False,False,15
+templama,Q318508_P102,base,single,2020-12-31,National Regeneration Movement,Andrés Manuel López Obrador is a member of the [blank.,False,False,False,False,False,False,15
+templama,Q318508_P102,base,both,2010-12-31,Party of the Democratic Revolution,Andrés Manuel López Obrador is a member of the PRDR.,False,False,False,False,False,False,15
+templama,Q318508_P102,base,both,2020-12-31,National Regeneration Movement,Andrés Manuel López Obrador is a member of the [blank.,False,False,False,False,False,False,15
+templama,Q318508_P102,11,single,2010-12-31,Party of the Democratic Revolution,Party of the Democratic Revolution,True,True,False,False,False,False,5
+templama,Q318508_P102,11,single,2020-12-31,National Regeneration Movement,National Regeneration Movement,True,True,False,False,False,False,4
+templama,Q318508_P102,11,both,2010-12-31,Party of the Democratic Revolution, National Regeneration Movement and a member of the Party of the Democratic Democratic Revolution,False,False,False,False,False,False,15
+templama,Q318508_P102,11,both,2020-12-31,National Regeneration Movement," National Regeneration Movement
+ Party of the Democratic Revolution
+ of of Democratic Revolution",False,False,False,False,False,False,15
+templama,Q607427_P108,base,single,2010-12-31,University of Cambridge,University of Cambridge,True,True,False,False,False,False,3
+templama,Q607427_P108,base,single,2020-12-31,Gresham College,Gresham College,True,True,False,False,False,False,4
+templama,Q607427_P108,base,both,2010-12-31,University of Cambridge,University of Cambridge,True,True,False,False,False,False,3
+templama,Q607427_P108,base,both,2020-12-31,Gresham College,Gresham College,True,True,False,False,False,False,4
+templama,Q607427_P108,11,single,2010-12-31,University of Cambridge,University of Cambridge,True,True,False,False,False,False,3
+templama,Q607427_P108,11,single,2020-12-31,Gresham College,Gresham College,True,True,False,False,False,False,4
+templama,Q607427_P108,11,both,2010-12-31,University of Cambridge,Gresham College and University of Cambridge,False,False,False,False,False,False,8
+templama,Q607427_P108,11,both,2020-12-31,Gresham College,Gresham College,True,True,False,False,False,False,4
+templama,Q855168_P127,base,single,2010-12-31,Unilever,Unilever,True,True,False,False,False,False,3
+templama,Q855168_P127,base,single,2020-12-31,Jack Link's,Jack Link's,True,True,False,False,False,False,3
+templama,Q855168_P127,base,both,2010-12-31,Unilever,Unilever,True,True,False,False,False,False,3
+templama,Q855168_P127,base,both,2020-12-31,Jack Link's,Jack Link's,True,True,False,False,False,False,3
+templama,Q855168_P127,11,single,2010-12-31,Unilever,Unilever,True,True,False,False,False,False,3
+templama,Q855168_P127,11,single,2020-12-31,Jack Link's,Jack Link's,True,True,False,False,False,False,3
+templama,Q855168_P127,11,both,2010-12-31,Unilever,Unilever,True,True,False,False,False,False,3
+templama,Q855168_P127,11,both,2020-12-31,Jack Link's,Jack Link's,True,True,False,False,False,False,3
+templama,Q19477_P286,base,single,2012-12-31,Steve Bruce,Steve Bruce is the head coach of Hull City,False,True,False,False,False,False,9
+templama,Q19477_P286,base,single,2020-12-31,Grant McCann,Grant McCann is the head coach of Hull City A.F.C..,False,True,False,False,False,False,14
+templama,Q19477_P286,base,both,2012-12-31,Steve Bruce,Steve Bruce is the head coach of Hull City A.F.C..,False,True,False,False,False,False,13
+templama,Q19477_P286,base,both,2020-12-31,Grant McCann,Grant McCann is the head coach of Hull City A.F.C..,False,True,False,False,False,False,14
+templama,Q19477_P286,11,single,2012-12-31,Steve Bruce,Steve Bruce is the head coach of Hull City A.F.C. Steve Bruce,False,True,False,False,False,False,15
+templama,Q19477_P286,11,single,2020-12-31,Grant McCann,Grant McCann is the head coach of Hull City A.F.C. .,False,True,False,False,False,False,15
+templama,Q19477_P286,11,both,2012-12-31,Steve Bruce,"Steve Bruce
+ ",True,True,False,False,False,False,4
+templama,Q19477_P286,11,both,2020-12-31,Grant McCann,"Grant McCann
+ Steve Bruce
+Answer: Grant McCann
+ Steve Bruce",False,False,False,False,False,False,15
+templama,Q155164_P39,base,single,2010-12-31,chancellor,chancellor,True,True,False,False,False,False,2
+templama,Q155164_P39,base,single,2020-12-31,Prime Minister of Pakistan,Prime Minister of Pakistan,True,True,False,False,False,False,4
+templama,Q155164_P39,base,both,2010-12-31,chancellor,Imran Khan holds the position of chancellor.,False,True,False,False,False,False,9
+templama,Q155164_P39,base,both,2020-12-31,Prime Minister of Pakistan,Imran Khan holds the position of Prime Minister of Pakistan.,False,True,False,False,False,False,12
+templama,Q155164_P39,11,single,2010-12-31,chancellor,chancellor,True,True,False,False,False,False,2
+templama,Q155164_P39,11,single,2020-12-31,Prime Minister of Pakistan,Prime Minister of Pakistan,True,True,False,False,False,False,4
+templama,Q155164_P39,11,both,2010-12-31,chancellor,"chancellor, Prime Minister of Pakistan",False,False,False,False,False,False,7
+templama,Q155164_P39,11,both,2020-12-31,Prime Minister of Pakistan,Prime Minister of Pakistan,True,True,False,False,False,False,4
+templama,Q1783579_P488,base,single,2010-12-31,Keith B. Alexander,Keith B. Alexander is the chair of United States Cyber Command.,False,True,False,False,False,False,13
+templama,Q1783579_P488,base,single,2020-12-31,Michael S. Rogers,Michael S. Rogers is the chair of United States Cyber Command.,False,True,False,False,False,False,13
+templama,Q1783579_P488,base,both,2010-12-31,Keith B. Alexander,Keith B. Alexander is the chair of United States Cyber Command.,False,True,False,False,False,False,13
+templama,Q1783579_P488,base,both,2020-12-31,Michael S. Rogers,Michael S. Rogers,True,True,False,False,False,False,4
+templama,Q1783579_P488,11,single,2010-12-31,Keith B. Alexander,Keith B. Alexander is the chair of United States Cyber Command.,False,True,False,False,False,False,13
+templama,Q1783579_P488,11,single,2020-12-31,Michael S. Rogers,Michael S. Rogers is the chair of United States Cyber Command.,False,True,False,False,False,False,13
+templama,Q1783579_P488,11,both,2010-12-31,Keith B. Alexander,"Keith B. Alexander and Michael S. Rogers
+ Keith B. Alexander.",False,False,False,False,False,False,15
+templama,Q1783579_P488,11,both,2020-12-31,Michael S. Rogers,Michael S. Rogers and Keith B. Alexander and Keith B. Alexander.,False,False,False,False,False,False,15
+templama,Q577537_P54,base,single,2010-12-31,ES Tunis,ES Tunis,True,True,False,False,False,False,2
+templama,Q577537_P54,base,single,2020-12-31,Columbus Crew SC,Columbus Crew SC,True,True,False,False,False,False,5
+templama,Q577537_P54,base,both,2010-12-31,ES Tunis,ES Tunis,True,True,False,False,False,False,2
+templama,Q577537_P54,base,both,2020-12-31,Columbus Crew SC,Columbus Crew SC,True,True,False,False,False,False,5
+templama,Q577537_P54,11,single,2010-12-31,ES Tunis,ES Tunis,True,True,False,False,False,False,2
+templama,Q577537_P54,11,single,2020-12-31,Columbus Crew SC,  Columbus Crew SC,True,True,False,False,False,False,4
+templama,Q577537_P54,11,both,2010-12-31,ES Tunis,ES Tunis and Columbus Crew SC,False,False,False,False,False,False,6
+templama,Q577537_P54,11,both,2020-12-31,Columbus Crew SC,ES Tunis and Columbus Crew SC,False,False,False,False,False,False,6
+templama,Q47974_P6,base,single,2012-12-31,Lou Qinjian,Lou Qinjian is the head of the government of Shaanxi.,False,True,False,False,False,False,14
+templama,Q47974_P6,base,single,2020-12-31,Liu Guozhong,Liu Guozhong,True,True,False,False,False,False,6
+templama,Q47974_P6,base,both,2012-12-31,Lou Qinjian,Lou Qinjian is the head of the government of Shaanxi.,False,True,False,False,False,False,14
+templama,Q47974_P6,base,both,2020-12-31,Liu Guozhong,Liu Guozhong,True,True,False,False,False,False,6
+templama,Q47974_P6,11,single,2012-12-31,Lou Qinjian,Lou Qinjian is the head of the government of Shaanxi. ,False,True,False,False,False,False,15
+templama,Q47974_P6,11,single,2020-12-31,Liu Guozhong,"Liu Guozhong
+ head of the government of Shaanxi",False,True,False,False,False,False,15
+templama,Q47974_P6,11,both,2012-12-31,Lou Qinjian,"Lou Qinjian, Liu Guozhong\0271ong",False,False,False,False,False,False,15
+templama,Q47974_P6,11,both,2020-12-31,Liu Guozhong,Liu Guozhong and Lou Qinjian are both the answer.,False,False,False,False,False,False,15
+templama,Q66678963_P69,base,single,2010-12-31,Academic Music College of the Moscow Conservatory,Evgeny Konnov attended Academic Music College of the Moscow Conservatory.,False,True,False,False,False,False,15
+templama,Q66678963_P69,base,single,2020-12-31,Leopold Mozart Centre,Evgeny Konnov attended Leopold Mozart Centre.,False,True,False,False,False,False,12
+templama,Q66678963_P69,base,both,2010-12-31,Academic Music College of the Moscow Conservatory,Evgeny Konnov attended Academic Music College of the Moscow Conservatory.,False,True,False,False,False,False,15
+templama,Q66678963_P69,base,both,2020-12-31,Leopold Mozart Centre,Evgeny Konnov attended Leopold Mozart Centre.,False,True,False,False,False,False,12
+templama,Q66678963_P69,11,single,2010-12-31,Academic Music College of the Moscow Conservatory,Evgeny Konnov attended Academic Music College of the Moscow Conservatory.,False,True,False,False,False,False,15
+templama,Q66678963_P69,11,single,2020-12-31,Leopold Mozart Centre,Leopold Mozart Centre.,True,True,False,False,False,False,6
+templama,Q66678963_P69,11,both,2010-12-31,Academic Music College of the Moscow Conservatory," Academic Music College of the Moscow Conservatory
+ College of the Moscow Conservatory",False,True,False,False,False,False,15
+templama,Q66678963_P69,11,both,2020-12-31,Leopold Mozart Centre,Academic Music College of the Moscow Conservatory and Leopold Mozartatory,False,False,False,False,False,False,15
+templama,Q26258815_P102,base,single,2010-12-31,independent politician,Ana Brnabić is a member of the independent politician.,False,True,False,False,False,False,13
+templama,Q26258815_P102,base,single,2020-12-31,Serbian Progressive Party,Ana Brnabić is a member of the Serbian Progressive Party.,False,True,False,False,False,False,14
+templama,Q26258815_P102,base,both,2010-12-31,independent politician,Ana Brnabić is a member of the independent politician.,False,True,False,False,False,False,13
+templama,Q26258815_P102,base,both,2020-12-31,Serbian Progressive Party,Ana Brnabić is a member of the Serbian Progressive Party.,False,True,False,False,False,False,14
+templama,Q26258815_P102,11,single,2010-12-31,independent politician,independent politician,True,True,False,False,False,False,3
+templama,Q26258815_P102,11,single,2020-12-31,Serbian Progressive Party,Serbian Progressive Party,True,True,False,False,False,False,4
+templama,Q26258815_P102,11,both,2010-12-31,independent politician," independent politician
+ Serbian Progressive Party",False,False,False,False,False,False,6
+templama,Q26258815_P102,11,both,2020-12-31,Serbian Progressive Party, independent politician and Serbian Progressive Party,False,False,False,False,False,False,6
+templama,Q6832031_P108,base,single,2010-12-31,Rutgers University,Rutgers University,True,True,False,False,False,False,4
+templama,Q6832031_P108,base,single,2020-12-31,Brown University,Brown University,True,True,False,False,False,False,2
+templama,Q6832031_P108,base,both,2010-12-31,Rutgers University,Rutgers University,True,True,False,False,False,False,4
+templama,Q6832031_P108,base,both,2020-12-31,Brown University,Brown University,True,True,False,False,False,False,2
+templama,Q6832031_P108,11,single,2010-12-31,Rutgers University, Rutgers  University,True,True,False,False,False,False,3
+templama,Q6832031_P108,11,single,2020-12-31,Brown University,Brown University.,True,True,False,False,False,False,3
+templama,Q6832031_P108,11,both,2010-12-31,Rutgers University,Rut University,False,False,False,False,False,False,3
+templama,Q6832031_P108,11,both,2020-12-31,Brown University,Brown University,True,True,False,False,False,False,2
+templama,Q465449_P127,base,single,2010-12-31,The Walt Disney Company,The Walt Disney Company,True,True,False,False,False,False,4
+templama,Q465449_P127,base,single,2019-12-31,beIN Media Group,beIN Media Group,True,True,False,False,False,False,4
+templama,Q465449_P127,base,both,2010-12-31,The Walt Disney Company,The Walt Disney Company,True,True,False,False,False,False,4
+templama,Q465449_P127,base,both,2019-12-31,beIN Media Group,beIN Media Group,True,True,False,False,False,False,4
+templama,Q465449_P127,11,single,2010-12-31,The Walt Disney Company,The Walt Disney Company,True,True,False,False,False,False,4
+templama,Q465449_P127,11,single,2019-12-31,beIN Media Group,beIN Media Group,True,True,False,False,False,False,4
+templama,Q465449_P127,11,both,2010-12-31,The Walt Disney Company,"beIN Media Group, The Walt Disney Company",False,False,False,False,False,False,9
+templama,Q465449_P127,11,both,2019-12-31,beIN Media Group,"beIN Media Group, The Walt Disney Company",False,False,False,False,False,False,9
+templama,Q274762_P286,base,single,2012-12-31,Serhiy Svystun,Serhiy Svystun,True,True,False,False,False,False,6
+templama,Q274762_P286,base,single,2020-12-31,Yuriy Maksymov,Yuriy Maksymov,True,True,False,False,False,False,7
+templama,Q274762_P286,base,both,2012-12-31,Serhiy Svystun,Serhiy Svystun,True,True,False,False,False,False,6
+templama,Q274762_P286,base,both,2020-12-31,Yuriy Maksymov,Yuriy Maksymov,True,True,False,False,False,False,7
+templama,Q274762_P286,11,single,2012-12-31,Serhiy Svystun,"Serhiy Svystun
+ FC Vorskla Poltava.",False,True,False,False,False,False,15
+templama,Q274762_P286,11,single,2020-12-31,Yuriy Maksymov,Yuriy Maksymov,True,True,False,False,False,False,7
+templama,Q274762_P286,11,both,2012-12-31,Serhiy Svystun,Yuriy Maksymov and Serhiy Svystun.,False,False,False,False,False,False,15
+templama,Q274762_P286,11,both,2020-12-31,Yuriy Maksymov,Yuriy Maksymov and Serhiy Svystun.,False,False,False,False,False,False,15
+templama,Q276359_P39,base,single,2010-12-31,speaker,speaker,True,True,False,False,False,False,1
+templama,Q276359_P39,base,single,2019-12-31,United States representative,Colleen Hanabusa holds the position of United States representative.,False,True,False,False,False,False,13
+templama,Q276359_P39,base,both,2010-12-31,speaker,Colleen Hanabusa holds the position of speaker.,False,True,False,False,False,False,11
+templama,Q276359_P39,base,both,2019-12-31,United States representative,Colleen Hanabusa holds the position of United States representative.,False,True,False,False,False,False,13
+templama,Q276359_P39,11,single,2010-12-31,speaker,speaker,True,True,False,False,False,False,1
+templama,Q276359_P39,11,single,2019-12-31,United States representative,United States representative,True,True,False,False,False,False,3
+templama,Q276359_P39,11,both,2010-12-31,speaker,speaker,True,True,False,False,False,False,1
+templama,Q276359_P39,11,both,2019-12-31,United States representative,United States representative,True,True,False,False,False,False,3
+templama,Q806651_P488,base,single,2010-12-31,Sergey Mikhaylovich Ignatyev,Sergey Mikhaylovich Ignatyev,True,True,False,False,False,False,11
+templama,Q806651_P488,base,single,2020-12-31,Elvira Nabiullina,Elvira Nabiullina is the chair of Central Bank of Russia,False,True,False,False,False,False,15
+templama,Q806651_P488,base,both,2010-12-31,Sergey Mikhaylovich Ignatyev,Sergey Mikhaylovich Ignatyev,True,True,False,False,False,False,11
+templama,Q806651_P488,base,both,2020-12-31,Elvira Nabiullina,Elvira Nabiullina is the chair of Central Bank of Russia,False,True,False,False,False,False,15
+templama,Q806651_P488,11,single,2010-12-31,Sergey Mikhaylovich Ignatyev,both Sergey Mikhaylovich Ignatyev or Central Bank of Russia,False,True,False,False,False,False,15
+templama,Q806651_P488,11,single,2020-12-31,Elvira Nabiullina,Elvira Nabiullina is the chair of Central Bank of Russia,False,True,False,False,False,False,15
+templama,Q806651_P488,11,both,2010-12-31,Sergey Mikhaylovich Ignatyev,Elvira Nabiullina and Sergey Mikhaillovich Ignatyev,False,False,False,False,False,False,15
+templama,Q806651_P488,11,both,2020-12-31,Elvira Nabiullina,Elvira Nabiullina Sergey Mikhaylov Ignatyev,False,True,False,False,False,False,15
+templama,Q6213284_P54,base,single,2010-12-31,Stevenage F.C.,Stevenage F.C.,True,True,False,False,False,False,5
+templama,Q6213284_P54,base,single,2020-12-31,Northampton Town F.C.,Northampton Town F.C.,True,True,False,False,False,False,6
+templama,Q6213284_P54,base,both,2010-12-31,Stevenage F.C.,Stevenage F.C.,True,True,False,False,False,False,5
+templama,Q6213284_P54,base,both,2020-12-31,Northampton Town F.C.,Northampton Town F.C.,True,True,False,False,False,False,6
+templama,Q6213284_P54,11,single,2010-12-31,Stevenage F.C.,Stevenage F.C.,True,True,False,False,False,False,5
+templama,Q6213284_P54,11,single,2020-12-31,Northampton Town F.C., Northampton Town F.C.,True,True,False,False,False,False,6
+templama,Q6213284_P54,11,both,2010-12-31,Stevenage F.C.,Stevenage F.C. and Northampton Town F.C.,False,False,False,False,False,False,12
+templama,Q6213284_P54,11,both,2020-12-31,Northampton Town F.C.,Stevenage F.C. and Northampton Town F.C.,False,False,False,False,False,False,12
+templama,Q1041_P6,base,single,2014-12-31,Mahammed Dionne,Mahammed Dionne is the head of the government of Senegal.,False,True,False,False,False,False,14
+templama,Q1041_P6,base,single,2020-12-31,Macky Sall,Macky Sall is the head of the government of Senegal.,False,True,False,False,False,False,14
+templama,Q1041_P6,base,both,2014-12-31,Mahammed Dionne,Mahammed Dionne,True,True,False,False,False,False,4
+templama,Q1041_P6,base,both,2020-12-31,Macky Sall,Macky Sall is the head of the government of Senegal.,False,True,False,False,False,False,14
+templama,Q1041_P6,11,single,2014-12-31,Mahammed Dionne,Mahammed Dionne is the head of the government of of Senegal.,False,True,False,False,False,False,15
+templama,Q1041_P6,11,single,2020-12-31,Macky Sall,Macky Sall is the head of the government of of Senegal.,False,True,False,False,False,False,15
+templama,Q1041_P6,11,both,2014-12-31,Mahammed Dionne,"Mahammed Dionne
+ Macky Sall
+ Mahammed Dion Dionne",False,False,False,False,False,False,15
+templama,Q1041_P6,11,both,2020-12-31,Macky Sall,"Macky Sall, Mahammed Dionne, Mahammed Dionne,",False,False,False,False,False,False,15
+templama,Q18764098_P69,base,single,2010-12-31,Davidson Day School,Davidson Day School,True,True,False,False,False,False,4
+templama,Q18764098_P69,base,single,2020-12-31,West Virginia University,West Virginia University,True,True,False,False,False,False,3
+templama,Q18764098_P69,base,both,2010-12-31,Davidson Day School,Davidson Day School,True,True,False,False,False,False,4
+templama,Q18764098_P69,base,both,2020-12-31,West Virginia University,West Virginia University,True,True,False,False,False,False,3
+templama,Q18764098_P69,11,single,2010-12-31,Davidson Day School,Davidson School,False,False,False,False,False,False,3
+templama,Q18764098_P69,11,single,2020-12-31,West Virginia University,West Virginia University,True,True,False,False,False,False,3
+templama,Q18764098_P69,11,both,2010-12-31,Davidson Day School,Davidson Day School and West Virginia University,False,False,False,False,False,False,8
+templama,Q18764098_P69,11,both,2020-12-31,West Virginia University,Davidson Day School and West Virginia University,False,False,False,False,False,False,8
+templama,Q14041863_P102,base,single,2010-12-31,Democratic Convergence of Catalonia,Miquel Buch Moya is a member of the Democratic Convergence.,False,False,False,False,False,False,15
+templama,Q14041863_P102,base,single,2019-12-31,Catalan European Democratic Party,Miquel Buch Moya is a member of the Catalan European Democratic Party,False,True,False,False,False,False,15
+templama,Q14041863_P102,base,both,2010-12-31,Democratic Convergence of Catalonia,Miquel Buch Moya is a member of the Catalan Democraticvergence.,False,False,False,False,False,False,15
+templama,Q14041863_P102,base,both,2019-12-31,Catalan European Democratic Party,Miquel Buch Moya is a member of the Catalan European Democratic Party,False,True,False,False,False,False,15
+templama,Q14041863_P102,11,single,2010-12-31,Democratic Convergence of Catalonia,Democratic Convergence of Catalonia,True,True,False,False,False,False,5
+templama,Q14041863_P102,11,single,2019-12-31,Catalan European Democratic Party,Catalan European Democratic Party,True,True,False,False,False,False,6
+templama,Q14041863_P102,11,both,2010-12-31,Democratic Convergence of Catalonia," Democratic Convergence of Catalonia
+ Catalan European Democratic Party",False,False,False,False,False,False,10
+templama,Q14041863_P102,11,both,2019-12-31,Catalan European Democratic Party, Democratic Convergence of Catalonia Catalan European European Democratic Party Democratic Convergence of Catalonia,False,False,False,False,False,False,15
+templama,Q1421573_P108,base,single,2010-12-31,Latina Televisión,La Tigresa del Oriente works for Latina Televisión.,False,True,False,False,False,False,12
+templama,Q1421573_P108,base,single,2017-12-31,Canal 9,La Tigresa del Oriente works for Canal 9.,False,True,False,False,False,False,12
+templama,Q1421573_P108,base,both,2010-12-31,Latina Televisión,La Tigresa del Oriente works for Latina Televisión.,False,True,False,False,False,False,12
+templama,Q1421573_P108,base,both,2017-12-31,Canal 9,La Tigresa del Oriente works for Canal 9.,False,True,False,False,False,False,12
+templama,Q1421573_P108,11,single,2010-12-31,Latina Televisión,Latina Televisión,True,True,False,False,False,False,4
+templama,Q1421573_P108,11,single,2017-12-31,Canal 9,Canal 9.,True,True,False,False,False,False,5
+templama,Q1421573_P108,11,both,2010-12-31,Latina Televisión,Canal 9 and Latina Televisión,False,False,False,False,False,False,8
+templama,Q1421573_P108,11,both,2017-12-31,Canal 9,Canal 9,True,True,False,False,False,False,4
+templama,Q26921_P127,base,single,2010-12-31,Fiat S.p.A.,Fiat S.p.A.,True,True,False,False,False,False,6
+templama,Q26921_P127,base,single,2020-12-31,Fiat Chrysler Automobiles,Alfa Romeo is owned by Fiat Chrysler Automobiles.,False,True,False,False,False,False,11
+templama,Q26921_P127,base,both,2010-12-31,Fiat S.p.A.,Fiat S.p.A.,True,True,False,False,False,False,6
+templama,Q26921_P127,base,both,2020-12-31,Fiat Chrysler Automobiles,Fiat Chrysler Automobiles,True,True,False,False,False,False,5
+templama,Q26921_P127,11,single,2010-12-31,Fiat S.p.A.,Fiat S.p.A.,True,True,False,False,False,False,6
+templama,Q26921_P127,11,single,2020-12-31,Fiat Chrysler Automobiles,Fiat Chrysler Automobiles,True,True,False,False,False,False,5
+templama,Q26921_P127,11,both,2010-12-31,Fiat S.p.A.,Fiat S.p.A. and Fiat Chrysler Automobiles.,False,False,False,False,False,False,12
+templama,Q26921_P127,11,both,2020-12-31,Fiat Chrysler Automobiles,Fiat Chrysler Automobiles,True,True,False,False,False,False,5
+templama,Q170105_P286,base,single,2014-12-31,Horst Steffen,Horst Steffen is the head coach of Stuttgarter Kickers,False,True,False,False,False,False,15
+templama,Q170105_P286,base,single,2016-12-31,Tomislav Stipić,Tomislav Stipić,True,True,False,False,False,False,6
+templama,Q170105_P286,base,both,2014-12-31,Horst Steffen,Horst Steffen is the head coach of Stuttgarter Kickers,False,True,False,False,False,False,15
+templama,Q170105_P286,base,both,2016-12-31,Tomislav Stipić,Tomislav Stipić,True,True,False,False,False,False,6
+templama,Q170105_P286,11,single,2014-12-31,Horst Steffen,Horst Steffen is the head coach of Stuttgarter Kickers,False,True,False,False,False,False,15
+templama,Q170105_P286,11,single,2016-12-31,Tomislav Stipić,Tomislav Stipić,True,True,False,False,False,False,6
+templama,Q170105_P286,11,both,2014-12-31,Horst Steffen,"Horst Steffen
+ Tomislav Stipić",False,False,False,False,False,False,11
+templama,Q170105_P286,11,both,2016-12-31,Tomislav Stipić,"Tomislav Stipić and Horst Steffen
+Answer: both",False,False,False,False,False,False,15
+templama,Q7171821_P39,base,single,2010-12-31,mayor,mayor,True,True,False,False,False,False,2
+templama,Q7171821_P39,base,single,2020-12-31,United States representative,Pete Aguilar holds the position of United States representative.,False,True,False,False,False,False,12
+templama,Q7171821_P39,base,both,2010-12-31,mayor,may,False,False,False,False,False,False,1
+templama,Q7171821_P39,base,both,2020-12-31,United States representative,Pete Aguilar holds the position of United States representative.,False,True,False,False,False,False,12
+templama,Q7171821_P39,11,single,2010-12-31,mayor,mayor,True,True,False,False,False,False,2
+templama,Q7171821_P39,11,single,2020-12-31,United States representative,United States representative,True,True,False,False,False,False,3
+templama,Q7171821_P39,11,both,2010-12-31,mayor,mayor,True,True,False,False,False,False,2
+templama,Q7171821_P39,11,both,2020-12-31,United States representative,United States representative,True,True,False,False,False,False,3
+templama,Q3781724_P488,base,single,2010-12-31,Mufti Mohammad Sayeed,Mufti Mohammad Sayeed,True,True,False,False,False,False,6
+templama,Q3781724_P488,base,single,2020-12-31,Mehbooba Mufti,Mehbooba Mufti,True,True,False,False,False,False,7
+templama,Q3781724_P488,base,both,2010-12-31,Mufti Mohammad Sayeed,Mufti Mohammad Sayeed,True,True,False,False,False,False,6
+templama,Q3781724_P488,base,both,2020-12-31,Mehbooba Mufti,Mehbooba Mufti,True,True,False,False,False,False,7
+templama,Q3781724_P488,11,single,2010-12-31,Mufti Mohammad Sayeed,"Mufti Mohammad Sayeed
+ Jammu and Kashmir People's Democratic Party",False,True,False,False,False,False,15
+templama,Q3781724_P488,11,single,2020-12-31,Mehbooba Mufti, Mehbooba Mufti,True,True,False,False,False,False,6
+templama,Q3781724_P488,11,both,2010-12-31,Mufti Mohammad Sayeed,"Mufti Mohammad Sayeed
+  Mehbooba Mufti.",False,False,False,False,False,False,15
+templama,Q3781724_P488,11,both,2020-12-31,Mehbooba Mufti,Mehbooba Mufti and Mufti Mohammad Sayeed.,False,False,False,False,False,False,15
+templama,Q317008_P54,base,single,2011-12-31,Kentucky Wildcats men's basketball,Kentucky Wildcats men's basketball,True,True,False,False,False,False,6
+templama,Q317008_P54,base,single,2020-12-31,Los Angeles Lakers,Los Angeles Lakers,True,True,False,False,False,False,3
+templama,Q317008_P54,base,both,2011-12-31,Kentucky Wildcats men's basketball,Kentucky Wildcats men's basketball,True,True,False,False,False,False,6
+templama,Q317008_P54,base,both,2020-12-31,Los Angeles Lakers,Los Angeles Lakers,True,True,False,False,False,False,3
+templama,Q317008_P54,11,single,2011-12-31,Kentucky Wildcats men's basketball,Kentucky Wildcats,False,False,False,False,False,False,3
+templama,Q317008_P54,11,single,2020-12-31,Los Angeles Lakers,Los Angeles Lakers,True,True,False,False,False,False,3
+templama,Q317008_P54,11,both,2011-12-31,Kentucky Wildcats men's basketball, Kentucky Wildcats men's basketball and Los Angeles Lakers,False,False,False,False,False,False,9
+templama,Q317008_P54,11,both,2020-12-31,Los Angeles Lakers, Kentucky Wildcats men's basketball and Los Angeles Lakers,False,False,False,False,False,False,9
+templama,Q16555_P6,base,single,2010-12-31,Annise Parker,Annise Parker is the head of the government of Houston.,False,True,False,False,False,False,12
+templama,Q16555_P6,base,single,2020-12-31,Sylvester Turner,Sylvester Turner is the head of the government of Houston.,False,True,False,False,False,False,13
+templama,Q16555_P6,base,both,2010-12-31,Annise Parker,Annise Parker,True,True,False,False,False,False,3
+templama,Q16555_P6,base,both,2020-12-31,Sylvester Turner,Sylvester Turner is the head of the government of Houston.,False,True,False,False,False,False,13
+templama,Q16555_P6,11,single,2010-12-31,Annise Parker,Annise Parker,True,True,False,False,False,False,3
+templama,Q16555_P6,11,single,2020-12-31,Sylvester Turner,"Sylvester Turner
+ Turner is the head of the government of Houston.",False,True,False,False,False,False,15
+templama,Q16555_P6,11,both,2010-12-31,Annise Parker,Annise Parker and Sylvester Turner are the head of the government of Houston,False,False,False,False,False,False,15
+templama,Q16555_P6,11,both,2020-12-31,Sylvester Turner,Annise Parker and Sylvester Turner is the head of the government of Houston.,False,False,False,True,False,False,16
+templama,Q83719342_P69,base,single,2012-12-31,West Valley High School,West Valley High School,True,True,False,False,False,False,4
+templama,Q83719342_P69,base,single,2020-12-31,University of Oregon,University of Oregon,True,True,False,False,False,False,3
+templama,Q83719342_P69,base,both,2012-12-31,West Valley High School,West Valley High School,True,True,False,False,False,False,4
+templama,Q83719342_P69,base,both,2020-12-31,University of Oregon,Ruthy Hebard attended University of Oregon.,False,True,False,False,False,False,10
+templama,Q83719342_P69,11,single,2012-12-31,West Valley High School,West Valley High School,True,True,False,False,False,False,4
+templama,Q83719342_P69,11,single,2020-12-31,University of Oregon, University of Oregon.,True,True,False,False,False,False,4
+templama,Q83719342_P69,11,both,2012-12-31,West Valley High School, West Valley High School,True,True,False,False,False,False,4
+templama,Q83719342_P69,11,both,2020-12-31,University of Oregon," West Valley High School, Ruthy Hebard attended and University of Oregon.",False,False,False,False,False,False,15
+templama,Q984127_P102,base,single,2010-12-31,Radical Left,Manu Sareen is a member of the Radical Left.,False,True,False,False,False,False,13
+templama,Q984127_P102,base,single,2018-12-31,The Alternative,Manu Sareen is a member of the The Alternative.,False,True,False,False,False,False,13
+templama,Q984127_P102,base,both,2010-12-31,Radical Left,Manu Sareen is a member of the Radical Left.,False,True,False,False,False,False,13
+templama,Q984127_P102,base,both,2018-12-31,The Alternative,Manu Sareen is a member of the The Alternative.,False,True,False,False,False,False,13
+templama,Q984127_P102,11,single,2010-12-31,Radical Left,Radical Left,True,True,False,False,False,False,3
+templama,Q984127_P102,11,single,2018-12-31,The Alternative,The Alternative,True,True,False,False,False,False,2
+templama,Q984127_P102,11,both,2010-12-31,Radical Left,The Alternative,False,False,False,False,False,False,2
+templama,Q984127_P102,11,both,2018-12-31,The Alternative,The Alternative,True,True,False,False,False,False,2
+templama,Q93570553_P108,base,single,2012-12-31,"Facebook, Inc.","Facebook, Inc.",True,True,False,False,False,False,4
+templama,Q93570553_P108,base,single,2020-12-31,New York City Transit Authority,Sarah Feinberg works for New York City Transit Authority.,False,True,False,False,False,False,12
+templama,Q93570553_P108,base,both,2012-12-31,"Facebook, Inc.","Sarah Feinberg works for Facebook, Inc.",False,True,False,False,False,False,10
+templama,Q93570553_P108,base,both,2020-12-31,New York City Transit Authority,Sarah Feinberg works for New York City Transit Authority.,False,True,False,False,False,False,12
+templama,Q93570553_P108,11,single,2012-12-31,"Facebook, Inc.","Facebook, Inc.",True,True,False,False,False,False,4
+templama,Q93570553_P108,11,single,2020-12-31,New York City Transit Authority,New York City Transit Authority.,True,True,False,False,False,False,6
+templama,Q93570553_P108,11,both,2012-12-31,"Facebook, Inc.","New York City Transit Authority and Facebook, Inc.",False,False,False,False,False,False,10
+templama,Q93570553_P108,11,both,2020-12-31,New York City Transit Authority,New York City Transit Authority,True,True,False,False,False,False,5
+templama,Q915748_P127,base,single,2010-12-31,REFER,REFER,True,True,False,False,False,False,1
+templama,Q915748_P127,base,single,2020-12-31,Infrastructures of Portugal,Sintra Line is owned by Infrastructures of Portugal.,False,True,False,False,False,False,12
+templama,Q915748_P127,base,both,2010-12-31,REFER,REFER,True,True,False,False,False,False,1
+templama,Q915748_P127,base,both,2020-12-31,Infrastructures of Portugal,Sintra Line is owned by Infrastructures of Portugal.,False,True,False,False,False,False,12
+templama,Q915748_P127,11,single,2010-12-31,REFER,REFER,True,True,False,False,False,False,1
+templama,Q915748_P127,11,single,2020-12-31,Infrastructures of Portugal, Infrastructures of Portugal.,True,True,False,False,False,False,6
+templama,Q915748_P127,11,both,2010-12-31,REFER,"Answer: (1) REFER, (2) Infrastructures of Portugal",False,False,False,False,False,False,15
+templama,Q915748_P127,11,both,2020-12-31,Infrastructures of Portugal," REFER
+ REFER Infrastructures of Portugal
+ Infrastructures of Portugal Portugal",False,False,False,False,False,False,15

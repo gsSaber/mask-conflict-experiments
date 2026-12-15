@@ -1,0 +1,7 @@
+# Install PyTorch 2.8.0 from the cu128 index first (docs/REPRODUCE.md).
+transformers==4.57.1
+tokenizers==0.22.2
+numpy==2.5.5
+safetensors==0.6.2
+huggingface-hub==0.36.0
+pyarrow==26.0.1

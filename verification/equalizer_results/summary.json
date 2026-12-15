@@ -1,0 +1,49 @@
+{
+  "theory": {
+    "classes": 4,
+    "weak_clue_accuracy": 0.75,
+    "view_reliabilities": [
+      0.95,
+      0.25
+    ],
+    "equalizer_reliability": 0.647455784713123,
+    "least_favourable_A_weight": 0.5677939781616044,
+    "equalizer_excess_A_B_nats": [
+      0.18204000305073345,
+      0.18204000305073345
+    ],
+    "weighted_lower_bound_nats": 0.18204000305073345,
+    "attainable_upper_bound_nats": 0.18204000305073345,
+    "numerical_primal_dual_gap_nats": 4.0541561100802643e-36,
+    "maximum_error_against_direct_enumeration_nats": 4.440892098500626e-16
+  },
+  "branches": {
+    "shared": {
+      "seeds": 5,
+      "A_mean": 0.18201082831227922,
+      "B_mean": 0.18208592479585334,
+      "worst_mean": 0.18208592479585334,
+      "worst_min": 0.18205703351165597,
+      "worst_max": 0.18210462333613592,
+      "both_below_0.10": 0
+    },
+    "position": {
+      "seeds": 5,
+      "A_mean": 0.18200905508738446,
+      "B_mean": 0.18207016685906216,
+      "worst_mean": 0.18207016685906216,
+      "worst_min": 0.1820325840252875,
+      "worst_max": 0.1820941893360034,
+      "both_below_0.10": 0
+    },
+    "semantic": {
+      "seeds": 5,
+      "A_mean": 9.5774757732584e-06,
+      "B_mean": 3.73730661789637e-05,
+      "worst_mean": 3.73730661789637e-05,
+      "worst_min": 1.6081407045937914e-05,
+      "worst_max": 6.551149518385917e-05,
+      "both_below_0.10": 5
+    }
+  }
+}

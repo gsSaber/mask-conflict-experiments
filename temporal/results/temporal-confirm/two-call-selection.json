@@ -1,0 +1,8 @@
+{
+  "dev_scores": {
+    "swap_documents": 0.20952380952380953,
+    "swap_options": 0.2857142857142857
+  },
+  "action": "swap_options",
+  "protocol_sha256": "b8a83f9398721c0c71585403bb1969c60d8950a93f3cb1a5523aa56c3c94ccc3"
+}

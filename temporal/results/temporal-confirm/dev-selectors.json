@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "base": {
+      "both_valid": 0.48928571428571427,
+      "both_native_correct": 0.4357142857142857,
+      "single_pair": 1.0,
+      "both_acc": 0.9,
+      "both_pair": 0.8
+    },
+    "11": {
+      "both_valid": 1.0,
+      "both_native_correct": 0.65,
+      "single_pair": 0.9428571428571428,
+      "both_acc": 0.6285714285714286,
+      "both_pair": 0.2571428571428571
+    },
+    "22": {
+      "both_valid": 1.0,
+      "both_native_correct": 0.5964285714285714,
+      "single_pair": 0.9714285714285714,
+      "both_acc": 0.7142857142857143,
+      "both_pair": 0.42857142857142855
+    },
+    "33": {
+      "both_valid": 1.0,
+      "both_native_correct": 0.5392857142857143,
+      "single_pair": 0.9714285714285714,
+      "both_acc": 0.6428571428571429,
+      "both_pair": 0.2857142857142857
+    }
+  },
+  "selected": {
+    "format": "11",
+    "native_answer": "11",
+    "single_record_pair": "base",
+    "mixed_one_date": "base",
+    "mixed_two_dates": "base"
+  },
+  "tie_order": [
+    "base",
+    "11",
+    "22",
+    "33"
+  ],
+  "development_data_sha256": "0a3f7d5eb91ff4d9e9c1e93bf50e28f5bca98c6b9639d2ec5ab3e6df24ebfa8a"
+}

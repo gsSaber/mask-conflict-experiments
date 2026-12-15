@@ -1,0 +1,26 @@
+{
+  "counts": {
+    "warm": 128,
+    "train": 192,
+    "diagnostic": 128,
+    "test": 256
+  },
+  "replacement_log": [
+    {
+      "split": "diagnostic",
+      "pair": 33,
+      "slot": 0,
+      "old": "Luigi Scevola",
+      "new": "Sean Clancy"
+    }
+  ],
+  "n_pages": 1408,
+  "excluded_prior_titles": 4040,
+  "document_sha256": "c80edf359e9608d4b580979dc7f212f8e7a0507d5a67bf8e85e6effee929ec59",
+  "agreement_counts": {
+    "warm": 32,
+    "train": 48,
+    "diagnostic": 32,
+    "test": 64
+  }
+}
