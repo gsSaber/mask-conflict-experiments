@@ -14,6 +14,7 @@ from .experiment import save_json, source_hash, train
 from .model import TinyDenoiser, branch_model, branch_with_roles
 
 
+# 对照模型只看初步估计和可见报告。两个视图等权时，统一把报告正确率设为 60%。
 def restricted_posterior(x, reliability=0.6):
     s = x[:, 2] - OFFSET
     # Exactly one other value is visible at position 4 or 6.
@@ -34,6 +35,7 @@ def oracle_analysis(population):
         risk = -(
             view.weight.double()[:, None] * view.posterior.double() * q.log()
         ).sum()
+        # 这里对假设的报告可信度求导。网络参数更新是否会造成干扰，另由 experiment.py 中的 probe 测试。
         grad = torch.autograd.grad(risk, reliability)[0]
         result[regime] = {
             "ce": float(risk.detach()),
@@ -46,6 +48,7 @@ def oracle_analysis(population):
 @torch.no_grad()
 def diagnose(model, population, device):
     x = population.views["A"].x
+    # 只交换两个身份标记，保持值与遮挡位置不变，以隔离来源身份对预测的影响。
     flipped = x.clone()
     flipped[x == EVIDENCE] = NUISANCE
     flipped[x == NUISANCE] = EVIDENCE

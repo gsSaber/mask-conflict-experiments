@@ -9,6 +9,8 @@ from .analysis import measure
 
 def main():
     A, B = (read(OUT / p / "pairs.json") for p in ("situated", "templama"))
+    # 这里比较 29 组 SituatedQA 和 48 组 TempLAMA。即便两组主体互不重复，主体也可能恰好是另一题的答案。
+    # 这里单独排除这些关联题做稳健性检验，主要结果仍使用完整测试集。
     cross = [
         (a["id"], b["id"])
         for a in A
@@ -36,6 +38,8 @@ def main():
         ids = [str(p["id"]) for p in ps if p["id"] not in drop]
         for s in STATES:
             d = read(panel / "scores" / f"{s}.json")
+            # 每个日期给单条记录时有两种选项顺序，给双条记录时再交叉两种记录顺序，因此每组共 2×(2+4) 次输入。
+            # 主指标先按正确答案对齐并平均同一日期下的候选概率，两个日期都超过 0.500001 才算配对成功。
             metrics = measure(d["rows"], d["signature"]["letters"])
             assert len(d["rows"]) == len(ps) * 12 and len(metrics) == len(ps)
             assert d["signature"]["weights"]["state"] == s and d["signature"][
@@ -64,6 +68,7 @@ def main():
         ) and not confirmation_inputs.intersection(new_inputs)
         confirmation_inputs.update(new_inputs)
 
+        # 下方变化量为三个微调终点的均值减去基础版。格式合规只看首词元是否为 A 或 B，双日期得分还要求内容正确。
         def delta(k):
             return float(
                 np.mean([scores[s][k] for s in STATES[1:]]) - scores["base"][k]

@@ -23,6 +23,7 @@ def require(condition, message):
         raise ValueError(message)
 
 
+# 按保存的排序恢复当时的文档和选项。本脚本针对早期测试集，不包含日期干预实验新增的 80 组。
 def render(pair, row, tokenizer):
     records = []
     for index in row["doc_order"]:
@@ -65,6 +66,7 @@ def verified_rows(panel, state, tokenizer, spec, adapter_hash):
     examples = []
     for row in archive["rows"]:
         seq = render(pairs[str(row["pair_id"])], row, tokenizer)
+        # 核对分词序列后再运行模型，排除提示模板或选项顺序变化造成的差异。
         digest = hashlib.sha256(json.dumps(seq, separators=(",", ":")).encode()).hexdigest()
         require(len(seq) == row["length"] and digest == row["input_sha256"], "Input drift")
         examples.append((seq, row))
@@ -87,6 +89,7 @@ def compare(model, examples, letters):
         hidden = model.model(
             tokens, attention_mask=valid[:, None, None, :], use_cache=False
         ).last_hidden_state
+        # Dream 的预测位置在答案掩码之前，批次里的每行都要用自己的有效长度定位。
         selected = hidden[torch.arange(len(rows), device="mps"), lengths - 2]
         logits = model.lm_head(selected).float()
         require(torch.isfinite(logits).all().item(), "Non-finite logits")

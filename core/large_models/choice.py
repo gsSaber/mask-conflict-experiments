@@ -64,6 +64,7 @@ def summarize_delta(after, before):
     }
 
 
+# 选择损失的补充检验。沿用原来 120 道题求方向，另用 256 道新题评估选择能力，不用新题调参数。
 def choice_probe(run, weights, name, device="cuda"):
     out = run / "choice" / name
     out.mkdir(parents=True, exist_ok=False)
@@ -94,6 +95,7 @@ def measure(m, tk, name, out, probe, tests, readout):
     m.eval()
     m.requires_grad_(False)
     last = m.config.num_hidden_layers - 1
+    # 无论基础版还是微调版，都只让最后一层原始注意力矩阵参与求导。冻结适配器以保持比较范围一致。
     params = [
         p
         for n, p in m.named_parameters()
@@ -126,12 +128,14 @@ def measure(m, tk, name, out, probe, tests, readout):
             labels = torch.tensor([r["label"] for r in rs], device=m.device)
             targets = candidates.gather(1, labels[:, None]).squeeze(1)
             options = logits.gather(1, candidates)
+            # lf 在整个词表中寻找正确答案，lc 只在 no 和 yes 中比较。两者使用同一道题、同一次前向和相同标签。
             lf = F.cross_entropy(logits, targets, reduction="sum") / len(probe)
             lc = F.cross_entropy(options, labels, reduction="sum") / len(probe)
             check = condition == "A" and offset == 0
             af = torch.autograd.grad(lf, params, retain_graph=True)
             ac = torch.autograd.grad(lc, params, retain_graph=check)
             if check:
+                # 两者之差是合法答案总概率的负对数。首批单独求导，核对选择梯度与格式梯度之和。
                 ls = (
                     torch.logsumexp(logits, -1) - torch.logsumexp(options, -1)
                 ).sum() / len(probe)
@@ -153,6 +157,7 @@ def measure(m, tk, name, out, probe, tests, readout):
         "norms": {v: {k: norm(g) for k, g in t.items()} for v, t in grads.items()},
         "pairs": {},
     }
+    # A 对 B 改变支持证据，A 对 C 保留证据但改遮别处。比较选择梯度与全梯度的方向，检查格式项是否掩盖差异。
     for v in ("B", "C"):
         ga, gb = grads["A"], grads[v]
         components = {
@@ -180,6 +185,7 @@ def measure(m, tk, name, out, probe, tests, readout):
         ]:
             n = norm(g)
             assert n > 0 and math.isfinite(n)
+            # 这里沿二选一损失的梯度更新。0.002 是追加的小步长检查，用来判断较大位移是否让优化本侧也变差。
             for radius in (0.02, 0.1, 0.002):
                 row = {"source": source, "radius": radius}
                 raw = {}
@@ -196,6 +202,7 @@ def measure(m, tk, name, out, probe, tests, readout):
                     row[label] = summarize_delta(after, before)
                     row[label + "_actual_norm"] = actual
                     raw[label] = after
+                # 逐题取下降与上升两步的半差。只有本侧改善、另一侧恶化且在两种措辞下可重复，才支持稳定干扰。
                 row["central_choice_ce"] = {
                     str(s): {
                         v: summary(

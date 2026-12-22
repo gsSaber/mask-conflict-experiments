@@ -13,6 +13,7 @@ from .evaluate import evaluate
 from .runtime import load, save
 
 
+# Dream 的随机掩码训练。合并两种特殊词元登记方式，避免误遮聊天模板中的边界标记。
 def special_ids(tk):
     return sorted(
         set(tk.all_special_ids)
@@ -24,6 +25,7 @@ def corrupt(r, tk, rng):
     clean = np.asarray(r["variants"][0]["clean"])
     eligible = ~np.isin(clean, special_ids(tk) + [151666])
     eligible[0] = False
+    # 同一道题先抽一个遮挡率，再独立生成两份遮挡。这里可能遮住问题和答案等普通词元，与评估时固定的 A/B 不同。
     t = float(rng.uniform(0.001, 1))
     picked = (rng.random((2, len(clean))) < t) & eligible
     noisy = np.broadcast_to(clean, picked.shape).copy()
@@ -39,6 +41,7 @@ def objective(m, tk, r, rng):
     h = m.model(x, use_cache=False).last_hidden_state[:, :-1]
     if sel.any():
         logits = m.get_output_embeddings()(h[sel]).float()
+        # 将两份输入上所有被遮词元的损失相加，再除以预期掩码数 2nt，避免高遮挡率天然占更大权重。
         loss = F.cross_entropy(logits, y[sel], reduction="sum") / (2 * n * t)
     else:
         loss = h.sum() * 0
@@ -46,6 +49,7 @@ def objective(m, tk, r, rng):
 
 
 @torch.no_grad()
+# 各训练阶段使用相同的验证掩码，减少随机遮挡带来的评估波动。该指标衡量整体补词能力。
 def denoising(m, tk, rs):
     rng = np.random.default_rng(991127)
     values = [float(objective(m, tk, r, rng)[0]) for r in rs]
@@ -63,6 +67,7 @@ def train(run, weights, seed):
         gradient_checkpointing_kwargs={"use_reentrant": False}
     )
     d = json.loads((run / "data.json").read_text())
+    # 用两种措辞和两个视图的平均二选一损失选版本。初始模型也可入选，验证结果无需借助确认集。
     score = lambda v: (
         sum(v[s][k]["candidate_ce"]["mean"] for s in ("0", "1") for k in ("A", "B")) / 4
     )
@@ -105,6 +110,7 @@ def train(run, weights, seed):
         losses = []
         counts = []
         rates = []
+        # 每步抽两条训练记录，每条有两份遮挡。分两次反向传播各计一半，再统一更新适配器。
         for idx in chosen[step - 1]:
             loss, n, t = objective(m, tk, d["train"][int(idx)], rng)
             (loss / 2).backward()
@@ -179,6 +185,8 @@ def train(run, weights, seed):
     print("FINISHED", seed, flush=True)
 
 
+# 先固定三个种子的训练终点与验证集选择，再在独立确认集上同基础版比较。
+# 整体去噪损失下降不保证能选对 yes/no，需另查选择准确率与选择损失。
 def confirm(run, weights):
     runs = [run / f"random-{seed}" for seed in (11, 22, 33)]
     assert all((r / "completed.json").exists() for r in runs)

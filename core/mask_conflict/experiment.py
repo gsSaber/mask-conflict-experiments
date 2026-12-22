@@ -16,6 +16,7 @@ from .data import Population, combine
 from .model import TinyDenoiser, branch_model
 
 
+# 计算精确总体损失。先对每种输入的四个可能答案求期望，再按输入出现概率求和。
 def loss(model, view):
     logp = model(view.x).log_softmax(-1)
     return -(view.weight[:, None] * view.posterior * logp).sum()
@@ -29,6 +30,7 @@ def evaluate(model, views):
         logp = model(view.x).detach().cpu().double().log_softmax(-1)
         q, w = view.posterior.cpu().double(), view.weight.cpu().double()
         ce = float(-(w[:, None] * q * logp).sum())
+        # 交叉熵减去真实条件熵就是超额损失。这样扣除了两种视图本身的信息量差异。
         entropy = view.entropy
         prediction = logp.argmax(-1)
         accuracy = float((w * q.gather(1, prediction[:, None]).squeeze(1)).sum())
@@ -60,6 +62,7 @@ def probe(model, views, epsilons=(0.01, 0.03, 0.1)):
     """Exact gradient directions, matched parameter displacement, symmetric checks."""
     base = parameters_to_vector(model.parameters()).detach().clone()
     before = evaluate(model, views)
+    # 分别计算两边在同一模型上的梯度。内积只给出一阶预测，实际干扰要看后面的损失变化。
     ga, gb = gradient(model, views["A"]), gradient(model, views["B"])
     na, nb = math.sqrt(dot(ga, ga)), math.sqrt(dot(gb, gb))
     inner = dot(ga, gb)
@@ -83,6 +86,7 @@ def probe(model, views, epsilons=(0.01, 0.03, 0.1)):
             norm = math.sqrt(dot(g, g))
             if norm < 1e-10:
                 continue
+            # 把方向归一化，让不同方向在同一 epsilon 下移动相同距离，避免梯度大小混淆比较。
             direction = g / norm
             for epsilon in epsilons:
                 row = {
@@ -90,6 +94,7 @@ def probe(model, views, epsilons=(0.01, 0.03, 0.1)):
                     "epsilon": epsilon,
                     "source_gradient_norm": norm,
                 }
+                # 每次从 base 出发同时测 A 和 B。下降步使自身受益而另一侧受损，才算该方向出现干扰。
                 for sign, label in ((-1, "descent"), (1, "ascent")):
                     with torch.no_grad():
                         vector_to_parameters(
@@ -104,6 +109,7 @@ def probe(model, views, epsilons=(0.01, 0.03, 0.1)):
                     }
                 for target, gt in (("A", ga), ("B", gb)):
                     predicted = -epsilon * dot(gt, g) / norm
+                    # 对称差分抵消正反移动共有的变化，用来复核下降步的符号。
                     symmetric = (
                         row["descent"]["delta_" + target]
                         - row["ascent"]["delta_" + target]
@@ -113,6 +119,7 @@ def probe(model, views, epsilons=(0.01, 0.03, 0.1)):
                 rows.append(row)
     finally:
         with torch.no_grad():
+            # 还原探测前的权重，后续训练不会继承试探性更新。
             vector_to_parameters(base, model.parameters())
         model.zero_grad(set_to_none=True)
     return {
@@ -194,6 +201,7 @@ def train(
             )
             for group in optimizer.param_groups:
                 group["lr"] = rate
+        # 精确训练每步遍历全部可见输入。mc 对照改为随机抽取 32 道配对题。
         batch = (
             population.sample_pairs(32, generator, device)
             if estimator == "mc"

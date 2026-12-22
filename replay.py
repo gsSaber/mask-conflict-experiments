@@ -31,6 +31,7 @@ def replay(work, numeric_only=False):
     for study in studies:
         shutil.copytree(HERE / study, work / study, ignore=ignore)
 
+    # 核心表格写入 core/artifacts，其他三组在临时副本内复算并核对，避免覆盖存档。
     def location(relative):
         root = work if Path(relative).parts[0] in studies else HERE
         return root / relative
@@ -44,6 +45,7 @@ def replay(work, numeric_only=False):
             env={**os.environ, "MPLBACKEND": "Agg"},
         )
 
+    # 各研究保留各自版本的同名模块，子进程以对应目录为起点，避免复用另一组的实现。
     run("core", "-m", "analysis.reproduce")
     run(
         "core", "-m", "mask_conflict.marker_ablation", "--summarize", "evidence/marker-ablation.csv"
@@ -58,6 +60,7 @@ def replay(work, numeric_only=False):
     if exact != json.loads((HERE / "checks" / "reference_minimax.json").read_text()):
         raise ValueError("Analytic minimax result differs from reference_minimax.json")
     run("verification", "replay_equalizer.py")
+    # 从匿名分数复算报告任务的单步损失变化和双日期配对统计，无需加载 Dream 权重。
     run("verification", "replay/replay.py")
     for mod, *args in [
         ("analysis", "selectors"),
@@ -80,6 +83,7 @@ def replay(work, numeric_only=False):
         ("figure",),
     ]:
         run("interfaces", "-m", "interface_transfer." + mod, *args)
+    # 仅在显式选择数值模式时跳过两份与绘图环境有关的 PDF，所有数值检查照常执行。
     verified = 0
     for rel, expected in references.items():
         if numeric_only and rel.endswith(".pdf"):

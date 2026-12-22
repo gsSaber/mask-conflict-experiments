@@ -17,6 +17,7 @@ from .public_experiment import Cache
 from .public_model import Adapter, Denoiser
 
 
+# 双位置监督还需预测前文被遮住的词。从其他视图恢复额外训练标签，当前输入仍保留掩码。
 def second_targets(rows, mask):
     indices, labels = [], []
     for v in range(3):
@@ -34,6 +35,7 @@ def second_targets(rows, mask):
 
 
 def full_loss(ds, adapter, v, ids, secondary, supervise):
+    # 主实验只监督末词。下方对照把前文掩码也纳入损失，两种设置评估时都看末词。
     if not supervise:
         return F.cross_entropy(ds.forward(v, ids, adapter), ds.y[ids])
     model = ds.net
@@ -53,6 +55,8 @@ def fit(train, test, adapter, seed, steps, branch, both, secondary):
     rng = np.random.default_rng(8611 + seed)
     data = {}
     for i in range(steps + 1):
+        # 第 0 步是每个分支的自身起点。判断联合训练是否双赢，要分别比较 A、B 的终点与起点。
+        # 比较单练与联合训练的终点，可以衡量专门优化一侧的额外收益及代价。
         if i in {0, 40, steps}:
             data[str(i)] = test.evaluate(adapter, rows=i == steps)
             print(
@@ -66,9 +70,11 @@ def fit(train, test, adapter, seed, steps, branch, both, secondary):
             )
         if i == steps:
             break
+        # 同一随机种子让各分支在每一步抽到相同的 16 篇短文，A、B 也共用这些短文。
         ix = torch.tensor(rng.integers(train.n, size=16), device=train.device)
         opt.zero_grad(set_to_none=True)
         a, b = (full_loss(train, adapter, v, ix, secondary, both) for v in [0, 1])
+        # 单练去掉另一视图的梯度，保留视图仍占一半权重。C 仅供评估，不参与更新。
         loss = 0.5 * ((branch != "B_only") * a + (branch != "A_only") * b)
         loss.backward()
         opt.step()
@@ -84,6 +90,7 @@ def run(args):
     for k in args.kinds:
         parent = root / f"round3-{k}"
         old = json.loads((parent / "natural-data.json").read_text())
+        # 排除测单步方向和测效果用过的全部短文，再取 640 篇独立训练，避免把评估题拿来练习。
         used = {x["id"] for x in old["probe"] + old["test"]}
         t, mask = get_tokenizer(assets, k)
         rows = [
@@ -109,6 +116,7 @@ def run(args):
             torch.manual_seed(seed)
             init = Adapter().to(args.device)
             ret = {}
+            # 每个种子内，两个监督范围与三个更新目标交叉组合。六个分支从相同适配器初始化出发，分别训练 160 步。
             for both in (False, True):
                 for b in ("joint", "A_only", "B_only"):
                     name = f"{'both' if both else 'answer'}_{b}"

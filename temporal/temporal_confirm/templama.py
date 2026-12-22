@@ -20,6 +20,8 @@ def rank(*args):
     return hashlib.sha256(("|".join(("20261128", *args))).encode()).hexdigest()
 
 
+# 用 35 道开发题选好模型后，再用这里独立构造的 48 组 TempLAMA 双日期题评估。
+# 日期标签与筛选另有 80 组新题，两组结果的分母不同。
 def main():
     raw = OUT / "upstream/templama-test.json"
     grouped = collections.defaultdict(list)
@@ -56,6 +58,7 @@ def main():
             or any(" " + ent + " " in " " + x + " " for x in other)
         ):
             continue
+        # 同一主体和关系下，只取答案唯一的年份。将最早年份与答案已改变的最晚合格年份配对。
         single = sorted(
             (r for r in rows if len(r["answer"]) == 1 and r["query"] == q),
             key=lambda r: r["date"],
@@ -76,6 +79,7 @@ def main():
         if b is None:
             continue
         # Generic relation-specific record, assembled from released facts; no claim of archived press coverage.
+        # 12 月 31 日只是年度事实的统一日期写法。两份材料来自知识库，不能据此推断新闻发表时间。
         date = [r["date"] + "-12-31" for r in (a, b)]
         answers = [r["answer"][0]["name"] for r in (a, b)]
         docs = [
@@ -100,6 +104,7 @@ def main():
             docs=docs,
         )
         buckets[rel].append(item)
+    # 各类关系内固定排序，再轮流取题。同一主体只能入选一次，两个日期作为一组保留。
     queues = [
         iter(sorted(buckets[k], key=lambda p: rank(p["id"]))) for k in sorted(buckets)
     ]

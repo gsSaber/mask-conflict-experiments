@@ -19,11 +19,13 @@ def moments(a, b, group):
     n = a.shape[0] // group
     x = a.reshape(n, group, -1).mean(1)
     y = b.reshape(n, group, -1).mean(1)
+    # 矩阵第 i 行第 j 列是第 i 批 A 梯度与第 j 批 B 梯度的内积。对角线共享同一批题和答案。
     xy = (x @ y.T).double()
     diagonal = xy.diagonal()
     off = xy[~torch.eye(n, dtype=torch.bool)]
     av = x.mean(0).double()
     bv = y.mean(0).double()
+    # 用配对内积的均值减去两个平均梯度的内积，估计共享样本带来的相关噪声。
     pop = torch.dot(av, bv)
     return {
         "paired_mean": float(diagonal.mean()),
@@ -63,6 +65,7 @@ def run(args):
                     parameters_to_vector(torch.autograd.grad(l, ps)).detach().cpu()
                 )
             chunks.append(torch.stack(vectors))
+        # 将原有批次按组平均来模拟 32、128、512 三种批大小，各个统计量会复用同一批观测。
         result = {str(32 * k): moments(*chunks, k) for k in (1, 4, 16)}
         save_json(out / f"seed-{seed}.json", result)
         print(

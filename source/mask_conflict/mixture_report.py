@@ -12,6 +12,7 @@ from .data import Population
 from .mixture_prediction import CONDITIONS, ROOT, conditional_kl, exact_inputs
 
 
+# 混合可靠度实验的训练入口是 mixture_prediction.py。这里从保存的结果复算图表，区分理论预测和实际训练终点。
 def main():
     data = json.loads((ROOT / "results/mixture-prediction/summary.json").read_text())
     out = ROOT / "reports/mixture-prediction"
@@ -63,6 +64,8 @@ def main():
     population = Population(0.95)
     weights = [0.25 + i / 200 for i in range(101)]
     theory = {"A": [], "B": []}
+    # 左图的每个权重都用 A、B 各 32 种输入。横轴只改变 A 在总损失中的权重 w，B 的权重是 1−w。
+    # 若模型忽略来源，它会把报告的可靠度统一当成 0.95w + 0.25(1−w)。曲线表示由此多付出的损失。
     for weight in weights:
         for view, (_, truth, blind, context_weights) in exact_inputs(
             population, weight, 0.95
@@ -74,6 +77,7 @@ def main():
             weights, theory[view], color=color, lw=1.8, label=f"View {view}, prediction"
         )
         for weight, seeds in zip(w, fields, strict=True):
+            # 每个空心点是一次独立初始化训练 600 步的结果。横向微调只为避免五个点重叠。
             offsets = [-0.010, -0.005, 0, 0.005, 0.010]
             left.scatter(
                 [weight + a for a in offsets],
@@ -99,6 +103,9 @@ def main():
         xticks=w,
         title="Population risk at 600 steps",
     )
+    # 右图比较两次训练。A 的权重和可靠度从 (0.50, 0.95) 改成 (0.70, 0.75)，平均可靠度始终为 0.60。
+    # 把完全相同的输入对齐，计算两次预测分布的总变差距离。A 的真实分布应改变，B 的应保持不变。
+    # 原输入已包含来源标记。position 在报告值上标明先后，semantic 在同一位置标明可靠或随机。
     for i, b in enumerate(("shared", "position", "semantic")):
         for j, (view, color) in enumerate([("A", "#126782"), ("B", "#a54727")]):
             y = [v["TV"][b][view] for v in data["seeds"].values()]

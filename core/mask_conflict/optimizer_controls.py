@@ -19,6 +19,7 @@ from .text_experiment import datasets, evaluate, role_sensitivity
 def merge(a, b, surgery=False):
     inner = a @ b
     if surgery:
+        # PCGrad 只在两梯度内积为负时处理冲突。分别减去沿对方梯度的投影，再取平均。
         cut = inner.clamp_max(0.0)
         ga = a - cut / b.square().sum().clamp_min(1e-30) * b
         gb = b - cut / a.square().sum().clamp_min(1e-30) * a
@@ -47,6 +48,7 @@ def fit(model, batch, steps, views, scheme, device):
         )
         gradients = []
         for v in range(2):
+            # 错配对照把 B 的批次循环平移半个训练周期。每个视图见到的样本总量与内容保持不变。
             offset = (
                 (step + steps // 2) % steps if v and scheme == "independent" else step
             )
@@ -64,6 +66,7 @@ def fit(model, batch, steps, views, scheme, device):
             p.grad = update[index : index + n].view_as(p)
             index += n
         opt.step()
+        # 记录投影前内积为负的批次比例。它不直接表示测试集上出现干扰的比例。
         syncs.append((inner < 0).detach())
     synchronize(device)
     return {

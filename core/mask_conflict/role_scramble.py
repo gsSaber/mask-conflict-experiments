@@ -24,6 +24,7 @@ def scramble(x, rng):
     batch = out.reshape(-1, LENGTH)
     count = len(batch)
     device = batch.device
+    # 只将初步估计和可见报告替换成独立随机颜色，保留人名、问题、遮挡和布局。
     colors = torch.tensor(rng.integers(4, size=(count, 5)), device=device) + ID["red"]
     batch[:, 3] = colors[:, 0]
     reports = batch[:, 6:21:4] == ID["reports"]
@@ -37,6 +38,7 @@ def shortcut(batch):
     valid, source, _ = report_labels(x)
     values = x[:, 7:21:4]
     visible = (values != MASK) & valid
+    # 不读人名也能猜来源。颜色吻合时判定可见报告可信，否则判定隐藏报告可信。
     same = ((values == x[:, 3, None]) & visible).any(1)
     estimate = (visible == same[:, None]).long()
     return float(((estimate == source) & valid).sum() / valid.sum())
@@ -54,6 +56,7 @@ def train(m, h, scheme, data, noisy, steps):
             0.1 + 0.45 * (1 + math.cos(math.pi * i / max(1, steps - 1)))
         )
         opt.zero_grad(set_to_none=True)
+        # 主任务始终使用原题。只给辅助分类器使用打乱颜色的输入，以检验它是否依赖颜色一致性。
         y = m(x)
         _, aux = both_heads(m, h, z)
         valid, source, order = report_labels(z)

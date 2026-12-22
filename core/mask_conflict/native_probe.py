@@ -15,6 +15,7 @@ from .public_experiment import Cache
 from .public_model import Denoiser
 
 
+# 模板题以解析后验计分，短文以真实末词计分。将分批损失之和除以探测集总数，避免不足一批的尾部样本被高估。
 def gradients(net, probe, views, params):
     result = {}
     for v in views:
@@ -47,6 +48,7 @@ def measure(test, views):
     return values
 
 
+# 直接扰动最后一层注意力原矩阵，检查小步干扰是否也出现在 LoRA 以外。两种参数空间的步长不能直接比较。
 def perturb(net, probe, test, views):
     keys = (
         ["backbone.blocks.11.attn_qkv.weight", "backbone.blocks.11.attn_out.weight"]
@@ -61,6 +63,7 @@ def perturb(net, probe, test, views):
     for k, p in zip(keys, params, strict=True):
         net.w[k] = p
     base = [p.detach().clone() for p in params]
+    # 先记录测试题逐题损失，方向只从 probe 求得。A、B 的梯度夹角只是线索，实际影响要在 test 上测量。
     before = measure(test, views)
     groups = gradients(net, probe, views, params)
     result = {
@@ -72,6 +75,7 @@ def perturb(net, probe, test, views):
     groups["joint"] = (groups["A"] + groups["B"]) / 2
     try:
         for name, g in groups.items():
+            # 统一位移长度。正负两步均相对原权重 base 构造，不能在前一方向的结果上继续移动。
             unit = g / g.norm().clamp_min(1e-30)
             for radius in (0.005, 0.02):
                 row = {"source": name, "radius": radius}
@@ -92,6 +96,7 @@ def perturb(net, probe, test, views):
                         v: float(np.mean(losses[v] - before[v])) for v in before
                     }
                     if radius == 0.02 and label == "descent":
+                        # 保留逐题变化供配对抽样。差值为新损失减原损失，负数代表改善，正数代表恶化。
                         row["row_delta"] = {
                             v: (losses[v] - before[v]).tolist() for v in before
                         }
@@ -99,6 +104,7 @@ def perturb(net, probe, test, views):
                     v: (row["descent"][v] - row["ascent"][v]) / 2 for v in before
                 }
                 result["rows"].append(row)
+    # 测量结束后还原参数、关闭求导并清空梯度，避免影响后续任务。
     finally:
         with torch.no_grad():
             for p, b in zip(params, base, strict=True):

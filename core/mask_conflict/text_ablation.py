@@ -47,10 +47,13 @@ def role_blind(model, test):
     reports = x[:, :, 6:21:4] == ID["reports"]
     visible = torch.where(reports & values.ne(MASK), values - offset, 0).sum(dim=-1)
     match = visible[:, :, None] == torch.arange(len(COLORS))
+    # B 的随机报告不提供信息，因此可从 B 取出只依赖初步估计的分布。
     prior = test.posterior[1].cpu().double()
+    # 若不读姓名，等权混合的报告准确率为 (0.95 + 0.25) / 2 = 0.60。以此建立参照预测。
     blind = prior * torch.where(match, 0.60, 0.40 / 3).double()
     blind /= blind.sum(dim=-1, keepdim=True)
     correct = test.posterior.cpu().double()
+    # 这里比较参照预测与模型有多接近。下一行比较真实后验与参照预测，衡量忽略来源的代价。
     model_kl = (blind * (blind.log() - lps)).sum(-1).mean(-1)
     blind_excess = (correct * (correct.log() - blind.log())).sum(-1).mean(-1)
     return {
@@ -77,6 +80,7 @@ def run(args):
     for seed in args.seeds:
         base = load_model(src / f"informative-{seed}.pt", args.device)
         result = {}
+        # 两次均复制同一已训练模型，复用联合续训分支的数据流。仅改变哪边的损失参与参数更新。
         for v in "AB":
             model = copy.deepcopy(base)
             key = f"only_{v}"

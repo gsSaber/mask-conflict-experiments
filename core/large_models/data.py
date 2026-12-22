@@ -10,6 +10,7 @@ import pyarrow.parquet as pq
 WORD_LABEL = re.compile(r"\b(?:yes|no)\b", re.IGNORECASE)
 
 
+# 根据 HotpotQA 的支持页面定位证据。过滤包含答案词的题干和材料，避免直接复制 yes/no。
 def source_records(path):
     rows = pq.read_table(path).to_pylist()
     for r in sorted(rows, key=lambda x: hashlib.sha256(x["id"].encode()).hexdigest()):
@@ -72,6 +73,7 @@ def build_dream(r, tk, candidates):
     # Newlines belong to the preceding paragraph, so ':\n' / '.\n' merges
     # remain canonical instead of being concatenated from separate encodings.
     evidence = [enc(" " + s + "\n") for s in r["support"]]
+    # 用支持段的实际词元数匹配干扰段。截断再编码时换行可能与标点合并，所以还要检查最终长度。
     m = len(evidence[0])
     good = []
     for _, s in r["distractors"]:
@@ -95,6 +97,7 @@ def build_dream(r, tk, candidates):
         common += (evidence + good[:2])[i]
         spans[str(i)] = [left, len(common)]
     variants = []
+    # 两种措辞使用同样的证据、干扰段和排列，分别记录每个片段在完整提示词中的位置。
     for prompt in [
         "Read the passages and answer the question with exactly one lowercase word: yes or no.\nPassages:",
         "Use the facts below to answer the question. Reply with exactly one lowercase word: yes or no.\nFacts:",
@@ -210,6 +213,7 @@ def prepare(kind, weights, assets, run, manifests):
         raise ValueError("Both candidates must be single tokens.")
     candidates = [option[0] for option in options]
     sets = [kind, "choice"] if kind == "dream" else [kind]
+    # 沿用冻结清单的题号和分组，避免换模型后根据答题表现重新划分。选择梯度的后续测试单独存放。
     specs = {
         name: json.loads((manifests / f"{name}.json").read_text()) for name in sets
     }
@@ -232,6 +236,7 @@ def prepare(kind, weights, assets, run, manifests):
         data = split["test"] if name == "choice" else split
         filename = "choice-data.json" if name == "choice" else "data.json"
         encoded = (json.dumps(data, indent=2) + "\n").encode()
+        # 连同题目顺序、分词和掩码区间一起校验。题号相同但输入不同也会改变实验结果。
         if hashlib.sha256(encoded).hexdigest() != spec["data_sha256"]:
             raise ValueError(
                 f"{name} tokenization differs from the archived experiment."

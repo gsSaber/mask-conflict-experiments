@@ -26,6 +26,7 @@ def enc(tk, text):
     return tk.encode(text, add_special_tokens=False).ids
 
 
+# HotpotQA 的小模型对照。仅取两个支持句来自不同页面的判断题，排除问题或材料中直接出现 yes/no 的情况。
 def annotation(path):
     rows = pq.read_table(path).to_pylist()
     rows = sorted(rows, key=lambda x: hashlib.sha256(x["id"].encode()).hexdigest())
@@ -81,6 +82,7 @@ def token_row(r, tk, mask, start):
     bos = [start]
     separate = enc(tk, "\n")
     arr = [enc(tk, " " + s) for s in r["sentences"]]
+    # 以第一条支持句的词元数为准，两个干扰片段都截成这个长度，避免遮挡量随证据条件变化。
     count = len(arr[0])
     if (
         not 8 <= count <= 40
@@ -111,6 +113,7 @@ def token_row(r, tk, mask, start):
     x = x + [mask]
     ix = dict(pos)
     views = []
+    # A、C 各遮一个干扰片段，B 遮第一条支持句。三者都隐藏答案，且共享其余文本和排列。
     for v in (2, 0, 3):
         out = x.copy()
         out[ix[v] : ix[v] + count] = [mask] * count
@@ -131,9 +134,11 @@ def build(path, tokens):
     ok = []
     for row in annotation(path):
         vectors = {k: token_row(row, *token) for k, token in tokens.items()}
+        # 只保留所有分词器都能构造的题，减少模型间因样本不同产生的差异。
         if all(v is not None for v in vectors.values()):
             ok.append(vectors)
     out = {"probe": [], "test": []}
+    # 跨探测和测试集合登记已选的支持页面，阻止同页内容重复使用。随后按较少的答案类别截齐样本数。
     used_titles = set()
     per_class = min(
         sum(next(iter(r.values()))["y_class"] == c for r in ok) for c in (0, 1)
@@ -225,6 +230,7 @@ def run(args):
             "parameters": net.count,
             "weights_sha256": digest(trained),
         }
+        # 先记录完整词表结果，再限制为 no 和 yes。这里的单步实验优化二选一损失，不能直接与全词表损失比较大小。
         for ds in (probe, test):
             select_candidates(ds)
         a["candidate"] = test.evaluate(rows=True)
@@ -291,6 +297,7 @@ def run(args):
     save_json(out / "completed.json", {"wall_seconds": time.monotonic() - start})
 
 
+# 复制填空的补充检查。按 Qwen 分词重新筛掉不符合条件的短文，子集与原样本不同，不能直接据此排名。
 def qwen_copy(line, rid, tk, mask, lineno):
     text = json.loads(line)["text"].strip()
     m = re.search(r" ([A-Za-z]+)$", text)

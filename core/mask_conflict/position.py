@@ -39,6 +39,7 @@ class RotaryBlock(Block):
         b, n, d = x.shape
         qkv = self.qkv(self.norm1(x)).reshape(b, n, 3, self.heads, d // self.heads)
         q, k, v = qkv.permute(2, 0, 3, 1, 4).unbind(0)
+        # RoPE 在计算注意力前按位置旋转查询和键，以相对距离影响注意力分数。
         q, k = self.rotate(q), self.rotate(k)
         if self.fused:
             a = F.scaled_dot_product_attention(q, k, v)
@@ -107,6 +108,7 @@ def run(args):
     for seed in args.seeds:
         torch.manual_seed(seed)
         base = TinyDenoiser()
+        # 三组共享非位置参数的初值。abs02 将绝对位置嵌入放大十倍，rope 改用旋转位置编码。
         for kind in ("abs002", "abs02", "rope"):
             model = RotaryToy(base) if kind == "rope" else copy.deepcopy(base)
             if kind == "abs02":

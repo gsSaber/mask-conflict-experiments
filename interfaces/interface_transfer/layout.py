@@ -8,6 +8,8 @@ from .analysis import interval
 TAU = math.log((0.5 + 1e-6) / (0.5 - 1e-6))
 
 
+# 固定排列下的探索性分析。z0、z1 分别表示在旧日期和新日期下，旧答案相对新答案的对数几率。
+# g 衡量日期变化让模型转向新答案的幅度，b 衡量对某个答案的固定偏好。即使方向正确，也可能不足以改变首选答案。
 def split(z0, z1):
     g = (z0 - z1) / 2
     b = (z0 + z1) / 2
@@ -23,6 +25,7 @@ def layout_scores(rows, offset):
             continue
         key = (tuple(row["option_order"]), tuple(row["doc_order"]))
         L = row["logits"][0] - row["logits"][1]
+        # 选项会互换位置。先将差值统一为旧答案减新答案，避免把 A 或 B 的位置偏好误读成日期偏好。
         sign = 1 if key[0][0] == 0 else -1
         cells[str(row["pair_id"])].setdefault(key, {})[row["target_date_index"]] = (
             sign * L,
@@ -50,6 +53,7 @@ def main():
             for s in STATES:
                 offset = 0.0
                 if name == "dream":
+                    # 仅用开发题估计固定的字母偏好，在两套测试题上重复使用该偏移量。测试题的正确答案不参与拟合。
                     dev = read(ROOT / "results/temporal-pilot/scores" / f"{s}.json")[
                         "rows"
                     ]

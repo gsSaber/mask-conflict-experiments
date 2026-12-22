@@ -46,10 +46,12 @@ class TinyDenoiser(nn.Module):
         h = self.token(x) + self.position
         if getattr(self, "tagging", "none") != "none":
             ids = torch.zeros_like(x)
+            # 来源标签从前一位身份标记读出，叠加到报告值所在位置。这里从未使用真实答案。
             if self.tagging == "semantic":
                 ids[:, 1:] = (x[:, :-1] == EVIDENCE).long() + 2 * (
                     x[:, :-1] == NUISANCE
                 ).long()
+            # 位置对照使用同等大小的嵌入表，只告诉模型哪条报告排在前面。
             elif self.tagging == "position":
                 ids[:, 4], ids[:, 6] = 1, 2
             else:
@@ -57,10 +59,12 @@ class TinyDenoiser(nn.Module):
             h = h + self.role_embedding(ids)
         for block in self.blocks:
             h = block(h)
+        # 只对末尾答案位置的四个候选值打分，不要求模型重建被遮住的报告。
         h = self.norm(h[:, -1])
         first = self.head(h)
         if self.routing == "shared":
             return first
+        # 双输出头对照分别按可靠报告是否可见、初步估计编号的奇偶性选择输出头。
         if self.routing == "visibility":
             evidence_pos = (x == EVIDENCE).long().argmax(-1) + 1
             route = x.gather(1, evidence_pos[:, None]).squeeze(1) == MASK
@@ -86,5 +90,6 @@ def branch_with_roles(model: TinyDenoiser, tagging: str) -> TinyDenoiser:
     result.role_embedding = nn.Embedding(3, width, padding_idx=0).to(
         model.position.device
     )
+    # 新嵌入从零开始，使继续训练前的分支与原模型给出相同预测。
     nn.init.zeros_(result.role_embedding.weight)
     return result

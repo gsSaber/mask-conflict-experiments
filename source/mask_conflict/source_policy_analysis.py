@@ -12,6 +12,8 @@ from .source_policy_data import OUT, examples
 MODELS = ("mdlm", "diffugpt", "qwen")
 
 
+# 用人物出生年份测试模型能否跟着署名选择资料。预热、训练、诊断、测试四组不共用页面、人物或句子。
+# 诊断集检查分支训练前能否读懂单条资料，测试集比较普通训练、调换记录顺序、互换署名并修正答案三种做法。
 def score(probs, labels, agree):
     p = np.asarray(probs, dtype=float)
     y = np.asarray(labels)
@@ -22,7 +24,10 @@ def score(probs, labels, agree):
     )
     correct = (p > 0.5) == y
     conflict = ~agree
+    # 每对资料有两种年份说法。前两列按原署名提问，第 3、4 列保留说法、互换署名。诊断集的第 5、6 列是单条阅读题。
+    # 同一说法在两种署名下都答对才得分，再对两种说法取平均。主结果只用 256 对中年份不同的 192 对。
     okay = np.logical_and(correct[:, :2], correct[:, 2:4]).mean(axis=1)
+    # 按照原说法的真假统一差值的方向。正值表示说法从假变真时，模型更倾向回答 yes。
     signed = ((2 * y[:, :2] - 1) * (p[:, :2] - p[:, 2:4])).mean(axis=1)
     pt = np.where(y == 1, p, 1 - p)
     return {
@@ -36,6 +41,7 @@ def score(probs, labels, agree):
 
 
 def policy_gain(scores):
+    # 增益以两个对照中配对准确率更高的那个为基准。交换顺序不会改变答案，交换署名则可能改变答案。
     return scores["source"] - np.maximum(scores["ordinary"], scores["order"])
 
 
@@ -59,6 +65,7 @@ def evaluate_labels(kind, inputs, sign):
     assert done["fingerprint"] == sign
     counts = sum(~inputs["test"][1])
     rng = np.random.default_rng(822711)
+    # 按资料对整体重采样，保留同一题在各训练方法下的关联，避免把多次提问当作彼此独立的题。
     indices = rng.integers(counts, size=(10000, counts))
     ordinary_indices = rng.integers(len(inputs["test"][0]), size=(10000, len(inputs["test"][0])))
     states, draws, per_seed = {}, {}, {}
@@ -120,6 +127,8 @@ def evaluate_labels(kind, inputs, sign):
             "ordinary_diff": float(diff.mean()),
             "ordinary_diff_ci95": bounds(diff[ordinary_indices].mean(axis=1)),
         }
+    # 同一模型至少要有两个训练阶段通过单条阅读门槛，且来源敏感度相差至少 0.10，才能比较谁获益更多。
+    # 若条件不足，某一阶段的正增益也不能验证“越忽略来源，交换训练越有用”。
     eligible = sorted(
         (s for s in STATES if states[s]["single"] >= 0.65), key=lambda s: states[s]["S"]
     )

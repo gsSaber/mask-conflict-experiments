@@ -20,6 +20,7 @@ from .text_experiment import datasets, evaluate, role_sensitivity, transfer_prob
 
 def report_labels(x):
     slots = x[:, 5:21].reshape(-1, 4, 4)
+    # 四个位置中只有两处是真实报告。辅助分类的标签来自人名匹配或报告顺序，填充位置不计分。
     valid = slots[:, :, 1].eq(ID["reports"])
     source = (slots[:, :, 0] == x[:, 24, None]).long()
     order = (valid.long().cumsum(1) - 1).clamp_min(0)
@@ -31,6 +32,7 @@ def both_heads(model, aux, x):
     for block in model.blocks:
         h = block(h)
     ans = model.head(model.norm(h[:, -1]))
+    # 辅助头读取各报告颜色位置的隐藏状态。预测最终答案时只使用主模型。
     roles = aux(model.norm(h[:, 7:21:4]))
     return ans, roles
 
@@ -71,6 +73,7 @@ def train(model, aux, scheme, batch, test, steps):
         valid, source, order = report_labels(x)
         target = order if scheme == "order" else source
         per = F.cross_entropy(out.transpose(1, 2), target, reduction="none")
+        # 每道题有两个视图，每个视图有两条报告。辅助损失只在这些报告位置上取平均。
         loss = (
             F.cross_entropy(ans, batch.y[sl].repeat(2))
             + (0 if scheme == "none" else 0.5) * (per * valid).sum() / 128

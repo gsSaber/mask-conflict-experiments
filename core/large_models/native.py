@@ -13,6 +13,7 @@ from .runtime import load, logits_at_target, save, summary
 
 
 def native_probe(run, weights, batch=4):
+    # 先在验证题上检查模型看到支持句时能否答得更好。通过后才解释去掉证据对更新的影响。
     gate = json.loads((run / "capability.json").read_text())
     assert gate["passed"], "Capability gate failed; no dependent mechanism experiment"
     out = run / "native-probe"
@@ -34,6 +35,7 @@ def native_probe(run, weights, batch=4):
     originals = [p.detach().clone() for p in params]
     grads = {}
     start = time.monotonic()
+    # 在同一批探测题上分别估计 A、B 的全词表梯度。每个视图从零累积，防止把两个方向混在一起。
     for condition in ("A", "B"):
         m.zero_grad(set_to_none=True)
         for rs in [data["probe"][i : i + 2] for i in range(0, len(data["probe"]), 2)]:
@@ -52,6 +54,7 @@ def native_probe(run, weights, batch=4):
     ga, gb = grads["A"], grads["B"]
     ng = {k: math.sqrt(dot(v, v)) for k, v in grads.items()}
     cosine = dot(ga, gb) / (ng["A"] * ng["B"])
+    # 基准和扰动后的评估用同一批独立测试题。C 保留证据，只改变被遮挡的干扰段，供对照。
     before = evaluate(
         m, tk, data["test"], styles=(0,), conditions=("A", "B", "C"), batch=batch
     )
@@ -64,6 +67,7 @@ def native_probe(run, weights, batch=4):
             ("joint", [(a + b) / 2 for a, b in zip(ga, gb)]),
         ]:
             norm = math.sqrt(dot(g, g))
+            # 每个方向和步长都从原始权重出发。联合方向先合并再归一化，避免它比单视图多走一步。
             for radius in (0.02, 0.1):
                 entry = {"source": source, "radius": radius}
                 for sign, label in ((-1, "descent"), (1, "ascent")):
@@ -79,6 +83,7 @@ def native_probe(run, weights, batch=4):
                         batch=batch,
                     )
                     save(out / f"{source}-{radius}-{label}.json", after)
+                    # 分别看全词表损失、二选一损失及准确率。若只有第一项明显下降，收益可能主要来自更常输出合法答案。
                     entry[label] = {
                         v: {
                             metric: summary(
@@ -93,6 +98,7 @@ def native_probe(run, weights, batch=4):
                         v: np.array(after["0"][v]["rows"]["ce"]).tolist()
                         for v in ("A", "B", "C")
                     }
+                # 对称扰动取半差，抵消两个方向共有的影响。本侧损失下降而另一侧上升才算单向干扰。
                 entry["central_ce"] = {
                     v: summary(
                         (np.array(entry["descent_rows"][v]) - entry["ascent_rows"][v])

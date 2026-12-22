@@ -34,6 +34,7 @@ def main():
         else:
             subprocess.run(command, check=True)
 
+    # 姓名匹配实验先生成检查点，后续单边训练与优化器对照复用这些起点。
     if args.group == "controlled":
         run("experiment", "pilot-v1")
         run("followup", "followup-v1", "--original", base / "pilot-v1")
@@ -49,6 +50,7 @@ def main():
         ]:
             run(module, directory, "--original", base / "round2-text")
     else:
+        # 预训练组先建立两种模型的基线和缓存，再做单步扰动、联合训练及问答对照。
         for kind in ("mdlm", "diffugpt"):
             run(
                 "public_experiment",

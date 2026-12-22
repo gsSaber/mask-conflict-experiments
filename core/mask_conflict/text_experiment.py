@@ -66,6 +66,7 @@ def evaluate(model, batch, measure_hard=True):
         .double()
         .log_softmax(-1)
     )
+    # 超额损失按已知条件分布计算，准确率按抽到的真实颜色计算。首选答案不变时，损失仍可能改变。
     q = batch.posterior.cpu().double()
     entropy = -(q * q.clamp_min(1e-30).log()).sum(-1).mean(-1)
     ce = -(q * p).sum(-1).mean(-1)
@@ -91,6 +92,7 @@ def evaluate(model, batch, measure_hard=True):
 def role_sensitivity(model, batch):
     x = batch.x[0, :256]
     a = model(x).softmax(-1)
+    # 对比交换报告者姓名前后的预测分布。总变差距离越大，说明换名对预测影响越大。
     b = model(counterfactual(x)).softmax(-1)
     return {
         "model_tv": float((a - b).abs().sum(-1).mean() / 2),
@@ -129,7 +131,9 @@ def transfer_probe(model, probe_batch, test_batch):
     # Compute directions from probe pairs, measure consequences on entirely different test pairs.
     base = parameters_to_vector(model.parameters()).detach().clone()
     a, b = (gradient(model, probe_batch, j) for j in range(2))
+    # 主诊断用真实后验求方向。这里再用样本中的单一答案求方向，检查结论是否依赖后验信息。
     ah, bh = (gradient(model, probe_batch, j, hard=True) for j in range(2))
+    # 探测题只决定更新方向，效果在另一组测试题上计算。两批题的姓名对互不重叠。
     before = evaluate(model, test_batch, measure_hard=False)
     rows = []
     try:
@@ -145,6 +149,7 @@ def transfer_probe(model, probe_batch, test_batch):
                 for norm in norms:
                     row = {"direction": name, "requested_norm": norm}
                     for label, sign in (("descent", -1), ("ascent", 1)):
+                        # 每一方向和步长都回到同一参数起点，避免上一次试探影响下一次。
                         proposal = base + sign * norm * g
                         vector_to_parameters(proposal, model.parameters())
                         test = evaluate(model, test_batch, measure_hard=False)
@@ -153,6 +158,7 @@ def transfer_probe(model, probe_batch, test_batch):
                             for key in ("A", "B")
                         }
                         row[label]["actual_norm"] = float((proposal - base).norm())
+                    # 用对称差分复核单步影响，同时检查两个视图上损失变化的符号。
                     row["center"] = {
                         key: (row["descent"][key] - row["ascent"][key]) / 2
                         for key in ("A", "B")
@@ -216,6 +222,7 @@ def train_text(
     result = {}
     synchronize(args.device)
     started = time.monotonic()
+    # 单边训练把另一边的损失权重设为零。仍对 2n 个样本取平均，保留被选视图在联合训练中的系数。
     weights = torch.tensor(
         {"joint": [1.0, 1.0], "A": [1.0, 0.0], "B": [0.0, 1.0]}[objective],
         device=args.device,
@@ -255,6 +262,7 @@ def train_text(
             0.1 + 0.45 * (1 + math.cos(math.pi * step / max(1, steps - 1)))
         )
         x = batch.x[:, step * n : (step + 1) * n].reshape(2 * n, LENGTH)
+        # 展开顺序为整批 A 接整批 B，因此把整批真实答案重复两次。训练不读取后验概率。
         y = batch.y[step * n : (step + 1) * n].repeat(2)
         optimizer.zero_grad(set_to_none=True)
         if objective == "joint":
@@ -304,6 +312,7 @@ def run(args):
         torch.manual_seed(seed)
         init = TextModel().to(args.device)
         result = {}
+        # 负对照 null 把可信报告的正确率也降至四选一随机水平，检查冲突是否依赖可靠度差异。
         for name, sets, r in (("informative", info, 0.95), ("null", null, 0.25)):
             model = copy.deepcopy(init)
             result[name] = train_text(
@@ -321,6 +330,7 @@ def run(args):
             checkpoint(out, f"{name}-{seed}", model)
             if name == "informative":
                 base = model
+        # 三条续训分支都从相同模型出发，复用同一题目序列，分别比较不加标签、标明来源和只标顺序。
         for scheme in ("shared", "role", "sham"):
             model = copy.deepcopy(base)
             model.scheme = scheme

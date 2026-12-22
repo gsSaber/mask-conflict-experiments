@@ -21,11 +21,13 @@ STEPS = 600
 
 def marker_view(view: View, markers: str) -> View:
     """Keep each view's original probability mass and Bayes reference for scoring."""
+    # 标记消融只改变输入，保留原视图的权重和评分依据。
     x = view.x
     if markers == "removed":
         # Drop the two role tokens. No placeholder or gap in the position indices.
         keep = (x != EVIDENCE) & (x != NUISANCE)
         x = x[keep].reshape(len(x), x.shape[1] - 2)
+    # 把两个标记替换成同一个符号，保留原长度，以排除删除标记导致的长度变化。
     elif markers == "shared":
         # Reuse one randomly initialized ID for both roles at the original length.
         x = x.masked_fill(x == NUISANCE, EVIDENCE)
@@ -53,6 +55,7 @@ def fit_all():
     for seed in SEEDS:
         torch.manual_seed(seed)
         initial = TinyDenoiser()
+        # 对同一个种子，六组实验使用相同的非位置参数初值，交叉比较两种位置编码和三种标记条件。
         for position in POSITIONS:
             for markers in MARKERS:
                 views = {

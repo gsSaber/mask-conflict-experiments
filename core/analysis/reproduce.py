@@ -35,6 +35,7 @@ def write_table(path, header, rows):
 
 def tables(data, out):
     rows = []
+    # 姓名匹配任务中，role 与 sham 分别是来源和顺序标签。两边的准确率与超额损失应分别按种子汇总。
     for stage in (
         "informative",
         "null",
@@ -62,6 +63,7 @@ def tables(data, out):
     )
     rows = []
     for state in ("base", *ADAPTER_SEEDS):
+        # 将全词表、候选间选择和合法答案集合的梯度分别比较。A 与 C 都保留证据。
         pairs = data["geometry"][state]["pairs"]
         rows.append(
             [
@@ -86,6 +88,7 @@ def tables(data, out):
                 axis=0,
             )
             if view == "A":
+                # 每题先对三个微调版本取均值，再与基础版作差。以题目为抽样单位。
                 change = (final - base) * 100
                 bounds = interval(change, 62480)
             row.extend([f"{100 * base.mean():.2f}", f"{100 * final.mean():.2f}"])
